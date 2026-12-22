@@ -1,0 +1,146 @@
+[
+ {
+  "title": "Latitude dependence of geomagnetic paleosecular variation and its relation to the frequency of magnetic reversals: observations from the Cretaceous and Jurassic",
+  "authors": "Doubrovine, P. V.; Veikkolainen, T.; Pesonen, L. J.; Piispa, E.; Ots, S.; Smirnov, A. V.; Kulakov, E. V.; Biggin, A. J.",
+  "year": 2019,
+  "venue": "Geochemistry, Geophysics, Geosystems 20, 1240-1279",
+  "url_or_doi": "doi:10.1029/2018GC007863",
+  "opened": true,
+  "used_for": "Site-level compilation (Table S1, data source), published data-set Sb/sb (Tables S2.1-S2.3) and Model G/A fits (Tables 2-3) used as validation targets; definitions of Sb (eq. 3), Cox transfer (eq. 4), Vandamme cutoff (eq. 6), interval boundaries (CNS 84-126 Ma, pre-CNS 127-198, post-CNS 74-83 Ma); quoted average reversal rates (CNS ~0.05, pre-CNS ~4.6, 0-10 Ma 4.4-4.8 per Myr). Full text read via the UiO deposit in NVA (hdl.handle.net/10852/72543)."
+ },
+ {
+  "title": "Is the geodynamo characterized by a distinct geomagnetic secular variation regime during the Cretaceous Normal Superchron?",
+  "authors": "Lhuillier, F.; Lebedev, I. E.; Tikhomirov, P. L.; Pavlov, V. E.",
+  "year": 2025,
+  "venue": "Journal of Geophysical Research: Solid Earth 130, e2024JB030928",
+  "url_or_doi": "doi:10.1029/2024JB030928",
+  "opened": true,
+  "used_for": "Problem context (settled items, open question, '10 of ~20 CNS estimates on <25 units'); Table 2 SB values reproduced (112/32.9 none, 103/25.3 Vandamme, 100/24.2 45 deg); MagIC 20245 data; CNS 84-121 Ma (GTS2020 per Ogg 2020 as cited there); segment reversal rates (Lowrie-Kent segments). Read via LMU open-access copy (epub.ub.uni-muenchen.de/132559)."
+ },
+ {
+  "title": "High-latitude geomagnetic secular variation at the end of the Cretaceous Normal Superchron recorded by volcanic flows from the Okhotsk-Chukotka Volcanic Belt",
+  "authors": "Lhuillier, F.; Lebedev, I. E.; Tikhomirov, P. L.; Pavlov, V. E.",
+  "year": 2024,
+  "venue": "Journal of Geophysical Research: Solid Earth 129, e2023JB027550",
+  "url_or_doi": "doi:10.1029/2023JB027550",
+  "opened": true,
+  "used_for": "Kupol (84-89 Ma) result reproduced: 78 flows -> 57 directional groups, Sb 21.5 (19.3-24.0) at lambda ~80 N; claim that high-latitude Sb at end of CNS is ~15% lower than for 0-10 Ma; MagIC 20193 data. Abstract, conclusions and Sb section read; rest skimmed. LMU open-access copy (epub.ub.uni-muenchen.de/108922)."
+ },
+ {
+  "title": "A global paleosecular variation database for the Paleogene: stationary secular variation behavior since the Triassic?",
+  "authors": "Engbers, Y. A.; Thallner, D.; Bono, R. K.; Sprain, C. J.; Murray, M. J.; Bristol, K.; et al.",
+  "year": 2024,
+  "venue": "Geochemistry, Geophysics, Geosystems 25, e2023GC011203",
+  "url_or_doi": "doi:10.1029/2023GC011203",
+  "opened": true,
+  "used_for": "Earlier work: PSVP database (84-23 Ma), criteria n>=3,k>=30 (strict n>=5,k>=50), Model G a values compared across 0-320 Ma by overlapping CIs (Table 4); conclusion of no clear PSV-reversal-frequency link. Data (Wiley SI) not retrieved. Read via NVA."
+ },
+ {
+  "title": "PSV10: a global data set for 0-10 Ma time-averaged field and paleosecular variation studies",
+  "authors": "Cromwell, G.; Johnson, C. L.; Tauxe, L.; Constable, C. G.; Jarboe, N. A.",
+  "year": 2018,
+  "venue": "Geochemistry, Geophysics, Geosystems 19, 1533-1558",
+  "url_or_doi": "doi:10.1002/2017GC007318",
+  "opened": true,
+  "used_for": "ONLY the Crossref metadata and abstract were opened (full text blocked by publisher bot check): 0-10 Ma comparison data set, selection n>=4, kw>=50. Data from MagIC 19621 v5."
+ },
+ {
+  "title": "MagIC contribution 19621 v5 (PSV10 site-level data)",
+  "authors": "MagIC / EarthRef (contributor L. Tauxe)",
+  "year": 2022,
+  "venue": "MagIC database",
+  "url_or_doi": "https://earthref.org/MagIC/19621",
+  "opened": true,
+  "used_for": "0-10 Ma site data (2475 rows, 83 locations)."
+ },
+ {
+  "title": "MagIC contribution 20193 v2 (Kupol lava flows)",
+  "authors": "MagIC / EarthRef (contributor F. Lhuillier)",
+  "year": 2024,
+  "venue": "MagIC database",
+  "url_or_doi": "https://earthref.org/MagIC/20193",
+  "opened": true,
+  "used_for": "Late-CNS high-latitude site data (78 flows + 11 directional groups); sensitivity S10 and validation."
+ },
+ {
+  "title": "MagIC contribution 20245 v1 (Valunistoye lava flows)",
+  "authors": "MagIC / EarthRef (contributor F. Lhuillier)",
+  "year": 2024,
+  "venue": "MagIC database",
+  "url_or_doi": "https://earthref.org/MagIC/20245 (doi:10.7288/V4/MAGIC/20245)",
+  "opened": true,
+  "used_for": "66-73 Ma high-latitude site data (136 flows + 19 groups); sensitivity S10 and validation."
+ },
+ {
+  "title": "OpenRSI Physics Commons problem PC-1264 (problem.json) and commons_contributions.json; GitHub issue search OpenRSI-Foundation/physics-commons",
+  "authors": "OpenRSI",
+  "year": 2026,
+  "venue": "OpenRSI",
+  "url_or_doi": "problem.json; gh issue list (read-only)",
+  "opened": true,
+  "used_for": "Problem statement, settled items, prior submissions check (none for PC-1264)."
+ },
+ {
+  "title": "Vandamme 1994 (PEPI 85) iterative cutoff A = 1.8 S + 5",
+  "authors": "",
+  "year": null,
+  "venue": "",
+  "url_or_doi": "",
+  "opened": false,
+  "used_for": "UNCHECKED: definition taken from D19 eq. 6; original not opened"
+ },
+ {
+  "title": "Cox 1970 (GJRAS 20) VGP dispersion and the k-to-K transfer",
+  "authors": "",
+  "year": null,
+  "venue": "",
+  "url_or_doi": "",
+  "opened": false,
+  "used_for": "UNCHECKED: taken from D19 eqs. 1, 4; original not opened"
+ },
+ {
+  "title": "McFadden et al. 1988/1991 Model G",
+  "authors": "",
+  "year": null,
+  "venue": "",
+  "url_or_doi": "",
+  "opened": false,
+  "used_for": "UNCHECKED: functional form as in D19; originals not opened"
+ },
+ {
+  "title": "Watson 1956; McFadden & Lowes 1981 equal-kappa F test for a common mean",
+  "authors": "",
+  "year": null,
+  "venue": "",
+  "url_or_doi": "",
+  "opened": false,
+  "used_for": "UNCHECKED: textbook formula used for serial-correlation grouping; originals not opened"
+ },
+ {
+  "title": "Irving & Ward 1964 Model A",
+  "authors": "",
+  "year": null,
+  "venue": "",
+  "url_or_doi": "",
+  "opened": false,
+  "used_for": "UNCHECKED: functional form as in D19 Table 3; original not opened"
+ },
+ {
+  "title": "Butler 1992 VGP formula",
+  "authors": "",
+  "year": null,
+  "venue": "",
+  "url_or_doi": "",
+  "opened": false,
+  "used_for": "UNCHECKED: standard formula; checked numerically against D19 and MagIC published VGP columns (median 0.04 deg)"
+ },
+ {
+  "title": "Ogg 2020 GTS2020 CNS base",
+  "authors": "",
+  "year": null,
+  "venue": "",
+  "url_or_doi": "",
+  "opened": false,
+  "used_for": "UNCHECKED: only '84-121 Ma' as quoted by Lhuillier 2024/2025 was seen; prespec S7 used 121.4 Ma, which selects the same data sets as 121 Ma (no data set has nominal age in (121, 121.4])"
+ }
+]

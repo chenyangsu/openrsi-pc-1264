@@ -1,0 +1,28 @@
+{
+ "earlier_work": [
+  {"ref": "Doubrovine et al. 2019, G3, doi:10.1029/2018GC007863",
+   "what_it_did": "Compiled 47 lava/dyke data sets (74-198 Ma); fitted Model G and Model A for CNS (84-126 Ma), pre-CNS, post-CNS with three cutoffs; bootstrap of data-set Sb values; compared with 0-10 Ma using published Sb values of other compilations (e.g. PSV10 latitude bins, Opdyke et al. 2015); judged CNS vs pre-CNS 'not statistically distinguishable' (Vandamme cutoff) from overlapping confidence regions; no permutation test, no multiplicity control, no power analysis; no k filter (n>=3)."},
+  {"ref": "Engbers et al. 2024, G3, doi:10.1029/2023GC011203",
+   "what_it_did": "PSVP database 84-23 Ma; compared Model G a across 0-320 Ma by overlapping bootstrap CIs (Table 4), concluding no clear link between PSV and reversal frequency; CNS not re-analysed from site data."},
+  {"ref": "Lhuillier et al. 2024, JGR, doi:10.1029/2023JB027550",
+   "what_it_did": "One new high-latitude late-CNS data set (Kupol, 57 units, Sb 21.5 deg at lambda ~80 N); reported Sb ~15% lower at 70-90 deg latitude at the end of the CNS than for 0-10 Ma; CNS Sb(90)/Sb(0) ~2-2.5."},
+  {"ref": "Lhuillier et al. 2025, JGR, doi:10.1029/2024JB030928",
+   "what_it_did": "Valunistoye (66-73 Ma, 112 units); stated that CNS S(lambda) remains uncertain because about half of ~20 CNS estimates rest on <25 units; no global CNS refit with uniform criteria."},
+  {"ref": "Cromwell et al. 2018 PSV10, doi:10.1002/2017GC007318 (abstract only opened)",
+   "what_it_did": "0-10 Ma site-level compilation with n>=4, kw>=50; source of the 0-10 Ma comparison data here."}
+ ],
+ "what_this_adds": [
+  "One uniform pipeline (n>=4, k>=50, F-test serial-correlation grouping, N>=10, fixed 45 deg cutoff; same VGP/Sb/paleolatitude code) applied from site level to the CNS, pre-CNS, post-CNS (D19 Table S1) and 0-10 Ma (PSV10, MagIC 19621) data, so the CNS vs 0-10 Ma comparison no longer mixes compilations processed with different criteria.",
+  "Time-stamped pre-specification (results/prespec.json) followed by cluster-label permutation tests of a joint Model G difference and of Delta S at a reference latitude, Holm control, and a direction-space confirmation rule; previous work compared overlapping intervals only.",
+  "Negative controls (random splits and latitude-matched pseudo-CNS sets drawn from PSV10) showing nominal type-I error and that unequal latitude coverage alone gives Delta S ~ -0.2 deg, not ~ -2.9 deg.",
+  "Simulation-based power for the existing CNS sample (15 data sets after uniform criteria), giving the smallest Delta S(lambda_ref) and Delta b detectable at 80% power.",
+  "Exact reproduction of D19 data-set Sb (47/47 sets, 3 cutoffs, max diff 0.08 deg) and Table 2 fits, and of Lhuillier et al. 2024/2025 SB; detection of a paleolatitude error in D19 Table S2 for SE Artz Bogd (NPW17-71: 45.8 deg tabulated vs 60.5 deg from its own data), which alone moves the D19 CNS 45-deg Model G b from 0.212 to 0.196.",
+  "13 pre-specified sensitivity analyses (cutoff, criteria, serial correlation, N>=25, GTS2020 windows, boundary-straddling sets, DC, two post-2017 MagIC data sets, PSV10 localities, weighted fit, leave-one-out, common latitude range)."
+ ],
+ "overlap_risks": [
+  "The C1 conclusion (CNS vs pre-CNS not distinguishable after multiplicity control) agrees with D19; the addition is the formal test, uniform criteria and power, not a new conclusion.",
+  "The direction of C2 (CNS lower than 0-10 Ma, about 17% at 39.4 deg) parallels Lhuillier et al. 2024 (about 15% lower at 70-90 deg, single data set); under the pre-specified primary analysis it is not significant after Holm, so it must not be stated as a confirmed difference.",
+  "Literature search (WebSearch, OpenAlex, MagIC search, 2015-2026) found no paper applying permutation tests with multiplicity control to CNS S(lambda); the search was not exhaustive (Wiley full texts mostly blocked; PSV10 full text unread; Engbers 2024 data set not retrieved).",
+  "No new data: the result depends on the D19 compilation (literature to 2017) plus PSV10 and two MagIC data sets; post-2017 CNS data outside MagIC were not added."
+ ]
+}

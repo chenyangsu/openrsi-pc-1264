@@ -1,0 +1,7 @@
+Dataset: PSV10 (Cromwell, Johnson, Tauxe, Constable, Jarboe 2018, "PSV10: a global data set for 0-10 Ma time-averaged field and paleosecular variation studies", Geochem. Geophys. Geosyst. 19, 1533-1558, doi:10.1002/2017GC007318).
+Official source: MagIC database (EarthRef), contribution 19621, version 5 (timestamp 2022-10-07T09:52:51Z), https://earthref.org/MagIC/19621
+Retrieval: curl -L "https://api.earthref.org/v1/MagIC/download?id=19621" (returns a zip).
+Retrieved: 2026-12-22 (UTC)
+Files (sha256):
+45a90f03c7f4aa1847c0d3ec686296eb28224b9b9dbb4a866e8eca62d0256ba4  magic_contribution_19621.zip   (NOT stable: MagIC builds the zip per request with the current time stamp; a second download had a different hash)
+a9baa3455b527704112ee4d3e9a8f583e9383ecc8d98fec33c77ae2846045388  19621/magic_contribution_19621.txt   (stable; identical on two downloads; this is the file that is checked)

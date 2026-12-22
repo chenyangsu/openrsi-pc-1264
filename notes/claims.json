@@ -1,0 +1,62 @@
+[
+ {
+  "claim": "The uniform pipeline reproduces Doubrovine et al. (2019) data-set results and Model G fits from their site-level Table S1.",
+  "evidence": "47/47 data sets match N under Vandamme, 45 deg and no cutoff; |Sb - published| max 0.08 deg; Model G fits of the published Sb/latitudes reproduce Table 2 (e.g. CNS 45 deg a 11.14, b 0.212 vs 11.1, 0.21; pre-CNS 14.91, 0.000 vs 14.9, 0.00). results/validation.json, fig4.",
+  "scope_limits": "Validation of computation only; uses D19's own criteria (n>=3, no k cut). Direction-space sb with no cutoff differs by up to 3.2 deg for 3 sets (polarity flipping convention).",
+  "status": "numerical"
+ },
+ {
+  "claim": "Lhuillier et al. (2025) Valunistoye and Lhuillier et al. (2024) Kupol SB values are reproduced from MagIC 20245 and 20193 with the authors' directional groups.",
+  "evidence": "Valunistoye: N 112 / SB 33.0 (pub 32.9), Vandamme N 103 / 25.6 (pub 25.3), 45 deg N 99 / 24.2 (pub N 100 / 24.2); Kupol N 57 / 21.4 (pub 21.5). results/validation.json.",
+  "scope_limits": "One unit differs in N at 45 deg; Vandamme SB differs by 0.3 deg (cutoff 51.6 vs 51 deg).",
+  "status": "numerical"
+ },
+ {
+  "claim": "D19 Table S2 lists paleolatitude 45.8 deg for the SE Artz Bogd data set (NPW17-71, 117.5 Ma), but its own mean inclination (73.8 deg) and mean pole imply 59.9-60.5 deg; this entry alone shifts the D19 CNS 45-deg Model G fit from (11.35, 0.196) to their published (11.1, 0.21).",
+  "evidence": "Recomputed lambda 60.5 deg from Table S1 sites and from D19's own Slat/Slon and pole; substituting 45.8 reproduces (11.15, 0.212). results/validation.json; log.md 09:24.",
+  "scope_limits": "Effect on D19 conclusions is small (b within its CI); cause (transcription vs. other) unknown.",
+  "status": "numerical"
+ },
+ {
+  "claim": "Under one pre-specified set of criteria applied to all intervals (n>=4, k>=50, F-test serial-correlation grouping, N>=10, fixed 45 deg cutoff), Model G for the CNS (15 data sets, 322 units, |lambda| 6.7-68 deg) is a = 8.81 deg (two-stage bootstrap 95% CI 5.03-11.5), b = 0.273 (0.170-0.331), S(39.4 deg) = 13.9 deg (11.7-15.3); pre-CNS (12 sets): a 15.7 (11.0-16.6), b 0.00 (0.00-0.31); PSV10 0-10 Ma (63 studies): a 13.1 (11.2-14.3), b 0.265 (0.200-0.308), S(39.4) 16.75 (15.2-17.4).",
+  "evidence": "results/results.json 'intervals'; fig1.",
+  "scope_limits": "9 of 15 CNS sets have N<25; post-CNS has only 3 sets (fit not informative). Model G misfit (RMS 2.9-3.8 deg) exceeds within-set sampling error (excess variance tau^2 ~9-11 deg^2).",
+  "status": "numerical"
+ },
+ {
+  "claim": "Pre-specified primary test: no CNS-specific S(lambda) is detected relative to the pre-CNS, 0-10 Ma or post-CNS intervals after Holm correction.",
+  "evidence": "Permutation (10,000 cluster relabellings) p, Holm-adjusted: CNS vs pre-CNS joint 0.026 -> 0.104, Delta S(39.4) 0.221 -> 0.600; CNS vs PSV10 joint 0.014 -> 0.086, Delta S 0.017 -> 0.086; CNS vs post-CNS 0.20/0.25 -> 0.60. Direction-space tests Holm 0.037 (C1, C2) but the decision rule required both spaces. results/results.json 'comparisons'.",
+  "scope_limits": "A non-rejection, not evidence of equality; power is limited (next claims). Holds for the primary configuration only.",
+  "status": "numerical"
+ },
+ {
+  "claim": "The CNS has lower VGP and direction dispersion than 0-10 Ma at mid latitude: Delta S(39.4 deg) = -2.86 deg (two-stage 95% CI -4.95 to -0.72; about 17% lower), Delta a = -4.29 (-8.26 to -0.88), Delta s0 (Model A) = -4.65 deg (-7.61 to -1.39); the sign is negative in all 11 alternative configurations (-1.7 to -4.3 deg) and all leave-one-out fits (-3.2 to -2.3 deg).",
+  "evidence": "results/results.json comparisons.C2, sensitivities; fig2. Holm-significant in both spaces only in S11 (PSV10 merged into 42 localities: Holm 0.008/0.012, direction 0.011) and S10 (+Kupol, +Valunistoye: 0.049/0.046, direction 0.022).",
+  "scope_limits": "Bootstrap CIs are not multiplicity-adjusted; primary pre-specified test not significant after Holm (0.086); 2 of 13 sensitivity configurations reach the decision rule; result depends on 15 CNS data sets, 9 with N<25.",
+  "status": "suggestive"
+ },
+ {
+  "claim": "CNS vs pre-CNS: the curves differ in shape (lower a, larger b in the CNS: Delta a = -6.88 deg, 95% CI -10.3 to -1.53) but not detectably in level at 39.4 deg (Delta S = -1.79, -4.87 to 1.14).",
+  "evidence": "results/results.json comparisons.C1; joint test unadjusted p 0.026 (Holm 0.104); Delta S(lambda_ref) p 0.221; no sensitivity configuration gives Holm p < 0.05 for Delta S.",
+  "scope_limits": "Pre-CNS b sits on the b>=0 boundary (b = 0.00), so Delta a and Delta b are strongly correlated; pre-CNS |lambda| only 17-54 deg.",
+  "status": "suggestive"
+ },
+ {
+  "claim": "With the existing data the permutation test of Delta S(39.4 deg) has 80% power only for differences of about 4 deg (CNS vs 0-10 Ma) or 5 deg (CNS vs pre-CNS) at alpha 0.05, rising to about 5 and 5.9 deg at the strictest Holm level (0.05/6); the observed CNS vs 0-10 Ma difference (2.9 deg) had simulated power of about 0.74 and 0.40 at these levels.",
+  "evidence": "results/raw_power.json (300 simulations x 999 permutations per scenario, Model G + N(0, sigma_i^2 + tau^2) at observed latitudes); fig3.",
+  "scope_limits": "Power depends on the assumed noise model (Gaussian, tau^2 from method of moments) and effect form (shift via a). Post-CNS comparison (3 sets) has power <0.4 and an anti-conservative joint test (size 0.18).",
+  "status": "numerical"
+ },
+ {
+  "claim": "The permutation tests hold their nominal type-I error within the 0-10 Ma data, and unequal latitude coverage alone does not produce the CNS-0-10 Ma difference.",
+  "evidence": "NC1: 500 random 15/48 splits of PSV10 studies: rejection 0.052 (joint), 0.048 (Delta S), 0.034 (direction). NC2: latitude-matched pseudo-CNS sets from PSV10 give Delta S(39.4) = -0.18 +- 0.66 deg (vs observed -2.86). results/results.json negative_controls.",
+  "scope_limits": "NC2 draws overlap heavily (nearest-latitude matching), so its rejection rate (0/200) is not an independent size estimate. NC1 checks exchangeability within PSV10 only, not between eras with different data quality.",
+  "status": "numerical"
+ },
+ {
+  "claim": "Exploratory: pre-CNS data sets aged 155-171 Ma (Middle-Late Jurassic, 3 sets) lie above the pre-CNS Model G curve by 3.97 deg on average relative to other pre-CNS sets.",
+  "evidence": "Permutation p = 0.054 (unadjusted, 10,000 permutations); results/raw_explore.json.",
+  "scope_limits": "Exploratory, not pre-registered as confirmatory; 3 vs 9 data sets; no reversal-rate model fitted.",
+  "status": "suggestive"
+ }
+]

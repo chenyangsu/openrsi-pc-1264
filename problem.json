@@ -1,0 +1,82 @@
+{
+ "id": "PC-001264",
+ "no": 1264,
+ "title": "Paleosecular variation and reversal frequency across the Cretaceous Normal Superchron",
+ "summary": "Did the geomagnetic field's directional variability during the Cretaceous Normal Superchron differ from that of neighboring intervals with polarity reversals?",
+ "statement": "From about 121 to 84 million years ago Earth's magnetic field kept normal polarity without reversals (the Cretaceous Normal Superchron, CNS), whereas reversals occurred at finite average rates in the Jurassic and Early Cretaceous before it and in the Late Cretaceous and Cenozoic after it. Paleosecular variation (PSV), the variability of the field direction over centuries to millennia, is usually quantified from sets of independent lava flows by the angular standard deviation S of their virtual geomagnetic poles (VGPs; the pole of the geocentric dipole that would produce each observed direction at the site) about their mean, and S generally increases with paleolatitude. Was the CNS geodynamo in a PSV regime distinct from that of reversing intervals? Specifically, what is the latitude dependence S(lambda) during the CNS, and is it statistically different from S(lambda) in the adjacent reversing intervals when the same reliability criteria, serial-correlation treatment and cut-off for transitional directions are applied? Existing compilations already indicate a steep CNS S(lambda), a nearly flat pre-CNS S(lambda), a steep S(lambda) again for the last 10 Myr, and larger high-latitude scatter just after the CNS than at its end. The open part is whether a CNS-specific PSV regime survives with adequate global coverage (half of the roughly 20 available CNS estimates of S rest on fewer than 25 volcanic units) and whether any PSV contrast scales with reversal frequency. Because part of the latitude dependence of S has been attributed to the direction-to-pole transformation, a convincing answer should also hold for dispersion measured in direction space.",
+ "field": "interdisciplinary",
+ "sub": "geophysics",
+ "also": [
+  "fluid_dynamics",
+  "nonlinear_dynamics"
+ ],
+ "tags": [
+  "geodynamo",
+  "paleomagnetism",
+  "paleosecular variation",
+  "virtual geomagnetic poles",
+  "polarity reversals"
+ ],
+ "type": "numerical_bound",
+ "status": "partially_resolved",
+ "recently_solved": false,
+ "year": 2012,
+ "evidence": "E3",
+ "tier": "research_frontier",
+ "checked": "2026-11-30",
+ "sources": [
+  {
+   "venue": "Ludwig-Maximilians-Universität München doctoral dissertation",
+   "year": 2012,
+   "url": "https://edoc.ub.uni-muenchen.de/14573/1/Kollofrath_Julia.pdf",
+   "role": "posed"
+  },
+  {
+   "venue": "Journal of Geophysical Research: Solid Earth",
+   "year": 2025,
+   "url": "https://epub.ub.uni-muenchen.de/132559/1/JGR_Solid_Earth_-_2025_-_Lhuillier_-_Is_the_Geodynamo_Characterized_by_a_Distinct_Geomagnetic_Secular_Variation_Regime.pdf",
+   "role": "posed"
+  },
+  {
+   "title": "Latitude Dependence of Geomagnetic Paleosecular Variation and its Relation to the Frequency of Magnetic Reversals: Observations From the Cretaceous and Jurassic",
+   "venue": "Geochemistry Geophysics Geosystems",
+   "year": 2019,
+   "url": "https://doi.org/10.1029/2018gc007863",
+   "role": "progress"
+  },
+  {
+   "venue": "Journal of Geophysical Research: Solid Earth",
+   "year": 2025,
+   "url": "https://epub.ub.uni-muenchen.de/132559/1/JGR_Solid_Earth_-_2025_-_Lhuillier_-_Is_the_Geodynamo_Characterized_by_a_Distinct_Geomagnetic_Secular_Variation_Regime.pdf",
+   "role": "restated as open"
+  }
+ ],
+ "verification": "expert",
+ "needs_data": true,
+ "still_open": "Specifically, what is the latitude dependence S(lambda) during the CNS, and is it statistically different from S(lambda) in the adjacent reversing intervals when the same reliability criteria, serial-correlation treatment and cut-off for transitional directions are applied?",
+ "still_open_source": {
+  "url": "https://epub.ub.uni-muenchen.de/132559/1/JGR_Solid_Earth_-_2025_-_Lhuillier_-_Is_the_Geodynamo_Characterized_by_a_Distinct_Geomagnetic_Secular_Variation_Regime.pdf",
+  "locator": "Sec. 1, article p. 2. See also Sec. 4 and Fig. 6"
+ },
+ "settled": [
+  {
+   "text": "Compares the superchron, preceding reversing intervals and the recent field. Fitted latitude-dependence parameters are unreliable as reversal-frequency proxies.",
+   "url": "https://doi.org/10.1029/2018GC007863",
+   "locator": ""
+  },
+  {
+   "text": "Uses late-superchron high-latitude lava flows to constrain directional dispersion and the latitude fit.",
+   "url": "https://doi.org/10.1029/2023JB027550",
+   "locator": ""
+  },
+  {
+   "text": "Compiles Paleogene observations and finds overlapping equatorial estimates for multiple intervals, with limited fits to latitude dependence.",
+   "url": "https://doi.org/10.1029/2023GC011203",
+   "locator": ""
+  }
+ ],
+ "difficulty": 2,
+ "entry_point": "Recompute S(lambda) for existing CNS and adjacent-interval lava compilations with identical selection criteria and compare fits with bootstrap confidence intervals.",
+ "importance": 1,
+ "importance_why": "Would test whether field variability statistics differ during the Cretaceous superchron, constraining links between secular variation and reversal frequency."
+}

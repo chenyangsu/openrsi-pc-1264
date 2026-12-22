@@ -1,0 +1,59 @@
+{
+ "NC1_random_split": {
+  "n_splits": 500,
+  "n_perm": 999,
+  "sizes": [
+   15,
+   48
+  ],
+  "reject_rate": {
+   "T_joint": 0.052,
+   "T_ref": 0.048,
+   "T_dir": 0.034
+  },
+  "reject_rate_any_of_joint_ref": 0.072
+ },
+ "NC2_latitude_matched": {
+  "n_draws": 200,
+  "n_perm": 999,
+  "matched_lam_median": 41.12227956879781,
+  "cns_lam_median": 39.39667817546468,
+  "reject_rate": {
+   "T_joint": 0.0,
+   "T_ref": 0.0,
+   "T_dir": 0.045
+  },
+  "dS_ref_mean": -0.18102214273217668,
+  "dS_ref_sd": 0.6570879402253854
+ }
+}
+S1_vandamme {'CNS': 15, 'PRE': 12, 'POST': 3, 'RECENT': 63} {'C1': (np.float64(0.2447), np.float64(0.7244), np.float64(0.0494)), 'C2': (np.float64(0.0234), np.float64(0.0195), np.float64(0.0217)), 'C3': (np.float64(0.9147), np.float64(0.9727), np.float64(0.9782))}
+S2_no_cutoff {'CNS': 15, 'PRE': 12, 'POST': 3, 'RECENT': 63} {'C1': (np.float64(0.1003), np.float64(0.5362), np.float64(0.1521)), 'C2': (np.float64(0.0171), np.float64(0.0251), np.float64(0.0123)), 'C3': (np.float64(0.5212), np.float64(0.4924), np.float64(0.4459))}
+S3_no_sc {'CNS': 17, 'PRE': 14, 'POST': 5, 'RECENT': 68} {'C1': (np.float64(0.011), np.float64(0.3098), np.float64(0.0067)), 'C2': (np.float64(0.0751), np.float64(0.0659), np.float64(0.0282)), 'C3': (np.float64(0.8988), np.float64(0.6691), np.float64(0.9312))}
+S4_n5k50 {'CNS': 13, 'PRE': 10, 'POST': 3, 'RECENT': 62} {'C1': (np.float64(0.2158), np.float64(0.3989), np.float64(0.0989)), 'C2': (np.float64(0.0572), np.float64(0.0412), np.float64(0.0415)), 'C3': (np.float64(0.9422), np.float64(0.8246), np.float64(0.9815))}
+S5_D19_criteria {'CNS': 19, 'PRE': 20, 'POST': 8, 'RECENT': 72} {'C1': (np.float64(0.124), np.float64(0.2758), np.float64(0.1215)), 'C2': (np.float64(0.1639), np.float64(0.0837), np.float64(0.1336)), 'C3': (np.float64(0.49), np.float64(0.565), np.float64(0.3563))}
+S6_N25 {'CNS': 6, 'PRE': 3, 'POST': 0, 'RECENT': 24} {'C1': (np.float64(0.9906), np.float64(0.9042), np.float64(0.9885)), 'C2': (np.float64(0.1442), np.float64(0.2342), np.float64(0.2225))}
+S7_GTS2020 {'CNS': 14, 'PRE': 13, 'POST': 3, 'RECENT': 63} {'C1': (np.float64(0.1659), np.float64(0.4108), np.float64(0.0868)), 'C2': (np.float64(0.0305), np.float64(0.0277), np.float64(0.0251)), 'C3': (np.float64(0.2774), np.float64(0.2543), np.float64(0.1975))}
+S8_no_straddle {'CNS': 12, 'PRE': 11, 'POST': 3, 'RECENT': 63} {'C1': (np.float64(0.0648), np.float64(0.3497), np.float64(0.0212)), 'C2': (np.float64(0.0479), np.float64(0.0322), np.float64(0.044)), 'C3': (np.float64(0.2876), np.float64(0.2355), np.float64(0.2023))}
+S9_DC4 {'CNS': 15, 'PRE': 7, 'POST': 3, 'RECENT': 63} {'C1': (np.float64(0.1625), np.float64(0.092), np.float64(0.0913)), 'C2': (np.float64(0.0197), np.float64(0.0197), np.float64(0.0146)), 'C3': (np.float64(0.2392), np.float64(0.2562), np.float64(0.1449))}
+S10_update {'CNS': 16, 'PRE': 12, 'POST': 4, 'RECENT': 63} {'C1': (np.float64(0.0147), np.float64(0.145), np.float64(0.007)), 'C2': (np.float64(0.0098), np.float64(0.0076), np.float64(0.011)), 'C3': (np.float64(0.295), np.float64(0.1184), np.float64(0.2019))}
+S11_psv10_localities {'CNS': 15, 'PRE': 12, 'POST': 3, 'RECENT': 42} {'C1': (np.float64(0.0237), np.float64(0.2188), np.float64(0.0108)), 'C2': (np.float64(0.0013), np.float64(0.0024), np.float64(0.0038)), 'C3': (np.float64(0.2001), np.float64(0.2544), np.float64(0.1512))}
+{
+ "jurassic_155_171": {
+  "n_hyper": 3,
+  "n_other": 9,
+  "clusters": [
+   "NPW17-07",
+   "NPW17-06",
+   "NPW17-49"
+  ],
+  "mean_resid_diff_deg": 3.970958924693428,
+  "p_perm": 0.0537946205379462
+ },
+ "reversal_rate_quoted_D19": {
+  "CNS": "~0.05 /Myr",
+  "PRE": "~4.6 /Myr",
+  "RECENT": "4.4-4.8 /Myr (0-5, 0-10 Ma)"
+ },
+ "note": "exploratory, no inferential claim; reversal rates quoted from Doubrovine et al. 2019 (GTS2012)"
+}

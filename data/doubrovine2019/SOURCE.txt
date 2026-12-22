@@ -1,0 +1,14 @@
+Dataset: Doubrovine, Veikkolainen, Pesonen, Piispa, Ots, Smirnov, Kulakov, Biggin (2019), "Latitude dependence of geomagnetic paleosecular variation and its relation to the frequency of magnetic reversals: observations from the Cretaceous and Jurassic", Geochem. Geophys. Geosyst. 20, 1240-1279, doi:10.1029/2018GC007863. Supporting-information data tables (Table S1 site-level compilation; Tables S2.1-S2.4 data-set level results).
+Official copy used: University of Oslo institutional deposit in NVA (Nasjonalt vitenarkiv, Norway), handle https://hdl.handle.net/10852/72543
+  NVA publication id: 0198cc439b87-78dd7df6-25ed-4f6d-ae7f-e4a076161950
+  NVA file id (data-table zip): b70f9545-11f2-4bf4-8722-e6f12e8c1332
+  Retrieval: GET https://api.nva.unit.no/publication/<publication id>/filelink/<file id> returns JSON whose "id" field is a short-lived presigned download URL; curl that URL.
+Retrieved: 2026-12-22 (UTC)
+Files (sha256):
+dfa23e5d7fe1978e03de27c7dd9ef1f48def76b3d488f7034d8d9c9f195d2d14  doubrovine2019_tables.zip
+8c42c90791b4ccb83b12b3039455b337f2d17dc735344438b922b2e2f627b30a  Table_S1.xlsx    (from the zip)
+145d59421abf32654777502ccf0b5d37039753109f9e80b231f3096e73951948  Table_S2.1.xlsx  (from the zip)
+f90e5a611d0a4c20964ab3683c76a514cb89d44190520f344852a1d1b3e11b6b  Table_S2.2.xlsx  (from the zip)
+4ed80513273b9253b820d6bdf3bc6e473b5c61d31a3ab3a90cfb130a147529ff  Table_S2.3.xlsx  (from the zip)
+b9ff018b359d73def057ca543728566396d8df5b367d3fa16702f447582c8eba  Table_S2.4.xlsx  (from the zip)
+Notes: the same tables are the Wiley supporting information of the article (not fetched: Wiley blocks scripted downloads). Table S1: 1767 site rows, 47 data sets (DSID NPW17-xx), 74-198 Ma.

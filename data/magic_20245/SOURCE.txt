@@ -1,0 +1,7 @@
+Dataset: Lhuillier et al. (2025), J. Geophys. Res. Solid Earth 130, e2024JB030928, doi:10.1029/2024JB030928 (Valunistoye, Chukotka, 66-73 Ma lava flows). Data DOI 10.7288/V4/MAGIC/20245.
+Official source: MagIC database (EarthRef), contribution 20245, version 1 (timestamp 2024-11-14T20:57:24Z), https://earthref.org/MagIC/20245
+Retrieval: curl -L "https://api.earthref.org/v1/MagIC/download?id=20245" (returns a zip).
+Retrieved: 2026-12-22 (UTC)
+Files (sha256):
+7afda903ff6823e395885c24e9428207bf87d5a81ccbaad55d67b384a899ae1f  magic_contribution_20245.zip   (zip built per request; hash expected to change)
+b42614e2a49b73f44678dad5dc591e44506236830b73660485f4682f14163d96  20245/magic_contribution_20245.txt   (checked file)

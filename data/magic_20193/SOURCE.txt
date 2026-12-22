@@ -1,0 +1,7 @@
+Dataset: Lhuillier et al. (2024), J. Geophys. Res. Solid Earth 129, e2023JB027550, doi:10.1029/2023JB027550 (Kupol, Okhotsk-Chukotka volcanic belt, 84-89 Ma lava flows).
+Official source: MagIC database (EarthRef), contribution 20193, version 2 (timestamp 2024-07-31T01:34:54Z), https://earthref.org/MagIC/20193
+Retrieval: curl -L "https://api.earthref.org/v1/MagIC/download?id=20193" (returns a zip).
+Retrieved: 2026-12-22 (UTC)
+Files (sha256):
+0c42ef0bca1c35a82f33be3b6e6ed5fbeceb943f160fb23d9246ba51eb856754  magic_contribution_20193.zip   (zip built per request; hash expected to change)
+337b9c0bcce2fe4710282078f83b240de8d2b82cadede04042be33ba8cc43b8b  20193/magic_contribution_20193.txt   (checked file)

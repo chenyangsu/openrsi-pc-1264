@@ -1,0 +1,29 @@
+{
+ "NC1_random_split": {
+  "n_splits": 500,
+  "n_perm": 999,
+  "sizes": [
+   15,
+   48
+  ],
+  "reject_rate": {
+   "T_joint": 0.052,
+   "T_ref": 0.048,
+   "T_dir": 0.034
+  },
+  "reject_rate_any_of_joint_ref": 0.072
+ },
+ "NC2_latitude_matched": {
+  "n_draws": 200,
+  "n_perm": 999,
+  "matched_lam_median": 41.12227956879781,
+  "cns_lam_median": 39.39667817546468,
+  "reject_rate": {
+   "T_joint": 0.0,
+   "T_ref": 0.0,
+   "T_dir": 0.045
+  },
+  "dS_ref_mean": -0.18102214273217668,
+  "dS_ref_sd": 0.6570879402253854
+ }
+}
