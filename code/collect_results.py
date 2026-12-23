@@ -1,4 +1,6 @@
-"""Collect named numbers (3-4 significant figures) from results/raw_*.json into results/results.json."""
+"""Collect named numbers from results/raw_*.json into results/results.json.
+Revision 1: values are written as computed (v1 rounded to 3-4 significant figures); the sig argument of r() is kept
+only so that the call sites are unchanged."""
 import hashlib, json, os, sys
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -18,8 +20,25 @@ def r(x, sig=4):
         return [r(v, sig) for v in x]
     if isinstance(x, (bool, str, int)) and not isinstance(x, float):
         return x
-    x = float(x)
-    return 0.0 if abs(x) < 1e-9 else float(f"{x:.{sig}g}")
+    return float(x)
+
+
+def mc_se(tests, P):
+    """Monte Carlo standard errors of the permutation p-values (binomial, sqrt(p(1-p)/P)) and of the Holm-adjusted
+    p-values (multiplier times the SE of the raw p that sets the adjusted value; 0 when the adjusted p is capped at 1)."""
+    se = lambda p: float(np.sqrt(p * (1 - p) / P))
+    out = {c: {"joint": se(t["p_joint"]), "ref": se(t["p_ref"]), "dir": se(t["p_dir"])} for c, t in tests.items() if t}
+    for fam, keys in (("vgp", ("p_joint", "p_ref")), ("dir", ("p_dir",))):
+        items = [(c, k, tests[c][k]) for c in tests if tests[c] for k in keys]
+        m = len(items); order = np.argsort([x[2] for x in items], kind="stable")
+        run, arg = -1.0, None
+        for rank, i in enumerate(order):
+            v = (m - rank) * items[i][2]
+            if v > run:
+                run, arg = v, (m - rank, items[i][2])
+            c, k, _ = items[i]
+            out[c][k.replace("p_", "") + "_holm"] = 0.0 if run >= 1.0 else float(arg[0] * se(arg[1]))
+    return out
 
 
 lam_ref = main["lam_ref"]
@@ -59,6 +78,7 @@ for c, lab in [("C1", "CNS minus pre-CNS"), ("C2", "CNS minus PSV10 0-10 Ma"), (
               "F_dir": r(t["F_dir"]), "p_dir_perm": r(t["p_dir"], 3), "p_dir_holm": r(t["p_dir_holm"], 3),
               "prespecified_decision": t["decision"]}
 out["comparisons"] = cmp
+out["comparisons_mc_se"] = mc_se(main["tests"], main["n_perm"])
 out["n_permutations"] = main["n_perm"]; out["n_bootstrap"] = main["B"]
 out["negative_controls"] = {
     "NC1_random_splits_of_PSV10": {"n_splits": ctl["NC1_random_split"]["n_splits"], "group_sizes": ctl["NC1_random_split"]["sizes"],
@@ -96,7 +116,15 @@ for k, v in sens.items():
                  "dS_ref_ci95_cluster_boot": {c: r(x["ci95_cluster_boot"]) for c, x in sb.get(k, {}).items()},
                  "p_perm": {c: {"joint": r(t["p_joint"], 3), "ref": r(t["p_ref"], 3), "dir": r(t["p_dir"], 3)} for c, t in v["tests"].items() if t},
                  "p_holm": {c: {"joint": r(t["p_joint_holm"], 3), "ref": r(t["p_ref_holm"], 3), "dir": r(t["p_dir_holm"], 3)} for c, t in v["tests"].items() if t},
-                 "decision": {c: t["decision"] for c, t in v["tests"].items() if t}}
+                 "decision": {c: t["decision"] for c, t in v["tests"].items() if t},
+                 "n_permutations": v.get("n_perm", main["n_perm"]),
+                 "mc_se": mc_se(v["tests"], v.get("n_perm", main["n_perm"]))}
+        if "posthoc" in v:
+            so[k]["posthoc"] = v["posthoc"]
+        if "E24_clusters" in v:
+            so[k]["E24_clusters_in_window"] = v["E24_clusters"]
+            so[k]["E24_n_added"] = int(sum(x["added"] for x in v["E24_clusters"].values()))
+            so[k]["E24_duplicates_excluded"] = v["E24_duplicates_excluded"]
 so["S12_weighted"] = {c: {"tau2_deg2": r(t["tau2"], 3), "dS_ref_deg": r(t["weighted_fit"]["dS_ref"]), "p_joint": r(t["p_joint"], 3), "p_ref": r(t["p_ref"], 3),
                           "p_joint_holm": r(t["p_joint_holm"], 3), "p_ref_holm": r(t["p_ref_holm"], 3)} for c, t in sens["S12_weighted"]["tests"].items()}
 so["S13_leave_one_out"] = {c: {k: r(x, 3) if not isinstance(x, dict) else {kk: (r(vv, 3) if not isinstance(vv, str) else vv) for kk, vv in x.items()} for k, x in t.items()} for c, t in sens["S13_loo"].items()}
@@ -120,6 +148,13 @@ out["deviations_from_prespec"] = [
     "Two-stage bootstrap draws, for each resampled data set, one of its 2000 precomputed site-level resamples at random (equivalent in distribution to fresh resampling).",
     "Power effect directions (not fixed in prespec): CNS S(lambda_ref) reduced via a; CNS b increased.",
     "S7 used 121.4 Ma as the GTS2020 CNS base; opened sources state 121 Ma; no data set has a nominal age in (121, 121.4], so the selection is identical.",
+    "Revision 1 (post hoc, in response to review): PSV10 clusters are defined by citation and coordinates instead of the MagIC location field alone (prespec: cluster = MagIC location); the 21 Kenya rows (sites 1506-1526, doi:10.1029/2009GC002863) filed under location 2-Jan (Jan Mayen) moved to location 60-2.",
+    "Revision 1 (post hoc, in response to review): PSV10 site longitudes corrected from the original-study MagIC contributions: location 46 (32 rows, MagIC 19145) and location 19 (12 rows, MagIC 16342; not in the review) lon -> 360 - lon.",
+    "Revision 1 (post hoc, in response to review): PSV10 site 1777 (CB04, location 35) lon 219.354 (also in the original MagIC 18675; not a sign error) cannot be corrected from a stated value: flagged and excluded; S18 keeps it at the inferred 255.354.",
+    "Revision 1 (post hoc; correction beyond the review): 73 of the 74 PSV10 'SC-' serial-correlation composite rows are dropped because every member flow is also a separate row of the same location (v1 counted those flows twice); SC-017 (single member KG02, not present separately) is kept. The pre-specified F-test grouping is applied to the member flows.",
+    "Revision 1 (post hoc, in response to review): S10_update (and S17) use 1,000,000 cluster-label permutations (v1 S10: 10,000); all other permutation counts and all seeds unchanged.",
+    "Revision 1 (post hoc, in response to review): S15-S17 add the qualifying non-duplicate Engbers et al. 2024 (MagIC 20507) studies to the post-CNS interval; S18 is the CB04 inferred-longitude check; not pre-specified.",
+    "Revision 1: results.json values are unrounded (v1: 3-4 significant figures).",
 ]
 json.dump(out, open(os.path.join(R, "results.json"), "w"), indent=1)
 print(json.dumps(out["comparisons"], indent=1))

@@ -1,0 +1,8 @@
+Dataset: Di Chiara, Speranza, Porreca, Pimentel, D'Ajello Caracciolo, Pacheco (2014), "Constraining chronology and time-space evolution of Holocene volcanic activity on the Capelo Peninsula (Faial Island, Azores): The paleomagnetic contribution", GSA Bulletin 126, 1164-1180, doi:10.1130/B30933.1 (PSV10 location 19).
+Official source: MagIC database (EarthRef), contribution 16342, version 2 (timestamp 2017-10-26T23:19:06.381Z), https://earthref.org/MagIC/16342
+Use: evidence only (site coordinates of the original study) for the PSV10 longitude check; not an analysis input. Added in revision 1 (post hoc, in response to review).
+Retrieval: curl -L "https://api.earthref.org/v1/MagIC/download?id=16342" (returns a zip).
+Retrieved: 2026-12-23 (UTC)
+Files (sha256):
+c4b91f331be9ac6992a1b2569dcf71e795db8bd4f61990a8be14e8fef6e6dcab  magic_contribution_16342.zip   (zip built per request; hash expected to change)
+0acd97d5068b91ec98cbc84691ee005abb8e4f652d38f374fcbe507a93b37b99  16342/magic_contribution_16342.txt   (checked file; begins with a UTF-8 byte-order mark)

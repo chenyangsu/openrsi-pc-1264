@@ -7,9 +7,9 @@
    48
   ],
   "reject_rate": {
-   "T_joint": 0.052,
+   "T_joint": 0.056,
    "T_ref": 0.048,
-   "T_dir": 0.034
+   "T_dir": 0.024
   },
   "reject_rate_any_of_joint_ref": 0.072
  },
@@ -21,9 +21,9 @@
   "reject_rate": {
    "T_joint": 0.0,
    "T_ref": 0.0,
-   "T_dir": 0.045
+   "T_dir": 0.0
   },
-  "dS_ref_mean": -0.18102214273217668,
-  "dS_ref_sd": 0.6570879402253854
+  "dS_ref_mean": 0.19072007149673265,
+  "dS_ref_sd": 0.6801049435381135
  }
 }

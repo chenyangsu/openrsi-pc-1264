@@ -1,0 +1,8 @@
+Dataset: Engbers, Thallner, Bono, Sprain, Murray, Bristol, et al. (2024), "A global paleosecular variation database for the Paleogene: stationary secular variation behavior since the Triassic?", Geochem. Geophys. Geosyst. 25, e2023GC011203, doi:10.1029/2023GC011203 (PSVP database, site level).
+Official source: MagIC database (EarthRef), contribution 20507, version 1 (timestamp 2025-09-03T20:39:34.427Z, contributor @dthallner), data doi:10.7288/v4/magic/20507, https://earthref.org/MagIC/20507
+Retrieval: curl -L "https://api.earthref.org/v1/MagIC/download?id=20507" (returns a zip).
+Retrieved: 2026-12-23 (UTC). Added in revision 1 (post hoc, in response to review).
+Files (sha256):
+41c58937dd977d2045f4d1b88e8f28a867bf3cb5c259f16770e2378c846f8588  magic_contribution_20507.zip   (zip built per request; hash expected to change)
+e63327bfb3e601014a3c3a5e33de0f3a7b2427d55982c9a12c44822484806f2b  20507/magic_contribution_20507.txt   (checked file)
+Contents: 1667 site rows (sites table), 45 location rows; site ages 23.3-82.0 Ma; 110 sites with 74 <= age <= 84 Ma, 378 with 66 <= age <= 84 Ma.

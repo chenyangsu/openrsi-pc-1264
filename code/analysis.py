@@ -153,7 +153,15 @@ SENS = {
     "S4_n5k50": dict(n_min=5), "S5_D19_criteria": dict(n_min=3, k_min=0, sc=False, N_min=9),
     "S6_N25": dict(N_min=25), "S7_GTS2020": dict(windows="GTS2020"), "S8_no_straddle": dict(exclude_straddle=True),
     "S9_DC4": dict(dc_min=4), "S10_update": dict(update=True), "S11_psv10_localities": dict(psv10_merge=True),
+    # revision 1 (post hoc, in response to review): Engbers et al. 2024 (MagIC 20507) post-CNS studies added to POST
+    "S15_E24_74_84": dict(engbers="74_84"), "S16_E24_66_84": dict(engbers="66_84"),
+    "S17_update_E24_66_84": dict(update=True, engbers="66_84"),
+    # revision 1 (post hoc): PSV10 site 1777 (CB04) kept at its inferred longitude (excluded in all other configurations)
+    "S18_CB04_lon_inferred": dict(cb04_lon=255.354),
 }
+POSTHOC = {"S15_E24_74_84", "S16_E24_66_84", "S17_update_E24_66_84", "S18_CB04_lon_inferred"}
+# revision 1 (post hoc, in response to review): more permutations where the Holm p-values were borderline
+P_SENS = {"S10_update": 1000000, "S17_update_E24_66_84": 1000000}
 
 
 def summarize(ct, tests, lam_ref):
@@ -179,9 +187,18 @@ def stage_sens():
     for k, ch in SENS.items():
         cfg = dict(pl.PRIMARY); cfg.update(ch)
         e, meta = pl.build(cfg)
+        log = dict(pl.BUILD_LOG)
         ct, _ = pl.cluster_table(e, meta, cfg["cutoff"])
         ct.to_csv(os.path.join(W, "work", f"clusters_{k}.csv"))
-        out[k] = summarize(ct, pl.all_tests(ct, lam_ref, P_MAIN, np.random.default_rng(2)), lam_ref)
+        P = P_SENS.get(k, P_MAIN)
+        out[k] = summarize(ct, pl.all_tests(ct, lam_ref, P, np.random.default_rng(2)), lam_ref)
+        out[k]["n_perm"] = P
+        if k in POSTHOC:
+            out[k]["posthoc"] = "revision 1, post hoc, in response to review"
+        if cfg.get("engbers"):
+            dup = pl.engbers_duplicates()
+            out[k]["E24_clusters"] = {c: dict(v, added=bool(v["included"])) for c, v in log.items() if c.startswith("E24-")}
+            out[k]["E24_duplicates_excluded"] = dup
         print(k, {c: (v["n"] if v else None) for c, v in out[k]["fits"].items()},
               {c: (round(t["p_joint"], 4), round(t["p_ref"], 4), round(t["p_dir"], 4)) for c, t in out[k]["tests"].items() if t})
     # S12 weighted LS

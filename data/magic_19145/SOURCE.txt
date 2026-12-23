@@ -1,0 +1,8 @@
+Dataset: Michalk, Böhnel, Nowaczyk, Aguírre-Diaz, López-Martínez, Ownby et al. (2013), "Evidence for geomagnetic excursions recorded in Brunhes and Matuyama Chron lavas from the trans-Mexican volcanic belt", J. Geophys. Res. Solid Earth 118, 2648-2669, doi:10.1002/jgrb.50214 (PSV10 location 46).
+Official source: MagIC database (EarthRef), contribution 19145, version 5 (timestamp 2017-10-05T21:20:50.877Z), https://earthref.org/MagIC/19145
+Use: evidence only (site coordinates of the original study) for the PSV10 longitude check; not an analysis input. Added in revision 1 (post hoc, in response to review).
+Retrieval: curl -L "https://api.earthref.org/v1/MagIC/download?id=19145" (returns a zip).
+Retrieved: 2026-12-23 (UTC)
+Files (sha256):
+8589a7d36b63f169ce56aeae5ec9403ea4c114b3580c41396be82e0c8248af29  magic_contribution_19145.zip   (zip built per request; hash expected to change)
+d699ae1869397b776be2fd39f3103512afa6889c650a1588ae388cb310205af2  19145/magic_contribution_19145.txt   (checked file)

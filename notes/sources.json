@@ -33,7 +33,7 @@
   "venue": "Geochemistry, Geophysics, Geosystems 25, e2023GC011203",
   "url_or_doi": "doi:10.1029/2023GC011203",
   "opened": true,
-  "used_for": "Earlier work: PSVP database (84-23 Ma), criteria n>=3,k>=30 (strict n>=5,k>=50), Model G a values compared across 0-320 Ma by overlapping CIs (Table 4); conclusion of no clear PSV-reversal-frequency link. Data (Wiley SI) not retrieved. Read via NVA."
+  "used_for": "Earlier work: PSVP database (84-23 Ma), criteria n>=3,k>=30 (strict n>=5,k>=50), Model G a values compared across 0-320 Ma by overlapping CIs (Table 4); conclusion of no clear PSV-reversal-frequency link. Read via NVA. Revision 1 (post hoc, in response to review): v1 stated the database was not retrievable (Wiley SI); it is publicly archived in MagIC (contribution 20507, doi:10.7288/v4/magic/20507) and was opened from there; its post-CNS studies are used in sensitivities S15-S17."
  },
  {
   "title": "PSV10: a global data set for 0-10 Ma time-averaged field and paleosecular variation studies",
@@ -51,7 +51,7 @@
   "venue": "MagIC database",
   "url_or_doi": "https://earthref.org/MagIC/19621",
   "opened": true,
-  "used_for": "0-10 Ma site data (2475 rows, 83 locations)."
+  "used_for": "0-10 Ma site data (2475 rows, 83 locations). Revision 1 (post hoc, in response to review): clusters by citation and coordinates (21 Kenya rows moved from location 2-Jan to 60-2), lon of locations 46 and 19 corrected, site 1777 (CB04) excluded, 73 of 74 'SC-' serial-correlation composite rows dropped because their member flows are also separate rows."
  },
  {
   "title": "MagIC contribution 20193 v2 (Kupol lava flows)",
@@ -70,6 +70,186 @@
   "url_or_doi": "https://earthref.org/MagIC/20245 (doi:10.7288/V4/MAGIC/20245)",
   "opened": true,
   "used_for": "66-73 Ma high-latitude site data (136 flows + 19 groups); sensitivity S10 and validation."
+ },
+ {
+  "title": "MagIC contribution 20507 v1 (Engbers et al. 2024 PSVP database, site level)",
+  "authors": "MagIC / EarthRef (contributor D. Thallner)",
+  "year": 2025,
+  "venue": "MagIC database",
+  "url_or_doi": "https://earthref.org/MagIC/20507 (doi:10.7288/v4/magic/20507)",
+  "opened": true,
+  "used_for": "Revision 1 (post hoc, in response to review): 1667 site rows, 23.3-82.0 Ma, 47 (location, citation) clusters; post-CNS studies (median site age 66-84 Ma) screened with the primary site criteria, SC grouping and N>=10; non-duplicate qualifying studies added to POST in S16/S17 (none qualify in 74-84 Ma, S15). Longitudes of 'Cordillera' and 'Montana' corrected (sign)."
+ },
+ {
+  "title": "MagIC contribution 19145 v5 (Michalk et al. 2013, trans-Mexican volcanic belt lavas)",
+  "authors": "MagIC / EarthRef",
+  "year": 2017,
+  "venue": "MagIC database",
+  "url_or_doi": "https://earthref.org/MagIC/19145",
+  "opened": true,
+  "used_for": "Revision 1 (post hoc, in response to review): evidence only. Original site coordinates; all 32 PSV10 location-46 sites have lon = 360 - PSV10 lon (same lat); PSV10 46 longitudes corrected."
+ },
+ {
+  "title": "MagIC contribution 18675 v7 (Petronille et al. 2005, Ceboruco-San Pedro lavas)",
+  "authors": "MagIC / EarthRef",
+  "year": 2011,
+  "venue": "MagIC database",
+  "url_or_doi": "https://earthref.org/MagIC/18675",
+  "opened": true,
+  "used_for": "Revision 1 (post hoc, in response to review): evidence only. Site CB04 (PSV10 site 1777) has lon 219.354 here too (not a sign error); its published VGP (-86.5, 66.6) needs a site lon near 255.4 (other 16 sites 255.05-255.64 E). CB04 flagged and excluded; inferred lon 255.354 used only in sensitivity S18."
+ },
+ {
+  "title": "MagIC contribution 16342 v2 (Di Chiara et al. 2014, Capelo Peninsula, Faial, Azores)",
+  "authors": "MagIC / EarthRef",
+  "year": 2017,
+  "venue": "MagIC database",
+  "url_or_doi": "https://earthref.org/MagIC/16342",
+  "opened": true,
+  "used_for": "Revision 1 (post hoc, in response to review): evidence only. Original site lons 331.17-331.26 E; PSV10 location 19 lons 28.76-28.82 E = 360 - original; corrected."
+ },
+ {
+  "title": "MagIC contribution 17586 v3 (Wynne et al. 1998, legacy locations entry)",
+  "authors": "MagIC / EarthRef",
+  "year": 2006,
+  "venue": "MagIC database",
+  "url_or_doi": "https://earthref.org/MagIC/17586",
+  "opened": true,
+  "used_for": "Revision 1 (post hoc, in response to review): evidence only. Carmacks Group at 62.0 N, 223.0 E; Engbers 'Cordillera' site lons 136.27-138.10 E corrected to 221.90-223.73 E."
+ },
+ {
+  "title": "Equatorial paleomagnetic time-averaged field results from 0-5 Ma lavas from Kenya and the latitudinal variation of angular dispersion",
+  "authors": "Opdyke, N. D.; Kent, D. V.; Huang, K.; Foster, D. A.; Patel, J. P.",
+  "year": 2010,
+  "venue": "Geochemistry, Geophysics, Geosystems 11",
+  "url_or_doi": "doi:10.1029/2009GC002863",
+  "opened": true,
+  "used_for": "Revision 1 (post hoc, in response to review): ONLY Crossref metadata (title, authors, venue, abstract where given) opened; full text not read. Two sampling regions (Mount Kenya on the equator; Loiyangalani, ~3 N): supports moving the 21 equatorial Kenya rows (lat -0.55 to 0.29) to PSV10 location 60-2."
+ },
+ {
+  "title": "In search of long-term hemispheric asymmetry in the geomagnetic field: Results from high northern latitudes",
+  "authors": "Cromwell, G.; Tauxe, L.; Staudigel, H.; Constable, C. G.; Koppers, A. A. P.; Pedersen, R.-B.",
+  "year": 2013,
+  "venue": "Geochemistry, Geophysics, Geosystems 14, 3234-3249",
+  "url_or_doi": "doi:10.1002/ggge.20174",
+  "opened": true,
+  "used_for": "Revision 1 (post hoc, in response to review): ONLY Crossref metadata (title, authors, venue, abstract where given) opened; full text not read. Jan Mayen (71 N) and Spitsbergen (79 N) study: citation of PSV10 locations 1-Jan and 2-Jan."
+ },
+ {
+  "title": "Evidence for geomagnetic excursions recorded in Brunhes and Matuyama Chron lavas from the trans-Mexican volcanic belt",
+  "authors": "Michalk, D. M.; Böhnel, H. N.; Nowaczyk, N. R.; et al.",
+  "year": 2013,
+  "venue": "Journal of Geophysical Research: Solid Earth 118, 2648-2669",
+  "url_or_doi": "doi:10.1002/jgrb.50214",
+  "opened": true,
+  "used_for": "Revision 1 (post hoc, in response to review): ONLY Crossref metadata (title, authors, venue, abstract where given) opened; full text not read. Confirms PSV10 location 46 is in Mexico (TMVB), not at 97-105 E."
+ },
+ {
+  "title": "Paleomagnetism of Ar-Ar dated lava flows from the Ceboruco-San Pedro volcanic field (western Mexico)",
+  "authors": "Petronille, M.; Goguitchaichvili, A.; Henry, B.; et al.",
+  "year": 2005,
+  "venue": "Journal of Geophysical Research: Solid Earth 110",
+  "url_or_doi": "doi:10.1029/2004JB003321",
+  "opened": true,
+  "used_for": "Revision 1 (post hoc, in response to review): ONLY Crossref metadata (title, authors, venue, abstract where given) opened; full text not read. PSV10 location 35; reverse flows dated 623 and 614 ka (CB04 age 0.614 Ma)."
+ },
+ {
+  "title": "Constraining chronology and time-space evolution of Holocene volcanic activity on the Capelo Peninsula (Faial Island, Azores): The paleomagnetic contribution",
+  "authors": "Di Chiara, A.; Speranza, F.; Porreca, M.; Pimentel, A.; D'Ajello Caracciolo, F.; Pacheco, J.",
+  "year": 2014,
+  "venue": "GSA Bulletin 126, 1164-1180",
+  "url_or_doi": "doi:10.1130/B30933.1",
+  "opened": true,
+  "used_for": "Revision 1 (post hoc, in response to review): ONLY Crossref metadata (title, authors, venue, abstract where given) opened; full text not read. Confirms PSV10 location 19 is on Faial (~28.8 W)."
+ },
+ {
+  "title": "Paleomagnetism of the Eastern Alkaline Province (Mexico)",
+  "authors": "Goguitchaichvili, A.; Petronille, M.; Henry, B.; et al.",
+  "year": 2007,
+  "venue": "Earth, Planets and Space 59, 775-783",
+  "url_or_doi": "doi:10.1186/BF03352740",
+  "opened": true,
+  "used_for": "Revision 1 (post hoc, in response to review): ONLY Crossref metadata (title, authors, venue, abstract where given) opened; full text not read. PSV10 location 31: site coordinates (96.6-98.6 W) fit the study area; locations-table point does not (no change)."
+ },
+ {
+  "title": "Paleosecular variation record of geomagnetic full vector during late Miocene, from the Nayarit area, Mexico",
+  "authors": "Goguitchaichvili, A.; Alva Valdivia, L.; Rosas Elguera, J.; et al.",
+  "year": 2002,
+  "venue": "Physics of the Earth and Planetary Interiors 134, 71-88",
+  "url_or_doi": "doi:10.1016/S0031-9201(02)00096-1",
+  "opened": true,
+  "used_for": "Revision 1 (post hoc, in response to review): ONLY Crossref metadata (title, authors, venue, abstract where given) opened; full text not read. PSV10 location 42: site coordinates (105.2 W) fit Nayarit; locations-table point does not (no change)."
+ },
+ {
+  "title": "The big flush: paleomagnetic signature of a 70 Ma regional hydrothermal event in displaced rocks of the northern Canadian Cordillera",
+  "authors": "Wynne, P. J.; Enkin, R. J.; Baker, J.; Johnston, S. T.; Hart, C. J. R.",
+  "year": 1998,
+  "venue": "Canadian Journal of Earth Sciences 35, 657-671",
+  "url_or_doi": "doi:10.1139/e98-014",
+  "opened": true,
+  "used_for": "Revision 1 (post hoc, in response to review): ONLY Crossref metadata (title, authors, venue, abstract where given) opened; full text not read. Engbers 'Cordillera' (Carmacks Group lavas, ~70 Ma) is in the Yukon (W longitudes)."
+ },
+ {
+  "title": "A new Late Cretaceous paleomagnetic pole from the Adel Mountains, west central Montana",
+  "authors": "Gunderson, J. A.; Sheriff, S. D.",
+  "year": 1991,
+  "venue": "Journal of Geophysical Research: Solid Earth 96, 317-326",
+  "url_or_doi": "doi:10.1029/90JB01963",
+  "opened": true,
+  "used_for": "Revision 1 (post hoc, in response to review): ONLY Crossref metadata (title, authors, venue, abstract where given) opened; full text not read. Engbers 'Montana' = D19 NPW17-41 (duplicate); W longitudes."
+ },
+ {
+  "title": "New paleomagnetic data on Late Cretaceous Chukotka volcanics",
+  "authors": "Lebedev, I. E.; Tikhomirov, P. L.; Pasenko, A. M.; Eid, B.; Lhuillier, F.; Pavlov, V. E.",
+  "year": 2021,
+  "venue": "Izvestiya, Physics of the Solid Earth 57, 232-246",
+  "url_or_doi": "doi:10.1134/S1069351321020014",
+  "opened": true,
+  "used_for": "Revision 1 (post hoc, in response to review): ONLY Crossref metadata (title, authors, venue, abstract where given) opened; full text not read. Engbers 'Chukotka' (sections VP3, VP4): same sections and sites as Lhuillier et al. 2025 Valunistoye (MagIC 20245); excluded as duplicate."
+ },
+ {
+  "title": "Active concomitant counterclockwise rotation and northwards translation of Africa during the Albian-Campanian time: Wadi Natash alkaline volcanic province (104-78 Ma)",
+  "authors": "Lotfy, H. I.",
+  "year": 2011,
+  "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology 310, 176-190",
+  "url_or_doi": "doi:10.1016/j.palaeo.2011.07.005",
+  "opened": true,
+  "used_for": "Revision 1 (post hoc, in response to review): ONLY Crossref metadata (title, authors, venue, abstract where given) opened; full text not read. Engbers 'South Eastern Desert' (82 Ma): only non-duplicate study in 74-84 Ma; fails N>=10."
+ },
+ {
+  "title": "Determination of rapid Deccan eruptions across the Cretaceous-Tertiary boundary using paleomagnetic secular variation: Results from a 1200-m-thick section in the Mahabaleshwar escarpment",
+  "authors": "Chenet, A.-L.; Fluteau, F.; Courtillot, V.; Gérard, M.; Subbarao, K. V.",
+  "year": 2008,
+  "venue": "Journal of Geophysical Research: Solid Earth 113",
+  "url_or_doi": "doi:10.1029/2006JB004635",
+  "opened": true,
+  "used_for": "Revision 1 (post hoc, in response to review): ONLY Crossref metadata (title, authors, venue, abstract where given) opened; full text not read. Engbers 'Deccan Traps' (66.0 Ma); added in S16/S17."
+ },
+ {
+  "title": "Determination of rapid Deccan eruptions across the Cretaceous-Tertiary boundary using paleomagnetic secular variation: 2. Constraints from analysis of eight new sections and synthesis for a 3500-m-thick composite section",
+  "authors": "Chenet, A.-L.; Courtillot, V.; Fluteau, F.; et al.",
+  "year": 2009,
+  "venue": "Journal of Geophysical Research: Solid Earth 114",
+  "url_or_doi": "doi:10.1029/2008JB005644",
+  "opened": true,
+  "used_for": "Revision 1 (post hoc, in response to review): ONLY Crossref metadata (title, authors, venue, abstract where given) opened; full text not read. Engbers 'Deccan Traps' (66.0 Ma); added in S16/S17."
+ },
+ {
+  "title": "A detailed paleomagnetic and rock-magnetic investigation around Cretaceous-Paleogene boundary: the Autlan (Western Mexico) volcanic sequence revisited",
+  "authors": "Cervantes-Solano, M.; Kapper, L.; Goguitchaichvili, A.; et al.",
+  "year": 2017,
+  "venue": "Studia Geophysica et Geodaetica 61, 233-248",
+  "url_or_doi": "doi:10.1007/s11200-016-1027-x",
+  "opened": true,
+  "used_for": "Revision 1 (post hoc, in response to review): ONLY Crossref metadata (title, authors, venue, abstract where given) opened; full text not read. Engbers 'Autlan Volcanic Sequence' (67.4 Ma); added in S16/S17."
+ },
+ {
+  "title": "Paleomagnetic and geochronologic results of latest Cretaceous lava flows from the Lhasa Terrane and their tectonic implications",
+  "authors": "Ma, Y.; Yang, T.; Bian, W.; et al.",
+  "year": 2017,
+  "venue": "Journal of Geophysical Research: Solid Earth 122, 8786-8809",
+  "url_or_doi": "doi:10.1002/2017JB014743",
+  "opened": true,
+  "used_for": "Revision 1 (post hoc, in response to review): ONLY Crossref metadata (title, authors, venue, abstract where given) opened; full text not read. Engbers 'Shiquanhe' (69.5 Ma median); added in S16/S17."
  },
  {
   "title": "OpenRSI Physics Commons problem PC-1264 (problem.json) and commons_contributions.json; GitHub issue search OpenRSI-Foundation/physics-commons",

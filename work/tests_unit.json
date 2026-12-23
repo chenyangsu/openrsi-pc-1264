@@ -1,0 +1,157 @@
+{
+ "test_vgp_vs_d19": {
+  "passed": true,
+  "details": null
+ },
+ "test_vgp_vs_lhuillier": {
+  "passed": true,
+  "details": null
+ },
+ "test_S_fisher": {
+  "passed": true,
+  "details": null
+ },
+ "test_within_site_correction": {
+  "passed": true,
+  "details": null
+ },
+ "test_sc_group": {
+  "passed": true,
+  "details": null
+ },
+ "test_grid_vs_ls": {
+  "passed": true,
+  "details": null
+ },
+ "test_holm": {
+  "passed": true,
+  "details": null
+ },
+ "test_psv10_clusters": {
+  "passed": true,
+  "details": {
+   "n_clusters": 83,
+   "max_citations_per_cluster": 1,
+   "max_site_distance_from_cluster_mean_deg": 4.550900758616314,
+   "worst_cluster": "PSV10-5",
+   "kenya_rows_1506_1526_cluster": [
+    "PSV10-60-2"
+   ],
+   "n_kenya_rows": 21,
+   "jan_mayen_citations": [
+    "10.1002/ggge.20174"
+   ],
+   "flagged_rows": [
+    {
+     "cluster": "PSV10-35",
+     "site": "1777",
+     "lat": 21.071,
+     "lon": 219.354,
+     "flag": "CB04_lon_unverified"
+    }
+   ],
+   "sc_composites": {
+    "n_sc_rows": 74,
+    "n_locations_with_sc": 23,
+    "n_listed_members": 415,
+    "n_dropped": 73,
+    "kept": [
+     {
+      "site": "SC-017",
+      "location": "2",
+      "members": "KG02",
+      "missing": [
+       "KG02"
+      ]
+     }
+    ],
+    "rule": "drop an SC- composite when every listed member flow is a separate row of the same location (flow names compared after undoing spreadsheet date conversion, e.g. '4-Jan' = '1-4'); keep it otherwise",
+    "n_rows_after": 2402,
+    "n_rows_before": 2475,
+    "n_sc_rows_left": 1
+   }
+  }
+ },
+ "test_psv10_lon_evidence": {
+  "passed": true,
+  "details": {
+   "PSV10-46_vs_MagIC19145": {
+    "n_sites": 32,
+    "max_abs_lon_diff_deg": 3.00000237984932e-08,
+    "max_abs_lat_diff_deg": 0.0,
+    "lon_range": [
+     255.207,
+     262.85023333
+    ]
+   },
+   "PSV10-19_vs_MagIC16342": {
+    "n_sites": 12,
+    "max_abs_lon_diff_deg": 3.333354925416643e-09,
+    "max_abs_lat_diff_deg": 3.33333360913457e-09,
+    "lon_range": [
+     331.18094,
+     331.24477
+    ],
+    "note": "PSV10 rows that combine several original sites compared with the mean of those sites"
+   },
+   "PSV10-35_site1777_CB04_vs_MagIC18675": {
+    "published_vgp": [
+     -86.5,
+     66.6
+    ],
+    "lon_in_PSV10_and_MagIC18675": 219.354,
+    "vgp_misfit_deg_with_lon_219_354": 2.1660612491527225,
+    "vgp_misfit_deg_with_lon_140_646": 5.8535003098301654,
+    "vgp_misfit_deg_with_inferred_lon": 0.06670642761029547,
+    "inferred_lon": 255.354,
+    "lon_minimizing_vgp_misfit": 255.74700000002744,
+    "min_vgp_misfit_deg": 0.06233534642633643,
+    "vgp_misfit_deg_other_16_sites": {
+     "median": 0.0947540342093531,
+     "max": 0.30256348881304
+    },
+    "lon_range_other_sites": [
+     255.054,
+     255.642
+    ],
+    "revision_1_treatment": "flagged and excluded (primary); inferred lon in sensitivity S18 only",
+    "flag_in_load": "CB04_lon_unverified"
+   }
+  }
+ },
+ "test_engbers": {
+  "passed": true,
+  "details": {
+   "n_sites": 1667,
+   "age_min": 23.3,
+   "age_max": 82.0,
+   "n_74_84": 110,
+   "n_66_84": 378,
+   "n_location_citation_clusters": 47,
+   "Cordillera_vs_MagIC17586_Carmacks": {
+    "carmacks_lat_lon": [
+     62.0,
+     223.0
+    ],
+    "rev1_lat_range": [
+     62.17,
+     62.46
+    ],
+    "rev1_lon_range": [
+     221.9,
+     223.73
+    ]
+   },
+   "Montana_vs_D19_NPW17-41": {
+    "d19_lon_range": [
+     248.01999999999998,
+     248.26
+    ],
+    "rev1_lon_range": [
+     248.01999999999998,
+     248.24
+    ]
+   }
+  }
+ }
+}

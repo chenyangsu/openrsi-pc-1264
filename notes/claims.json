@@ -3,60 +3,1972 @@
   "claim": "The uniform pipeline reproduces Doubrovine et al. (2019) data-set results and Model G fits from their site-level Table S1.",
   "evidence": "47/47 data sets match N under Vandamme, 45 deg and no cutoff; |Sb - published| max 0.08 deg; Model G fits of the published Sb/latitudes reproduce Table 2 (e.g. CNS 45 deg a 11.14, b 0.212 vs 11.1, 0.21; pre-CNS 14.91, 0.000 vs 14.9, 0.00). results/validation.json, fig4.",
   "scope_limits": "Validation of computation only; uses D19's own criteria (n>=3, no k cut). Direction-space sb with no cutoff differs by up to 3.2 deg for 3 sets (polarity flipping convention).",
-  "status": "numerical"
+  "status": "numerical",
+  "values": {
+   "N_match_45": {
+    "value": "47/47",
+    "v1": "47/47",
+    "path": "results/results.json:validation.D19_dataset_N_match.45.0"
+   },
+   "Sb_max_abs_diff_45_deg": {
+    "value": 0.08,
+    "v1": 0.08,
+    "path": "results/results.json:validation.D19_dataset_Sb_max_abs_diff_deg.45.0"
+   },
+   "CNS_45_a_from_published_Sb": {
+    "value": 11.14,
+    "v1": 11.1,
+    "path": "results/results.json:validation.D19_Table2_modelG_from_published_Sb.CNS|45.0.a"
+   },
+   "CNS_45_b_from_published_Sb": {
+    "value": 0.212,
+    "v1": 0.212,
+    "path": "results/results.json:validation.D19_Table2_modelG_from_published_Sb.CNS|45.0.b"
+   },
+   "PRE_45_a_from_published_Sb": {
+    "value": 14.91,
+    "v1": 14.9,
+    "path": "results/results.json:validation.D19_Table2_modelG_from_published_Sb.PRE|45.0.a"
+   },
+   "PRE_45_b_from_published_Sb": {
+    "value": 0.0,
+    "v1": 0.0,
+    "path": "results/results.json:validation.D19_Table2_modelG_from_published_Sb.PRE|45.0.b"
+   }
+  }
  },
  {
   "claim": "Lhuillier et al. (2025) Valunistoye and Lhuillier et al. (2024) Kupol SB values are reproduced from MagIC 20245 and 20193 with the authors' directional groups.",
   "evidence": "Valunistoye: N 112 / SB 33.0 (pub 32.9), Vandamme N 103 / 25.6 (pub 25.3), 45 deg N 99 / 24.2 (pub N 100 / 24.2); Kupol N 57 / 21.4 (pub 21.5). results/validation.json.",
   "scope_limits": "One unit differs in N at 45 deg; Vandamme SB differs by 0.3 deg (cutoff 51.6 vs 51 deg).",
-  "status": "numerical"
+  "status": "numerical",
+  "values": {
+   "Valunistoye_45": {
+    "value": {
+     "N": 99,
+     "SB": 24.18,
+     "published": [
+      100,
+      24.2
+     ]
+    },
+    "v1": {
+     "N": 99,
+     "SB": 24.2,
+     "published": [
+      100,
+      24.2
+     ]
+    },
+    "path": "results/results.json:validation.Lhuillier2025_Valunistoye_SB.45.0"
+   },
+   "Valunistoye_vd": {
+    "value": {
+     "N": 103,
+     "SB": 25.58,
+     "published": [
+      103,
+      25.3
+     ]
+    },
+    "v1": {
+     "N": 103,
+     "SB": 25.6,
+     "published": [
+      103,
+      25.3
+     ]
+    },
+    "path": "results/results.json:validation.Lhuillier2025_Valunistoye_SB.vd"
+   },
+   "Valunistoye_none": {
+    "value": {
+     "N": 112,
+     "SB": 33.03,
+     "published": [
+      112,
+      32.9
+     ]
+    },
+    "v1": {
+     "N": 112,
+     "SB": 33.0,
+     "published": [
+      112,
+      32.9
+     ]
+    },
+    "path": "results/results.json:validation.Lhuillier2025_Valunistoye_SB.None"
+   },
+   "Kupol_45": {
+    "value": {
+     "N": 57,
+     "SB": 21.42,
+     "published": [
+      57,
+      21.5
+     ]
+    },
+    "v1": {
+     "N": 57,
+     "SB": 21.4,
+     "published": [
+      57,
+      21.5
+     ]
+    },
+    "path": "results/results.json:validation.Lhuillier2024_Kupol_SB_45deg"
+   }
+  }
  },
  {
   "claim": "D19 Table S2 lists paleolatitude 45.8 deg for the SE Artz Bogd data set (NPW17-71, 117.5 Ma), but its own mean inclination (73.8 deg) and mean pole imply 59.9-60.5 deg; this entry alone shifts the D19 CNS 45-deg Model G fit from (11.35, 0.196) to their published (11.1, 0.21).",
   "evidence": "Recomputed lambda 60.5 deg from Table S1 sites and from D19's own Slat/Slon and pole; substituting 45.8 reproduces (11.15, 0.212). results/validation.json; log.md 09:24.",
   "scope_limits": "Effect on D19 conclusions is small (b within its CI); cause (transcription vs. other) unknown.",
-  "status": "numerical"
+  "status": "numerical",
+  "values": {
+   "note": {
+    "value": "D19 Table S2 Lat 45.8 deg is inconsistent with its own mean inclination 73.8 deg (-> 59.9) and mean pole (-> 60.5); substituting 45.8 reproduces D19 Table 2 CNS 45-deg fit (11.15, 0.212)",
+    "v1": "D19 Table S2 Lat 45.8 deg is inconsistent with its own mean inclination 73.8 deg (-> 59.9) and mean pole (-> 60.5); substituting 45.8 reproduces D19 Table 2 CNS 45-deg fit (11.15, 0.212)",
+    "path": "results/results.json:validation.D19_NPW17-71_paleolatitude"
+   },
+   "CNS_45_recomputed_a": {
+    "value": 11.35,
+    "v1": 11.3,
+    "path": "results/results.json:validation.D19_modelG_recomputed_Sb.CNS|45.0.a"
+   },
+   "CNS_45_recomputed_b": {
+    "value": 0.196,
+    "v1": 0.196,
+    "path": "results/results.json:validation.D19_modelG_recomputed_Sb.CNS|45.0.b"
+   }
+  }
  },
  {
-  "claim": "Under one pre-specified set of criteria applied to all intervals (n>=4, k>=50, F-test serial-correlation grouping, N>=10, fixed 45 deg cutoff), Model G for the CNS (15 data sets, 322 units, |lambda| 6.7-68 deg) is a = 8.81 deg (two-stage bootstrap 95% CI 5.03-11.5), b = 0.273 (0.170-0.331), S(39.4 deg) = 13.9 deg (11.7-15.3); pre-CNS (12 sets): a 15.7 (11.0-16.6), b 0.00 (0.00-0.31); PSV10 0-10 Ma (63 studies): a 13.1 (11.2-14.3), b 0.265 (0.200-0.308), S(39.4) 16.75 (15.2-17.4).",
+  "claim": "Primary Model G fits (n>=4, k>=50, F-test serial-correlation grouping, N>=10, fixed 45 deg cutoff) for CNS, pre-CNS, post-CNS and PSV10 0-10 Ma; revision 1 changes only the PSV10 0-10 Ma fit (PSV10 clusters by citation and coordinates, corrected longitudes).",
   "evidence": "results/results.json 'intervals'; fig1.",
   "scope_limits": "9 of 15 CNS sets have N<25; post-CNS has only 3 sets (fit not informative). Model G misfit (RMS 2.9-3.8 deg) exceeds within-set sampling error (excess variance tau^2 ~9-11 deg^2).",
-  "status": "numerical"
+  "status": "numerical",
+  "values": {
+   "CNS_n_datasets": {
+    "value": 15,
+    "v1": 15,
+    "path": "results/results.json:intervals.CNS.n_datasets"
+   },
+   "CNS_N_after_cutoff": {
+    "value": 322,
+    "v1": 322,
+    "path": "results/results.json:intervals.CNS.N_after_cutoff"
+   },
+   "CNS_lambda_range_deg": {
+    "value": [
+     6.663869118673205,
+     68.04106253341811
+    ],
+    "v1": [
+     6.66,
+     68.0
+    ],
+    "path": "results/results.json:intervals.CNS.lambda_range_deg"
+   },
+   "CNS_n_datasets_N_lt_25": {
+    "value": 9,
+    "v1": 9,
+    "path": "results/results.json:intervals.CNS.n_datasets_N_lt_25"
+   },
+   "CNS_a_deg": {
+    "value": 8.807863282524268,
+    "v1": 8.808,
+    "path": "results/results.json:intervals.CNS.a_deg"
+   },
+   "CNS_a_ci95_two_stage": {
+    "value": [
+     5.032132215125529,
+     11.484984813344509
+    ],
+    "v1": [
+     5.032,
+     11.48
+    ],
+    "path": "results/results.json:intervals.CNS.a_ci95_two_stage"
+   },
+   "CNS_b": {
+    "value": 0.27279885426349587,
+    "v1": 0.2728,
+    "path": "results/results.json:intervals.CNS.b"
+   },
+   "CNS_b_ci95_two_stage": {
+    "value": [
+     0.16990933618844073,
+     0.3311436771804359
+    ],
+    "v1": [
+     0.1699,
+     0.3311
+    ],
+    "path": "results/results.json:intervals.CNS.b_ci95_two_stage"
+   },
+   "CNS_S_at_lambda_ref_deg": {
+    "value": 13.895480880153713,
+    "v1": 13.9,
+    "path": "results/results.json:intervals.CNS.S_at_lambda_ref_deg"
+   },
+   "CNS_S_at_lambda_ref_ci95_two_stage": {
+    "value": [
+     11.653832522644155,
+     15.266761707930536
+    ],
+    "v1": [
+     11.65,
+     15.27
+    ],
+    "path": "results/results.json:intervals.CNS.S_at_lambda_ref_ci95_two_stage"
+   },
+   "CNS_modelG_rms_deg": {
+    "value": 2.870094365186396,
+    "v1": 2.87,
+    "path": "results/results.json:intervals.CNS.modelG_rms_deg"
+   },
+   "PRE_n_datasets": {
+    "value": 12,
+    "v1": 12,
+    "path": "results/results.json:intervals.PRE.n_datasets"
+   },
+   "PRE_N_after_cutoff": {
+    "value": 522,
+    "v1": 522,
+    "path": "results/results.json:intervals.PRE.N_after_cutoff"
+   },
+   "PRE_lambda_range_deg": {
+    "value": [
+     16.57230393720434,
+     54.0074555412834
+    ],
+    "v1": [
+     16.6,
+     54.0
+    ],
+    "path": "results/results.json:intervals.PRE.lambda_range_deg"
+   },
+   "PRE_n_datasets_N_lt_25": {
+    "value": 9,
+    "v1": 9,
+    "path": "results/results.json:intervals.PRE.n_datasets_N_lt_25"
+   },
+   "PRE_a_deg": {
+    "value": 15.68349044192037,
+    "v1": 15.68,
+    "path": "results/results.json:intervals.PRE.a_deg"
+   },
+   "PRE_a_ci95_two_stage": {
+    "value": [
+     10.972209569411158,
+     16.643162541365324
+    ],
+    "v1": [
+     10.97,
+     16.64
+    ],
+    "path": "results/results.json:intervals.PRE.a_ci95_two_stage"
+   },
+   "PRE_b": {
+    "value": 1.5057931046305518e-15,
+    "v1": 0.0,
+    "path": "results/results.json:intervals.PRE.b"
+   },
+   "PRE_b_ci95_two_stage": {
+    "value": [
+     1.179147248393906e-19,
+     0.3114772017015854
+    ],
+    "v1": [
+     0.0,
+     0.3115
+    ],
+    "path": "results/results.json:intervals.PRE.b_ci95_two_stage"
+   },
+   "PRE_S_at_lambda_ref_deg": {
+    "value": 15.68349044192037,
+    "v1": 15.68,
+    "path": "results/results.json:intervals.PRE.S_at_lambda_ref_deg"
+   },
+   "PRE_S_at_lambda_ref_ci95_two_stage": {
+    "value": [
+     12.86564180377407,
+     17.667862014277098
+    ],
+    "v1": [
+     12.87,
+     17.67
+    ],
+    "path": "results/results.json:intervals.PRE.S_at_lambda_ref_ci95_two_stage"
+   },
+   "PRE_modelG_rms_deg": {
+    "value": 3.02146148653728,
+    "v1": 3.021,
+    "path": "results/results.json:intervals.PRE.modelG_rms_deg"
+   },
+   "POST_n_datasets": {
+    "value": 3,
+    "v1": 3,
+    "path": "results/results.json:intervals.POST.n_datasets"
+   },
+   "POST_N_after_cutoff": {
+    "value": 46,
+    "v1": 46,
+    "path": "results/results.json:intervals.POST.N_after_cutoff"
+   },
+   "POST_lambda_range_deg": {
+    "value": [
+     23.225432964545206,
+     53.37459486429186
+    ],
+    "v1": [
+     23.2,
+     53.4
+    ],
+    "path": "results/results.json:intervals.POST.lambda_range_deg"
+   },
+   "POST_n_datasets_N_lt_25": {
+    "value": 3,
+    "v1": 3,
+    "path": "results/results.json:intervals.POST.n_datasets_N_lt_25"
+   },
+   "POST_a_deg": {
+    "value": 16.428115403450654,
+    "v1": 16.43,
+    "path": "results/results.json:intervals.POST.a_deg"
+   },
+   "POST_a_ci95_two_stage": {
+    "value": [
+     5.095464419393775e-12,
+     19.5325719115336
+    ],
+    "v1": [
+     0.0,
+     19.53
+    ],
+    "path": "results/results.json:intervals.POST.a_ci95_two_stage"
+   },
+   "POST_b": {
+    "value": 0.051134952595864834,
+    "v1": 0.05113,
+    "path": "results/results.json:intervals.POST.b"
+   },
+   "POST_b_ci95_two_stage": {
+    "value": [
+     6.36295065288226e-18,
+     0.3654249948596038
+    ],
+    "v1": [
+     0.0,
+     0.3654
+    ],
+    "path": "results/results.json:intervals.POST.b_ci95_two_stage"
+   },
+   "POST_S_at_lambda_ref_deg": {
+    "value": 16.551174472403222,
+    "v1": 16.55,
+    "path": "results/results.json:intervals.POST.S_at_lambda_ref_deg"
+   },
+   "POST_S_at_lambda_ref_ci95_two_stage": {
+    "value": [
+     10.791729565461134,
+     19.88810753097192
+    ],
+    "v1": [
+     10.79,
+     19.89
+    ],
+    "path": "results/results.json:intervals.POST.S_at_lambda_ref_ci95_two_stage"
+   },
+   "POST_modelG_rms_deg": {
+    "value": 1.8524089615933403,
+    "v1": 1.852,
+    "path": "results/results.json:intervals.POST.modelG_rms_deg"
+   },
+   "RECENT_n_datasets": {
+    "value": 63,
+    "v1": 63,
+    "path": "results/results.json:intervals.RECENT.n_datasets"
+   },
+   "RECENT_N_after_cutoff": {
+    "value": 1509,
+    "v1": 1560,
+    "path": "results/results.json:intervals.RECENT.N_after_cutoff"
+   },
+   "RECENT_lambda_range_deg": {
+    "value": [
+     0.30777464073453586,
+     72.0623846465821
+    ],
+    "v1": [
+     0.17,
+     72.1
+    ],
+    "path": "results/results.json:intervals.RECENT.lambda_range_deg"
+   },
+   "RECENT_n_datasets_N_lt_25": {
+    "value": 42,
+    "v1": 40,
+    "path": "results/results.json:intervals.RECENT.n_datasets_N_lt_25"
+   },
+   "RECENT_a_deg": {
+    "value": 13.14502071006102,
+    "v1": 13.1,
+    "path": "results/results.json:intervals.RECENT.a_deg"
+   },
+   "RECENT_a_ci95_two_stage": {
+    "value": [
+     11.131602851174492,
+     14.418002991894118
+    ],
+    "v1": [
+     11.15,
+     14.27
+    ],
+    "path": "results/results.json:intervals.RECENT.a_ci95_two_stage"
+   },
+   "RECENT_b": {
+    "value": 0.2673947879707177,
+    "v1": 0.2651,
+    "path": "results/results.json:intervals.RECENT.b"
+   },
+   "RECENT_b_ci95_two_stage": {
+    "value": [
+     0.19933230637502544,
+     0.30716723565054616
+    ],
+    "v1": [
+     0.2002,
+     0.3076
+    ],
+    "path": "results/results.json:intervals.RECENT.b_ci95_two_stage"
+   },
+   "RECENT_S_at_lambda_ref_deg": {
+    "value": 16.8453718260606,
+    "v1": 16.75,
+    "path": "results/results.json:intervals.RECENT.S_at_lambda_ref_deg"
+   },
+   "RECENT_S_at_lambda_ref_ci95_two_stage": {
+    "value": [
+     15.309870847792187,
+     17.55363740376774
+    ],
+    "v1": [
+     15.2,
+     17.43
+    ],
+    "path": "results/results.json:intervals.RECENT.S_at_lambda_ref_ci95_two_stage"
+   },
+   "RECENT_modelG_rms_deg": {
+    "value": 3.815429754494202,
+    "v1": 3.827,
+    "path": "results/results.json:intervals.RECENT.modelG_rms_deg"
+   }
+  },
+  "revised_in": "revision-1",
+  "changed_values": [
+   "RECENT_N_after_cutoff",
+   "RECENT_lambda_range_deg",
+   "RECENT_n_datasets_N_lt_25",
+   "RECENT_a_ci95_two_stage",
+   "RECENT_b",
+   "RECENT_b_ci95_two_stage",
+   "RECENT_S_at_lambda_ref_deg",
+   "RECENT_S_at_lambda_ref_ci95_two_stage",
+   "RECENT_modelG_rms_deg"
+  ],
+  "v1_claim": "Under one pre-specified set of criteria applied to all intervals (n>=4, k>=50, F-test serial-correlation grouping, N>=10, fixed 45 deg cutoff), Model G for the CNS (15 data sets, 322 units, |lambda| 6.7-68 deg) is a = 8.81 deg (two-stage bootstrap 95% CI 5.03-11.5), b = 0.273 (0.170-0.331), S(39.4 deg) = 13.9 deg (11.7-15.3); pre-CNS (12 sets): a 15.7 (11.0-16.6), b 0.00 (0.00-0.31); PSV10 0-10 Ma (63 studies): a 13.1 (11.2-14.3), b 0.265 (0.200-0.308), S(39.4) 16.75 (15.2-17.4)."
  },
  {
-  "claim": "Pre-specified primary test: no CNS-specific S(lambda) is detected relative to the pre-CNS, 0-10 Ma or post-CNS intervals after Holm correction.",
-  "evidence": "Permutation (10,000 cluster relabellings) p, Holm-adjusted: CNS vs pre-CNS joint 0.026 -> 0.104, Delta S(39.4) 0.221 -> 0.600; CNS vs PSV10 joint 0.014 -> 0.086, Delta S 0.017 -> 0.086; CNS vs post-CNS 0.20/0.25 -> 0.60. Direction-space tests Holm 0.037 (C1, C2) but the decision rule required both spaces. results/results.json 'comparisons'.",
+  "claim": "Pre-specified primary test: no CNS-specific S(lambda) is detected relative to the pre-CNS, 0-10 Ma or post-CNS intervals after Holm correction (decision rule: VGP-space and direction-space Holm p < 0.05).",
+  "evidence": "results/results.json 'comparisons' (10,000 cluster-label permutations; Holm over 6 VGP-space and 3 direction-space tests); Monte Carlo SEs in 'comparisons_mc_se'.",
   "scope_limits": "A non-rejection, not evidence of equality; power is limited (next claims). Holds for the primary configuration only.",
-  "status": "numerical"
+  "status": "numerical",
+  "values": {
+   "C1_dS_ref_deg": {
+    "value": -1.788009561766657,
+    "v1": -1.788,
+    "path": "results/results.json:comparisons.C1.dS_ref_deg"
+   },
+   "C1_dS_ref_ci95_two_stage": {
+    "value": [
+     -4.864772096971569,
+     1.1444348832763076
+    ],
+    "v1": [
+     -4.865,
+     1.144
+    ],
+    "path": "results/results.json:comparisons.C1.dS_ref_ci95_two_stage"
+   },
+   "C1_p_joint_perm": {
+    "value": 0.026097390260973904,
+    "v1": 0.0261,
+    "path": "results/results.json:comparisons.C1.p_joint_perm"
+   },
+   "C1_p_joint_holm": {
+    "value": 0.10438956104389562,
+    "v1": 0.104,
+    "path": "results/results.json:comparisons.C1.p_joint_holm"
+   },
+   "C1_p_ref_perm": {
+    "value": 0.22087791220877911,
+    "v1": 0.221,
+    "path": "results/results.json:comparisons.C1.p_ref_perm"
+   },
+   "C1_p_ref_holm": {
+    "value": 0.5996400359964004,
+    "v1": 0.6,
+    "path": "results/results.json:comparisons.C1.p_ref_holm"
+   },
+   "C1_p_dir_perm": {
+    "value": 0.012398760123987601,
+    "v1": 0.0124,
+    "path": "results/results.json:comparisons.C1.p_dir_perm"
+   },
+   "C1_p_dir_holm": {
+    "value": 0.024797520247975203,
+    "v1": 0.0372,
+    "path": "results/results.json:comparisons.C1.p_dir_holm"
+   },
+   "C1_prespecified_decision": {
+    "value": "no detectable difference",
+    "v1": "no detectable difference",
+    "path": "results/results.json:comparisons.C1.prespecified_decision"
+   },
+   "C2_dS_ref_deg": {
+    "value": -2.949890945906887,
+    "v1": -2.856,
+    "path": "results/results.json:comparisons.C2.dS_ref_deg"
+   },
+   "C2_dS_ref_ci95_two_stage": {
+    "value": [
+     -5.08057568809576,
+     -0.8179307933656393
+    ],
+    "v1": [
+     -4.947,
+     -0.7239
+    ],
+    "path": "results/results.json:comparisons.C2.dS_ref_ci95_two_stage"
+   },
+   "C2_p_joint_perm": {
+    "value": 0.0105989401059894,
+    "v1": 0.0143,
+    "path": "results/results.json:comparisons.C2.p_joint_perm"
+   },
+   "C2_p_joint_holm": {
+    "value": 0.06359364063593641,
+    "v1": 0.0858,
+    "path": "results/results.json:comparisons.C2.p_joint_holm"
+   },
+   "C2_p_ref_perm": {
+    "value": 0.013998600139986002,
+    "v1": 0.0167,
+    "path": "results/results.json:comparisons.C2.p_ref_perm"
+   },
+   "C2_p_ref_holm": {
+    "value": 0.06999300069993,
+    "v1": 0.0858,
+    "path": "results/results.json:comparisons.C2.p_ref_holm"
+   },
+   "C2_p_dir_perm": {
+    "value": 0.0072992700729927005,
+    "v1": 0.0124,
+    "path": "results/results.json:comparisons.C2.p_dir_perm"
+   },
+   "C2_p_dir_holm": {
+    "value": 0.021897810218978103,
+    "v1": 0.0372,
+    "path": "results/results.json:comparisons.C2.p_dir_holm"
+   },
+   "C2_prespecified_decision": {
+    "value": "no detectable difference",
+    "v1": "no detectable difference",
+    "path": "results/results.json:comparisons.C2.prespecified_decision"
+   },
+   "C3_dS_ref_deg": {
+    "value": -2.6556935922495093,
+    "v1": -2.656,
+    "path": "results/results.json:comparisons.C3.dS_ref_deg"
+   },
+   "C3_dS_ref_ci95_two_stage": {
+    "value": [
+     -6.853976913645638,
+     3.189596040500935
+    ],
+    "v1": [
+     -6.854,
+     3.19
+    ],
+    "path": "results/results.json:comparisons.C3.dS_ref_ci95_two_stage"
+   },
+   "C3_p_joint_perm": {
+    "value": 0.19988001199880012,
+    "v1": 0.2,
+    "path": "results/results.json:comparisons.C3.p_joint_perm"
+   },
+   "C3_p_joint_holm": {
+    "value": 0.5996400359964004,
+    "v1": 0.6,
+    "path": "results/results.json:comparisons.C3.p_joint_holm"
+   },
+   "C3_p_ref_perm": {
+    "value": 0.2518748125187481,
+    "v1": 0.252,
+    "path": "results/results.json:comparisons.C3.p_ref_perm"
+   },
+   "C3_p_ref_holm": {
+    "value": 0.5996400359964004,
+    "v1": 0.6,
+    "path": "results/results.json:comparisons.C3.p_ref_holm"
+   },
+   "C3_p_dir_perm": {
+    "value": 0.1466853314668533,
+    "v1": 0.147,
+    "path": "results/results.json:comparisons.C3.p_dir_perm"
+   },
+   "C3_p_dir_holm": {
+    "value": 0.1466853314668533,
+    "v1": 0.147,
+    "path": "results/results.json:comparisons.C3.p_dir_holm"
+   },
+   "C3_prespecified_decision": {
+    "value": "no detectable difference",
+    "v1": "no detectable difference",
+    "path": "results/results.json:comparisons.C3.prespecified_decision"
+   }
+  },
+  "revised_in": "revision-1",
+  "changed_values": [
+   "C1_p_dir_holm",
+   "C2_dS_ref_deg",
+   "C2_dS_ref_ci95_two_stage",
+   "C2_p_joint_perm",
+   "C2_p_joint_holm",
+   "C2_p_ref_perm",
+   "C2_p_ref_holm",
+   "C2_p_dir_perm",
+   "C2_p_dir_holm"
+  ],
+  "v1_claim": "Pre-specified primary test: no CNS-specific S(lambda) is detected relative to the pre-CNS, 0-10 Ma or post-CNS intervals after Holm correction."
  },
  {
-  "claim": "The CNS has lower VGP and direction dispersion than 0-10 Ma at mid latitude: Delta S(39.4 deg) = -2.86 deg (two-stage 95% CI -4.95 to -0.72; about 17% lower), Delta a = -4.29 (-8.26 to -0.88), Delta s0 (Model A) = -4.65 deg (-7.61 to -1.39); the sign is negative in all 11 alternative configurations (-1.7 to -4.3 deg) and all leave-one-out fits (-3.2 to -2.3 deg).",
-  "evidence": "results/results.json comparisons.C2, sensitivities; fig2. Holm-significant in both spaces only in S11 (PSV10 merged into 42 localities: Holm 0.008/0.012, direction 0.011) and S10 (+Kupol, +Valunistoye: 0.049/0.046, direction 0.022).",
-  "scope_limits": "Bootstrap CIs are not multiplicity-adjusted; primary pre-specified test not significant after Holm (0.086); 2 of 13 sensitivity configurations reach the decision rule; result depends on 15 CNS data sets, 9 with N<25.",
-  "status": "suggestive"
+  "claim": "CNS VGP and direction dispersion are lower than 0-10 Ma at mid latitude (Delta S(39.4 deg), Delta a, Delta s0 < 0 with two-stage 95% CIs excluding 0); Delta S(39.4 deg) is negative in all 15 alternative configurations and in all leave-one-out fits; the pre-specified decision rule is met in 3 of 15 configurations (S10_update, S11_psv10_localities, S17_update_E24_66_84).",
+  "evidence": "results/results.json comparisons.C2, sensitivities; fig2. S15-S17 are post hoc (revision 1, in response to review). S10_update and S17 use 1,000,000 permutations (Monte Carlo SEs in sensitivities.*.mc_se).",
+  "scope_limits": "Bootstrap CIs are not multiplicity-adjusted; primary pre-specified test not significant after Holm; result depends on 15 CNS data sets, 9 with N<25.",
+  "status": "suggestive",
+  "values": {
+   "dS_ref_deg": {
+    "value": -2.949890945906887,
+    "v1": -2.856,
+    "path": "results/results.json:comparisons.C2.dS_ref_deg"
+   },
+   "dS_ref_ci95_two_stage": {
+    "value": [
+     -5.08057568809576,
+     -0.8179307933656393
+    ],
+    "v1": [
+     -4.947,
+     -0.7239
+    ],
+    "path": "results/results.json:comparisons.C2.dS_ref_ci95_two_stage"
+   },
+   "da_deg": {
+    "value": -4.337157427536752,
+    "v1": -4.29,
+    "path": "results/results.json:comparisons.C2.da_deg"
+   },
+   "da_ci95_two_stage": {
+    "value": [
+     -8.152347515045735,
+     -0.9803561677710549
+    ],
+    "v1": [
+     -8.255,
+     -0.8797
+    ],
+    "path": "results/results.json:comparisons.C2.da_ci95_two_stage"
+   },
+   "ds0_deg": {
+    "value": -4.2172094952592865,
+    "v1": -4.647,
+    "path": "results/results.json:comparisons.C2.ds0_deg"
+   },
+   "ds0_ci95_two_stage": {
+    "value": [
+     -7.159013391657439,
+     -1.0300234416845107
+    ],
+    "v1": [
+     -7.606,
+     -1.386
+    ],
+    "path": "results/results.json:comparisons.C2.ds0_ci95_two_stage"
+   },
+   "p_joint_holm": {
+    "value": 0.06359364063593641,
+    "v1": 0.0858,
+    "path": "results/results.json:comparisons.C2.p_joint_holm"
+   },
+   "p_ref_holm": {
+    "value": 0.06999300069993,
+    "v1": 0.0858,
+    "path": "results/results.json:comparisons.C2.p_ref_holm"
+   },
+   "p_dir_holm": {
+    "value": 0.021897810218978103,
+    "v1": 0.0372,
+    "path": "results/results.json:comparisons.C2.p_dir_holm"
+   },
+   "loo_dS_ref_range": {
+    "value": [
+     -3.2992302652783856,
+     -2.4077146801390867
+    ],
+    "v1": [
+     -3.2,
+     -2.31
+    ],
+    "path": "results/results.json:sensitivities.S13_leave_one_out.C2.dS_ref_range"
+   },
+   "S1_vandamme_dS_ref_deg": {
+    "value": -3.382361825106642,
+    "v1": -3.301,
+    "path": "results/results.json:sensitivities.S1_vandamme.dS_ref_deg.C2"
+   },
+   "S1_vandamme_p_holm": {
+    "value": {
+     "joint": 0.08819118088191182,
+     "ref": 0.08819118088191182,
+     "dir": 0.045295470452954706
+    },
+    "v1": {
+     "joint": 0.117,
+     "ref": 0.117,
+     "dir": 0.0651
+    },
+    "path": "results/results.json:sensitivities.S1_vandamme.p_holm.C2"
+   },
+   "S1_vandamme_decision": {
+    "value": "no detectable difference",
+    "v1": "no detectable difference",
+    "path": "results/results.json:sensitivities.S1_vandamme.decision.C2"
+   },
+   "S2_no_cutoff_dS_ref_deg": {
+    "value": -4.343926458505187,
+    "v1": -4.313,
+    "path": "results/results.json:sensitivities.S2_no_cutoff.dS_ref_deg.C2"
+   },
+   "S2_no_cutoff_p_holm": {
+    "value": {
+     "joint": 0.0887911208879112,
+     "ref": 0.110988901109889,
+     "dir": 0.027897210278972105
+    },
+    "v1": {
+     "joint": 0.103,
+     "ref": 0.125,
+     "dir": 0.0369
+    },
+    "path": "results/results.json:sensitivities.S2_no_cutoff.p_holm.C2"
+   },
+   "S2_no_cutoff_decision": {
+    "value": "no detectable difference",
+    "v1": "no detectable difference",
+    "path": "results/results.json:sensitivities.S2_no_cutoff.decision.C2"
+   },
+   "S3_no_sc_dS_ref_deg": {
+    "value": -2.2168766719314625,
+    "v1": -2.14,
+    "path": "results/results.json:sensitivities.S3_no_sc.dS_ref_deg.C2"
+   },
+   "S3_no_sc_p_holm": {
+    "value": {
+     "joint": 0.28997100289971,
+     "ref": 0.28997100289971,
+     "dir": 0.0375962403759624
+    },
+    "v1": {
+     "joint": 0.329,
+     "ref": 0.329,
+     "dir": 0.0564
+    },
+    "path": "results/results.json:sensitivities.S3_no_sc.p_holm.C2"
+   },
+   "S3_no_sc_decision": {
+    "value": "no detectable difference",
+    "v1": "no detectable difference",
+    "path": "results/results.json:sensitivities.S3_no_sc.decision.C2"
+   },
+   "S4_n5k50_dS_ref_deg": {
+    "value": -2.734861899476458,
+    "v1": -2.672,
+    "path": "results/results.json:sensitivities.S4_n5k50.dS_ref_deg.C2"
+   },
+   "S4_n5k50_p_holm": {
+    "value": {
+     "joint": 0.23897610238976102,
+     "ref": 0.20817918208179184,
+     "dir": 0.08459154084591541
+    },
+    "v1": {
+     "joint": 0.286,
+     "ref": 0.247,
+     "dir": 0.124
+    },
+    "path": "results/results.json:sensitivities.S4_n5k50.p_holm.C2"
+   },
+   "S4_n5k50_decision": {
+    "value": "no detectable difference",
+    "v1": "no detectable difference",
+    "path": "results/results.json:sensitivities.S4_n5k50.decision.C2"
+   },
+   "S5_D19_criteria_dS_ref_deg": {
+    "value": -2.18204728316681,
+    "v1": -1.998,
+    "path": "results/results.json:sensitivities.S5_D19_criteria.dS_ref_deg.C2"
+   },
+   "S5_D19_criteria_p_holm": {
+    "value": {
+     "joint": 0.5024497550244975,
+     "ref": 0.2993700629937006,
+     "dir": 0.26037396260373963
+    },
+    "v1": {
+     "joint": 0.656,
+     "ref": 0.502,
+     "dir": 0.364
+    },
+    "path": "results/results.json:sensitivities.S5_D19_criteria.p_holm.C2"
+   },
+   "S5_D19_criteria_decision": {
+    "value": "no detectable difference",
+    "v1": "no detectable difference",
+    "path": "results/results.json:sensitivities.S5_D19_criteria.decision.C2"
+   },
+   "S6_N25_dS_ref_deg": {
+    "value": -1.6829263366998894,
+    "v1": -1.727,
+    "path": "results/results.json:sensitivities.S6_N25.dS_ref_deg.C2"
+   },
+   "S6_N25_p_holm": {
+    "value": {
+     "joint": 0.6143385661433857,
+     "ref": 0.7568243175682432,
+     "dir": 0.24677532246775322
+    },
+    "v1": {
+     "joint": 0.577,
+     "ref": 0.703,
+     "dir": 0.445
+    },
+    "path": "results/results.json:sensitivities.S6_N25.p_holm.C2"
+   },
+   "S6_N25_decision": {
+    "value": "no detectable difference",
+    "v1": "no detectable difference",
+    "path": "results/results.json:sensitivities.S6_N25.decision.C2"
+   },
+   "S7_GTS2020_dS_ref_deg": {
+    "value": -2.8272115824222084,
+    "v1": -2.733,
+    "path": "results/results.json:sensitivities.S7_GTS2020.dS_ref_deg.C2"
+   },
+   "S7_GTS2020_p_holm": {
+    "value": {
+     "joint": 0.12838716128387162,
+     "ref": 0.12838716128387162,
+     "dir": 0.048295170482951705
+    },
+    "v1": {
+     "joint": 0.166,
+     "ref": 0.166,
+     "dir": 0.0753
+    },
+    "path": "results/results.json:sensitivities.S7_GTS2020.p_holm.C2"
+   },
+   "S7_GTS2020_decision": {
+    "value": "no detectable difference",
+    "v1": "no detectable difference",
+    "path": "results/results.json:sensitivities.S7_GTS2020.decision.C2"
+   },
+   "S8_no_straddle_dS_ref_deg": {
+    "value": -2.9994284402521227,
+    "v1": -2.905,
+    "path": "results/results.json:sensitivities.S8_no_straddle.dS_ref_deg.C2"
+   },
+   "S8_no_straddle_p_holm": {
+    "value": {
+     "joint": 0.17648235176482352,
+     "ref": 0.16318368163183683,
+     "dir": 0.06359364063593641
+    },
+    "v1": {
+     "joint": 0.239,
+     "ref": 0.193,
+     "dir": 0.088
+    },
+    "path": "results/results.json:sensitivities.S8_no_straddle.p_holm.C2"
+   },
+   "S8_no_straddle_decision": {
+    "value": "no detectable difference",
+    "v1": "no detectable difference",
+    "path": "results/results.json:sensitivities.S8_no_straddle.decision.C2"
+   },
+   "S9_DC4_dS_ref_deg": {
+    "value": -2.8756457442525463,
+    "v1": -2.781,
+    "path": "results/results.json:sensitivities.S9_DC4.dS_ref_deg.C2"
+   },
+   "S9_DC4_p_holm": {
+    "value": {
+     "joint": 0.08759124087591241,
+     "ref": 0.08759124087591241,
+     "dir": 0.026697330266973303
+    },
+    "v1": {
+     "joint": 0.118,
+     "ref": 0.118,
+     "dir": 0.0438
+    },
+    "path": "results/results.json:sensitivities.S9_DC4.p_holm.C2"
+   },
+   "S9_DC4_decision": {
+    "value": "no detectable difference",
+    "v1": "no detectable difference",
+    "path": "results/results.json:sensitivities.S9_DC4.decision.C2"
+   },
+   "S10_update_dS_ref_deg": {
+    "value": -3.1393324342973923,
+    "v1": -3.045,
+    "path": "results/results.json:sensitivities.S10_update.dS_ref_deg.C2"
+   },
+   "S10_update_p_holm": {
+    "value": {
+     "joint": 0.039797960202039795,
+     "ref": 0.039797960202039795,
+     "dir": 0.016871983128016875
+    },
+    "v1": {
+     "joint": 0.049,
+     "ref": 0.0456,
+     "dir": 0.022
+    },
+    "path": "results/results.json:sensitivities.S10_update.p_holm.C2"
+   },
+   "S10_update_decision": {
+    "value": "distinct S(lambda) (VGP and direction space)",
+    "v1": "distinct S(lambda) (VGP and direction space)",
+    "path": "results/results.json:sensitivities.S10_update.decision.C2"
+   },
+   "S11_psv10_localities_dS_ref_deg": {
+    "value": -3.4176642801386485,
+    "v1": -3.396,
+    "path": "results/results.json:sensitivities.S11_psv10_localities.dS_ref_deg.C2"
+   },
+   "S11_psv10_localities_p_holm": {
+    "value": {
+     "joint": 0.007199280071992801,
+     "ref": 0.011998800119988001,
+     "dir": 0.0026997300269973002
+    },
+    "v1": {
+     "joint": 0.0078,
+     "ref": 0.012,
+     "dir": 0.0114
+    },
+    "path": "results/results.json:sensitivities.S11_psv10_localities.p_holm.C2"
+   },
+   "S11_psv10_localities_decision": {
+    "value": "distinct S(lambda) (VGP and direction space)",
+    "v1": "distinct S(lambda) (VGP and direction space)",
+    "path": "results/results.json:sensitivities.S11_psv10_localities.decision.C2"
+   },
+   "S15_E24_74_84_dS_ref_deg": {
+    "value": -2.949890945906887,
+    "v1": null,
+    "path": "results/results.json:sensitivities.S15_E24_74_84.dS_ref_deg.C2"
+   },
+   "S15_E24_74_84_p_holm": {
+    "value": {
+     "joint": 0.06359364063593641,
+     "ref": 0.0724927507249275,
+     "dir": 0.017098290170982904
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S15_E24_74_84.p_holm.C2"
+   },
+   "S15_E24_74_84_decision": {
+    "value": "no detectable difference",
+    "v1": null,
+    "path": "results/results.json:sensitivities.S15_E24_74_84.decision.C2"
+   },
+   "S16_E24_66_84_dS_ref_deg": {
+    "value": -2.949890945906887,
+    "v1": null,
+    "path": "results/results.json:sensitivities.S16_E24_66_84.dS_ref_deg.C2"
+   },
+   "S16_E24_66_84_p_holm": {
+    "value": {
+     "joint": 0.06359364063593641,
+     "ref": 0.0724927507249275,
+     "dir": 0.017098290170982904
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S16_E24_66_84.p_holm.C2"
+   },
+   "S16_E24_66_84_decision": {
+    "value": "no detectable difference",
+    "v1": null,
+    "path": "results/results.json:sensitivities.S16_E24_66_84.decision.C2"
+   },
+   "S17_update_E24_66_84_dS_ref_deg": {
+    "value": -3.1393324342973923,
+    "v1": null,
+    "path": "results/results.json:sensitivities.S17_update_E24_66_84.dS_ref_deg.C2"
+   },
+   "S17_update_E24_66_84_p_holm": {
+    "value": {
+     "joint": 0.039797960202039795,
+     "ref": 0.039797960202039795,
+     "dir": 0.016871983128016875
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S17_update_E24_66_84.p_holm.C2"
+   },
+   "S17_update_E24_66_84_decision": {
+    "value": "distinct S(lambda) (VGP and direction space)",
+    "v1": null,
+    "path": "results/results.json:sensitivities.S17_update_E24_66_84.decision.C2"
+   },
+   "S18_CB04_lon_inferred_dS_ref_deg": {
+    "value": -2.9363758763668955,
+    "v1": null,
+    "path": "results/results.json:sensitivities.S18_CB04_lon_inferred.dS_ref_deg.C2"
+   },
+   "S18_CB04_lon_inferred_p_holm": {
+    "value": {
+     "joint": 0.065993400659934,
+     "ref": 0.0724927507249275,
+     "dir": 0.0176982301769823
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S18_CB04_lon_inferred.p_holm.C2"
+   },
+   "S18_CB04_lon_inferred_decision": {
+    "value": "no detectable difference",
+    "v1": null,
+    "path": "results/results.json:sensitivities.S18_CB04_lon_inferred.decision.C2"
+   },
+   "S10_update_n_permutations": {
+    "value": 1000000,
+    "v1": null,
+    "path": "results/results.json:sensitivities.S10_update.n_permutations"
+   },
+   "S10_update_mc_se_C2": {
+    "value": {
+     "joint": 8.363827490611548e-05,
+     "ref": 8.117263557381809e-05,
+     "dir": 7.478211726919935e-05,
+     "ref_holm": 0.00048703581344290855,
+     "joint_holm": 0.00048703581344290855,
+     "dir_holm": 0.00022434635180759802
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S10_update.mc_se.C2"
+   },
+   "S17_update_E24_66_84_n_permutations": {
+    "value": 1000000,
+    "v1": null,
+    "path": "results/results.json:sensitivities.S17_update_E24_66_84.n_permutations"
+   },
+   "S17_update_E24_66_84_mc_se_C2": {
+    "value": {
+     "joint": 8.363827490611548e-05,
+     "ref": 8.117263557381809e-05,
+     "dir": 7.478211726919935e-05,
+     "ref_holm": 0.00048703581344290855,
+     "joint_holm": 0.00048703581344290855,
+     "dir_holm": 0.00022434635180759802
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S17_update_E24_66_84.mc_se.C2"
+   }
+  },
+  "revised_in": "revision-1",
+  "changed_values": [
+   "dS_ref_deg",
+   "dS_ref_ci95_two_stage",
+   "da_deg",
+   "da_ci95_two_stage",
+   "ds0_deg",
+   "ds0_ci95_two_stage",
+   "p_joint_holm",
+   "p_ref_holm",
+   "p_dir_holm",
+   "loo_dS_ref_range",
+   "S1_vandamme_dS_ref_deg",
+   "S1_vandamme_p_holm",
+   "S2_no_cutoff_dS_ref_deg",
+   "S2_no_cutoff_p_holm",
+   "S3_no_sc_dS_ref_deg",
+   "S3_no_sc_p_holm",
+   "S4_n5k50_dS_ref_deg",
+   "S4_n5k50_p_holm",
+   "S5_D19_criteria_dS_ref_deg",
+   "S5_D19_criteria_p_holm",
+   "S6_N25_dS_ref_deg",
+   "S6_N25_p_holm",
+   "S7_GTS2020_dS_ref_deg",
+   "S7_GTS2020_p_holm",
+   "S8_no_straddle_dS_ref_deg",
+   "S8_no_straddle_p_holm",
+   "S9_DC4_dS_ref_deg",
+   "S9_DC4_p_holm",
+   "S10_update_dS_ref_deg",
+   "S10_update_p_holm",
+   "S11_psv10_localities_dS_ref_deg",
+   "S11_psv10_localities_p_holm",
+   "S15_E24_74_84_dS_ref_deg",
+   "S15_E24_74_84_p_holm",
+   "S15_E24_74_84_decision",
+   "S16_E24_66_84_dS_ref_deg",
+   "S16_E24_66_84_p_holm",
+   "S16_E24_66_84_decision",
+   "S17_update_E24_66_84_dS_ref_deg",
+   "S17_update_E24_66_84_p_holm",
+   "S17_update_E24_66_84_decision",
+   "S18_CB04_lon_inferred_dS_ref_deg",
+   "S18_CB04_lon_inferred_p_holm",
+   "S18_CB04_lon_inferred_decision",
+   "S10_update_n_permutations",
+   "S10_update_mc_se_C2",
+   "S17_update_E24_66_84_n_permutations",
+   "S17_update_E24_66_84_mc_se_C2"
+  ],
+  "v1_claim": "The CNS has lower VGP and direction dispersion than 0-10 Ma at mid latitude: Delta S(39.4 deg) = -2.86 deg (two-stage 95% CI -4.95 to -0.72; about 17% lower), Delta a = -4.29 (-8.26 to -0.88), Delta s0 (Model A) = -4.65 deg (-7.61 to -1.39); the sign is negative in all 11 alternative configurations (-1.7 to -4.3 deg) and all leave-one-out fits (-3.2 to -2.3 deg)."
  },
  {
-  "claim": "CNS vs pre-CNS: the curves differ in shape (lower a, larger b in the CNS: Delta a = -6.88 deg, 95% CI -10.3 to -1.53) but not detectably in level at 39.4 deg (Delta S = -1.79, -4.87 to 1.14).",
-  "evidence": "results/results.json comparisons.C1; joint test unadjusted p 0.026 (Holm 0.104); Delta S(lambda_ref) p 0.221; no sensitivity configuration gives Holm p < 0.05 for Delta S.",
+  "claim": "CNS vs pre-CNS: the curves differ in shape (lower a, larger b in the CNS; Delta a CI excludes 0) but not detectably in level at 39.4 deg (Delta S CI includes 0).",
+  "evidence": "results/results.json comparisons.C1; no sensitivity configuration gives Holm p < 0.05 for Delta S.",
   "scope_limits": "Pre-CNS b sits on the b>=0 boundary (b = 0.00), so Delta a and Delta b are strongly correlated; pre-CNS |lambda| only 17-54 deg.",
-  "status": "suggestive"
+  "status": "suggestive",
+  "values": {
+   "da_deg": {
+    "value": -6.875627159396101,
+    "v1": -6.876,
+    "path": "results/results.json:comparisons.C1.da_deg"
+   },
+   "da_ci95_two_stage": {
+    "value": [
+     -10.323189957434268,
+     -1.528289302158652
+    ],
+    "v1": [
+     -10.32,
+     -1.528
+    ],
+    "path": "results/results.json:comparisons.C1.da_ci95_two_stage"
+   },
+   "dS_ref_deg": {
+    "value": -1.788009561766657,
+    "v1": -1.788,
+    "path": "results/results.json:comparisons.C1.dS_ref_deg"
+   },
+   "dS_ref_ci95_two_stage": {
+    "value": [
+     -4.864772096971569,
+     1.1444348832763076
+    ],
+    "v1": [
+     -4.865,
+     1.144
+    ],
+    "path": "results/results.json:comparisons.C1.dS_ref_ci95_two_stage"
+   },
+   "p_joint_perm": {
+    "value": 0.026097390260973904,
+    "v1": 0.0261,
+    "path": "results/results.json:comparisons.C1.p_joint_perm"
+   },
+   "p_joint_holm": {
+    "value": 0.10438956104389562,
+    "v1": 0.104,
+    "path": "results/results.json:comparisons.C1.p_joint_holm"
+   },
+   "p_ref_perm": {
+    "value": 0.22087791220877911,
+    "v1": 0.221,
+    "path": "results/results.json:comparisons.C1.p_ref_perm"
+   },
+   "p_ref_holm": {
+    "value": 0.5996400359964004,
+    "v1": 0.6,
+    "path": "results/results.json:comparisons.C1.p_ref_holm"
+   },
+   "S1_vandamme_p_holm_ref": {
+    "value": 1.0,
+    "v1": 1.0,
+    "path": "results/results.json:sensitivities.S1_vandamme.p_holm.C1.ref"
+   },
+   "S2_no_cutoff_p_holm_ref": {
+    "value": 1.0,
+    "v1": 1.0,
+    "path": "results/results.json:sensitivities.S2_no_cutoff.p_holm.C1.ref"
+   },
+   "S3_no_sc_p_holm_ref": {
+    "value": 0.9293070692930707,
+    "v1": 0.929,
+    "path": "results/results.json:sensitivities.S3_no_sc.p_holm.C1.ref"
+   },
+   "S4_n5k50_p_holm_ref": {
+    "value": 1.0,
+    "v1": 1.0,
+    "path": "results/results.json:sensitivities.S4_n5k50.p_holm.C1.ref"
+   },
+   "S5_D19_criteria_p_holm_ref": {
+    "value": 0.8273172682731726,
+    "v1": 0.827,
+    "path": "results/results.json:sensitivities.S5_D19_criteria.p_holm.C1.ref"
+   },
+   "S6_N25_p_holm_ref": {
+    "value": 1.0,
+    "v1": 1.0,
+    "path": "results/results.json:sensitivities.S6_N25.p_holm.C1.ref"
+   },
+   "S7_GTS2020_p_holm_ref": {
+    "value": 0.7628237176282371,
+    "v1": 0.763,
+    "path": "results/results.json:sensitivities.S7_GTS2020.p_holm.C1.ref"
+   },
+   "S8_no_straddle_p_holm_ref": {
+    "value": 0.7064293570642936,
+    "v1": 0.706,
+    "path": "results/results.json:sensitivities.S8_no_straddle.p_holm.C1.ref"
+   },
+   "S9_DC4_p_holm_ref": {
+    "value": 0.36796320367963203,
+    "v1": 0.368,
+    "path": "results/results.json:sensitivities.S9_DC4.p_holm.C1.ref"
+   },
+   "S10_update_p_holm_ref": {
+    "value": 0.3690986309013691,
+    "v1": 0.355,
+    "path": "results/results.json:sensitivities.S10_update.p_holm.C1.ref"
+   },
+   "S11_psv10_localities_p_holm_ref": {
+    "value": 0.5942405759424058,
+    "v1": 0.6,
+    "path": "results/results.json:sensitivities.S11_psv10_localities.p_holm.C1.ref"
+   },
+   "S15_E24_74_84_p_holm_ref": {
+    "value": 0.5831416858314169,
+    "v1": null,
+    "path": "results/results.json:sensitivities.S15_E24_74_84.p_holm.C1.ref"
+   },
+   "S16_E24_66_84_p_holm_ref": {
+    "value": 0.21877812218778123,
+    "v1": null,
+    "path": "results/results.json:sensitivities.S16_E24_66_84.p_holm.C1.ref"
+   },
+   "S17_update_E24_66_84_p_holm_ref": {
+    "value": 0.15134084865915134,
+    "v1": null,
+    "path": "results/results.json:sensitivities.S17_update_E24_66_84.p_holm.C1.ref"
+   },
+   "S18_CB04_lon_inferred_p_holm_ref": {
+    "value": 0.5831416858314169,
+    "v1": null,
+    "path": "results/results.json:sensitivities.S18_CB04_lon_inferred.p_holm.C1.ref"
+   }
+  },
+  "revised_in": "revision-1",
+  "changed_values": [
+   "S10_update_p_holm_ref",
+   "S11_psv10_localities_p_holm_ref",
+   "S15_E24_74_84_p_holm_ref",
+   "S16_E24_66_84_p_holm_ref",
+   "S17_update_E24_66_84_p_holm_ref",
+   "S18_CB04_lon_inferred_p_holm_ref"
+  ],
+  "v1_claim": "CNS vs pre-CNS: the curves differ in shape (lower a, larger b in the CNS: Delta a = -6.88 deg, 95% CI -10.3 to -1.53) but not detectably in level at 39.4 deg (Delta S = -1.79, -4.87 to 1.14)."
  },
  {
-  "claim": "With the existing data the permutation test of Delta S(39.4 deg) has 80% power only for differences of about 4 deg (CNS vs 0-10 Ma) or 5 deg (CNS vs pre-CNS) at alpha 0.05, rising to about 5 and 5.9 deg at the strictest Holm level (0.05/6); the observed CNS vs 0-10 Ma difference (2.9 deg) had simulated power of about 0.74 and 0.40 at these levels.",
+  "claim": "Power of the Delta S(39.4 deg) permutation test with the existing data: minimum difference detected with 80% power at alpha 0.05 and at 0.05/6, for CNS vs 0-10 Ma and CNS vs pre-CNS.",
   "evidence": "results/raw_power.json (300 simulations x 999 permutations per scenario, Model G + N(0, sigma_i^2 + tau^2) at observed latitudes); fig3.",
   "scope_limits": "Power depends on the assumed noise model (Gaussian, tau^2 from method of moments) and effect form (shift via a). Post-CNS comparison (3 sets) has power <0.4 and an anti-conservative joint test (size 0.18).",
-  "status": "numerical"
+  "status": "numerical",
+  "values": {
+   "C1_min_dS_ref_deg_power0.8_T_ref_alpha0.05": {
+    "value": 5.0,
+    "v1": 5.0,
+    "path": "results/results.json:power.C1.min_dS_ref_deg_power0.8_T_ref_alpha0.05"
+   },
+   "C1_min_dS_ref_deg_power0.8_T_ref_alpha0.05_over_6": {
+    "value": 5.8459494520570505,
+    "v1": 5.85,
+    "path": "results/results.json:power.C1.min_dS_ref_deg_power0.8_T_ref_alpha0.05_over_6"
+   },
+   "C1_tau2_deg2": {
+    "value": 9.09002145618118,
+    "v1": 9.09,
+    "path": "results/results.json:power.C1.tau2_deg2"
+   },
+   "C1_size_at_null_alpha0.05": {
+    "value": {
+     "T_ref": 0.04666666666666667,
+     "T_joint": 0.06
+    },
+    "v1": {
+     "T_ref": 0.0467,
+     "T_joint": 0.06
+    },
+    "path": "results/results.json:power.C1.size_at_null_alpha0.05"
+   },
+   "C2_min_dS_ref_deg_power0.8_T_ref_alpha0.05": {
+    "value": 4.0,
+    "v1": 4.0,
+    "path": "results/results.json:power.C2.min_dS_ref_deg_power0.8_T_ref_alpha0.05"
+   },
+   "C2_min_dS_ref_deg_power0.8_T_ref_alpha0.05_over_6": {
+    "value": 5.0,
+    "v1": 5.0,
+    "path": "results/results.json:power.C2.min_dS_ref_deg_power0.8_T_ref_alpha0.05_over_6"
+   },
+   "C2_tau2_deg2": {
+    "value": 10.456577538160788,
+    "v1": 10.5,
+    "path": "results/results.json:power.C2.tau2_deg2"
+   },
+   "C2_size_at_null_alpha0.05": {
+    "value": {
+     "T_ref": 0.02666666666666667,
+     "T_joint": 0.03666666666666667
+    },
+    "v1": {
+     "T_ref": 0.0267,
+     "T_joint": 0.0367
+    },
+    "path": "results/results.json:power.C2.size_at_null_alpha0.05"
+   },
+   "C2_power_at_true_dS_3": {
+    "value": {
+     "aA": 8.308711131438473,
+     "bA": 0.26218225105876264,
+     "true_dS_ref": -3.0,
+     "power_joint_a05": 0.7433333333333333,
+     "power_ref_a05": 0.7433333333333333,
+     "power_joint_a05_6": 0.4666666666666667,
+     "power_ref_a05_6": 0.41333333333333333
+    },
+    "v1": {
+     "aA": 8.3,
+     "bA": 0.26,
+     "true_dS_ref": -3.0,
+     "power_joint_a05": 0.75,
+     "power_ref_a05": 0.743,
+     "power_joint_a05_6": 0.467,
+     "power_ref_a05_6": 0.4
+    },
+    "path": "results/results.json:power.C2.power_table.dS_3"
+   }
+  },
+  "revised_in": "revision-1",
+  "changed_values": [
+   "C2_power_at_true_dS_3"
+  ],
+  "v1_claim": "With the existing data the permutation test of Delta S(39.4 deg) has 80% power only for differences of about 4 deg (CNS vs 0-10 Ma) or 5 deg (CNS vs pre-CNS) at alpha 0.05, rising to about 5 and 5.9 deg at the strictest Holm level (0.05/6); the observed CNS vs 0-10 Ma difference (2.9 deg) had simulated power of about 0.74 and 0.40 at these levels."
  },
  {
   "claim": "The permutation tests hold their nominal type-I error within the 0-10 Ma data, and unequal latitude coverage alone does not produce the CNS-0-10 Ma difference.",
-  "evidence": "NC1: 500 random 15/48 splits of PSV10 studies: rejection 0.052 (joint), 0.048 (Delta S), 0.034 (direction). NC2: latitude-matched pseudo-CNS sets from PSV10 give Delta S(39.4) = -0.18 +- 0.66 deg (vs observed -2.86). results/results.json negative_controls.",
+  "evidence": "results/results.json negative_controls.",
   "scope_limits": "NC2 draws overlap heavily (nearest-latitude matching), so its rejection rate (0/200) is not an independent size estimate. NC1 checks exchangeability within PSV10 only, not between eras with different data quality.",
-  "status": "numerical"
+  "status": "numerical",
+  "values": {
+   "NC1_type1": {
+    "value": {
+     "T_joint": 0.056,
+     "T_ref": 0.048,
+     "T_dir": 0.024
+    },
+    "v1": {
+     "T_joint": 0.052,
+     "T_ref": 0.048,
+     "T_dir": 0.034
+    },
+    "path": "results/results.json:negative_controls.NC1_random_splits_of_PSV10.type1_rate_alpha0.05"
+   },
+   "NC1_group_sizes": {
+    "value": [
+     15,
+     48
+    ],
+    "v1": [
+     15,
+     48
+    ],
+    "path": "results/results.json:negative_controls.NC1_random_splits_of_PSV10.group_sizes"
+   },
+   "NC2_rejection": {
+    "value": {
+     "T_joint": 0.0,
+     "T_ref": 0.0,
+     "T_dir": 0.0
+    },
+    "v1": {
+     "T_joint": 0.0,
+     "T_ref": 0.0,
+     "T_dir": 0.045
+    },
+    "path": "results/results.json:negative_controls.NC2_latitude_matched_PSV10_pseudo_CNS.rejection_rate_alpha0.05"
+   },
+   "NC2_mean_dS_ref_deg": {
+    "value": 0.19072007149673265,
+    "v1": -0.181,
+    "path": "results/results.json:negative_controls.NC2_latitude_matched_PSV10_pseudo_CNS.mean_dS_ref_deg"
+   },
+   "NC2_sd_dS_ref_deg": {
+    "value": 0.6801049435381135,
+    "v1": 0.6571,
+    "path": "results/results.json:negative_controls.NC2_latitude_matched_PSV10_pseudo_CNS.sd_dS_ref_deg"
+   }
+  },
+  "revised_in": "revision-1",
+  "changed_values": [
+   "NC1_type1",
+   "NC2_rejection",
+   "NC2_mean_dS_ref_deg",
+   "NC2_sd_dS_ref_deg"
+  ],
+  "v1_claim": "The permutation tests hold their nominal type-I error within the 0-10 Ma data, and unequal latitude coverage alone does not produce the CNS-0-10 Ma difference."
  },
  {
   "claim": "Exploratory: pre-CNS data sets aged 155-171 Ma (Middle-Late Jurassic, 3 sets) lie above the pre-CNS Model G curve by 3.97 deg on average relative to other pre-CNS sets.",
   "evidence": "Permutation p = 0.054 (unadjusted, 10,000 permutations); results/raw_explore.json.",
   "scope_limits": "Exploratory, not pre-registered as confirmatory; 3 vs 9 data sets; no reversal-rate model fitted.",
-  "status": "suggestive"
+  "status": "suggestive",
+  "values": {
+   "mean_resid_diff_deg": {
+    "value": 3.970958924693428,
+    "v1": 3.970958924693428,
+    "path": "results/results.json:exploratory_reversal_frequency.jurassic_155_171.mean_resid_diff_deg"
+   },
+   "p_perm": {
+    "value": 0.0537946205379462,
+    "v1": 0.0537946205379462,
+    "path": "results/results.json:exploratory_reversal_frequency.jurassic_155_171.p_perm"
+   }
+  }
+ },
+ {
+  "claim": "Revision 1 (post hoc, in response to review): PSV10 (MagIC 19621) clusters are defined by citation and coordinates; the 21 equatorial Kenya rows (sites 1506-1526, doi:10.1029/2009GC002863) move from location 2-Jan (Jan Mayen) to 60-2; longitudes of locations 46 (named in the review) and 19 (not named) are corrected (360 - lon) from the original-study MagIC contributions; site 1777 (CB04) is flagged and excluded (its longitude is wrong in the original file too); 73 of 74 'SC-' composite rows are dropped because their member flows are also separate rows (v1 counted them twice). Afterwards every PSV10 cluster has one citation and no site lies more than 5 deg from its cluster mean; interval counts are unchanged; the 0-10 Ma S(39.4 deg) moves by the amounts in recent_S_attribution.",
+  "evidence": "revision/checks.json psv10_clusters and unit_tests; code/load_data.py load_psv10; work/tests_unit.json.",
+  "scope_limits": "The SC rule uses the member flows and the pre-specified F-test grouping instead of PSV10's own SC composites. CB04's inferred longitude (255.354) is used only in S18. PSV10-19 (Faial) does not enter the primary sample.",
+  "status": "numerical",
+  "values": {
+   "n_rows_moved": {
+    "value": 21,
+    "v1": null,
+    "path": "revision/checks.json:psv10_clusters.moves.n_rows"
+   },
+   "nearest_site_distance_deg": {
+    "value": {
+     "60-1": {
+      "min": 2.447100711378908,
+      "median": 2.5785149199898854,
+      "max": 3.1548062196940885
+     },
+     "60-2": {
+      "min": 0.004630778299757257,
+      "median": 0.06011954664062681,
+      "max": 0.430050170218365
+     }
+    },
+    "v1": null,
+    "path": "revision/checks.json:psv10_clusters.moves.nearest_site_distance_deg"
+   },
+   "n_clusters_v1": {
+    "value": 83,
+    "v1": null,
+    "path": "revision/checks.json:psv10_clusters.n_clusters_v1"
+   },
+   "n_clusters_revision_1": {
+    "value": 83,
+    "v1": null,
+    "path": "revision/checks.json:psv10_clusters.n_clusters_revision_1"
+   },
+   "n_rows": {
+    "value": 2475,
+    "v1": null,
+    "path": "revision/checks.json:psv10_clusters.n_rows"
+   },
+   "n_rows_used_revision_1": {
+    "value": 2401,
+    "v1": null,
+    "path": "revision/checks.json:psv10_clusters.n_rows_used_revision_1"
+   },
+   "multi_citation_v1": {
+    "value": {
+     "2-Jan": 2
+    },
+    "v1": null,
+    "path": "revision/checks.json:psv10_clusters.clusters_with_more_than_one_citation_v1"
+   },
+   "multi_citation_revision_1": {
+    "value": {},
+    "v1": null,
+    "path": "revision/checks.json:psv10_clusters.clusters_with_more_than_one_citation_revision_1"
+   },
+   "max_spread_v1": {
+    "value": {
+     "2-Jan": 41.04285356389386,
+     "35": 30.88178047363385,
+     "5": 4.497338499820155,
+     "46": 4.1809841452422365,
+     "45": 3.667162873792471
+    },
+    "v1": null,
+    "path": "revision/checks.json:psv10_clusters.max_site_distance_from_cluster_mean_deg_v1_top5"
+   },
+   "max_spread_revision_1": {
+    "value": {
+     "5": 4.550900758616314,
+     "46": 4.1809841452421495,
+     "45": 3.667162873792471,
+     "37": 2.9392287311236975,
+     "6": 2.65517639492013
+    },
+    "v1": null,
+    "path": "revision/checks.json:psv10_clusters.max_site_distance_from_cluster_mean_deg_revision_1_top5"
+   },
+   "sc_n_dropped": {
+    "value": 73,
+    "v1": null,
+    "path": "revision/checks.json:psv10_clusters.sc_composites.n_dropped"
+   },
+   "recent_S_attribution": {
+    "value": [
+     {
+      "step": "v1 (no fix)",
+      "fixes": [],
+      "n_datasets": 63,
+      "n_entries": 1627,
+      "N_after_cutoff": 1560,
+      "a_deg": 13.097717366943012,
+      "b": 0.2650610865529856,
+      "S_at_lambda_ref_deg": 16.751016573536262,
+      "dS_ref_C2_deg": -2.8555356933825493
+     },
+     {
+      "step": "+ Kenya move",
+      "fixes": [
+       "move"
+      ],
+      "n_datasets": 63,
+      "n_entries": 1627,
+      "N_after_cutoff": 1560,
+      "a_deg": 13.085981941112468,
+      "b": 0.2640006331127219,
+      "S_at_lambda_ref_deg": 16.715815323354775,
+      "dS_ref_C2_deg": -2.8203344432010624
+     },
+     {
+      "step": "+ longitude corrections (46, 19)",
+      "fixes": [
+       "move",
+       "lon"
+      ],
+      "n_datasets": 63,
+      "n_entries": 1627,
+      "N_after_cutoff": 1560,
+      "a_deg": 13.084783705946396,
+      "b": 0.2639878496045943,
+      "S_at_lambda_ref_deg": 16.71456392598073,
+      "dS_ref_C2_deg": -2.8190830458270177
+     },
+     {
+      "step": "+ CB04 excluded",
+      "fixes": [
+       "move",
+       "lon",
+       "cb04"
+      ],
+      "n_datasets": 63,
+      "n_entries": 1626,
+      "N_after_cutoff": 1559,
+      "a_deg": 13.10638228555534,
+      "b": 0.26382509837096196,
+      "S_at_lambda_ref_deg": 16.72749265586334,
+      "dS_ref_C2_deg": -2.8320117757096277
+     },
+     {
+      "step": "+ SC composites dropped (= revision 1 primary)",
+      "fixes": [
+       "move",
+       "lon",
+       "cb04",
+       "sc"
+      ],
+      "n_datasets": 63,
+      "n_entries": 1572,
+      "N_after_cutoff": 1509,
+      "a_deg": 13.14502071006102,
+      "b": 0.2673947879707177,
+      "S_at_lambda_ref_deg": 16.8453718260606,
+      "dS_ref_C2_deg": -2.949890945906887
+     },
+     {
+      "step": "revision 1 with CB04 at the inferred lon (as S18)",
+      "fixes": [
+       "lon",
+       "move",
+       "cb04",
+       "sc"
+      ],
+      "n_datasets": 63,
+      "n_entries": 1573,
+      "N_after_cutoff": 1510,
+      "a_deg": 13.122726990822018,
+      "b": 0.26755190865435585,
+      "S_at_lambda_ref_deg": 16.831856756520608,
+      "dS_ref_C2_deg": -2.9363758763668955
+     }
+    ],
+    "v1": null,
+    "path": "revision/checks.json:psv10_clusters.recent_S_attribution.steps"
+   },
+   "primary_sample": {
+    "value": {
+     "CNS": 15,
+     "POST": 3,
+     "PRE": 12,
+     "RECENT": 63
+    },
+    "v1": null,
+    "path": "revision/checks.json:psv10_clusters.primary_sample.revision_1"
+   }
+  },
+  "revised_in": "revision-1",
+  "new_in_revision_1": true
+ },
+ {
+  "claim": "Revision 1 (post hoc, in response to review): the Engbers et al. (2024) PSVP database is public (MagIC 20507); under the primary criteria no non-duplicate study with median age 74-84 Ma qualifies (S15 = primary data); five studies with median age 66-84 Ma qualify and are added to post-CNS (S16, S17). CNS vs post-CNS (C3) decision under S15-S17: S15_E24_74_84: no detectable difference; S16_E24_66_84: no detectable difference; S17_update_E24_66_84: no detectable difference.",
+  "evidence": "revision/checks.json engbers_2024; results/engbers_selection.csv; results/results.json sensitivities.S15-S17.",
+  "scope_limits": "The 66-84 Ma window extends 8 Myr beyond the pre-specified post-CNS interval (74-84 Ma); 2 of the 5 added studies (Deccan) sit at 66 Ma; Engbers duplicates of D19 and of Lhuillier et al. removed by citation and coordinates.",
+  "status": "numerical",
+  "values": {
+   "counts_found": {
+    "value": {
+     "n_sites": 1667,
+     "age_range_Ma": [
+      23.3,
+      82.0
+     ],
+     "n_sites_74_84_closed": 110,
+     "n_sites_66_84_closed": 378,
+     "n_location_citation_clusters": 47
+    },
+    "v1": null,
+    "path": "revision/checks.json:engbers_2024.counts_found"
+   },
+   "n_added_74_84": {
+    "value": 0,
+    "v1": null,
+    "path": "revision/checks.json:engbers_2024.n_added_74_84"
+   },
+   "n_added_66_84": {
+    "value": 5,
+    "v1": null,
+    "path": "revision/checks.json:engbers_2024.n_added_66_84"
+   },
+   "S15_E24_74_84_n_datasets": {
+    "value": {
+     "CNS": 15,
+     "PRE": 12,
+     "POST": 3,
+     "RECENT": 63
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S15_E24_74_84.n_datasets"
+   },
+   "S15_E24_74_84_E24_n_added": {
+    "value": 0,
+    "v1": null,
+    "path": "results/results.json:sensitivities.S15_E24_74_84.E24_n_added"
+   },
+   "S15_E24_74_84_a_b": {
+    "value": {
+     "CNS": [
+      8.807863282524268,
+      0.27279885426349587
+     ],
+     "PRE": [
+      15.68349044192037,
+      1.5057931046305518e-15
+     ],
+     "POST": [
+      16.428115403450654,
+      0.051134952595864834
+     ],
+     "RECENT": [
+      13.14502071006102,
+      0.2673947879707177
+     ]
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S15_E24_74_84.a_b"
+   },
+   "S15_E24_74_84_dS_ref_deg": {
+    "value": {
+     "C1": -1.788009561766657,
+     "C2": -2.949890945906887,
+     "C3": -2.6556935922495093
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S15_E24_74_84.dS_ref_deg"
+   },
+   "S15_E24_74_84_dS_ref_ci95_cluster_boot": {
+    "value": {
+     "C1": [
+      -4.472056695821086,
+      0.5732736393516111
+     ],
+     "C2": [
+      -4.874051972124457,
+      -1.0787260806563144
+     ],
+     "C3": [
+      -6.1599226171659405,
+      2.4564640681065333
+     ]
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S15_E24_74_84.dS_ref_ci95_cluster_boot"
+   },
+   "S15_E24_74_84_p_holm": {
+    "value": {
+     "C1": {
+      "joint": 0.09479052094790522,
+      "ref": 0.5831416858314169,
+      "dir": 0.021597840215978402
+     },
+     "C2": {
+      "joint": 0.06359364063593641,
+      "ref": 0.0724927507249275,
+      "dir": 0.017098290170982904
+     },
+     "C3": {
+      "joint": 0.5831416858314169,
+      "ref": 0.5831416858314169,
+      "dir": 0.144985501449855
+     }
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S15_E24_74_84.p_holm"
+   },
+   "S15_E24_74_84_decision": {
+    "value": {
+     "C1": "no detectable difference",
+     "C2": "no detectable difference",
+     "C3": "no detectable difference"
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S15_E24_74_84.decision"
+   },
+   "S16_E24_66_84_n_datasets": {
+    "value": {
+     "CNS": 15,
+     "PRE": 12,
+     "POST": 8,
+     "RECENT": 63
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S16_E24_66_84.n_datasets"
+   },
+   "S16_E24_66_84_E24_n_added": {
+    "value": 5,
+    "v1": null,
+    "path": "results/results.json:sensitivities.S16_E24_66_84.E24_n_added"
+   },
+   "S16_E24_66_84_a_b": {
+    "value": {
+     "CNS": [
+      8.807863282524268,
+      0.27279885426349587
+     ],
+     "PRE": [
+      15.68349044192037,
+      1.5057931046305518e-15
+     ],
+     "POST": [
+      14.424245721767706,
+      0.2213159472904695
+     ],
+     "RECENT": [
+      13.14502071006102,
+      0.2673947879707177
+     ]
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S16_E24_66_84.a_b"
+   },
+   "S16_E24_66_84_dS_ref_deg": {
+    "value": {
+     "C1": -1.788009561766657,
+     "C2": -2.949890945906887,
+     "C3": -2.9592454235620735
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S16_E24_66_84.dS_ref_deg"
+   },
+   "S16_E24_66_84_dS_ref_ci95_cluster_boot": {
+    "value": {
+     "C1": [
+      -4.472056695821086,
+      0.5732736393516111
+     ],
+     "C2": [
+      -4.874051972124457,
+      -1.0787260806563144
+     ],
+     "C3": [
+      -6.157444379546089,
+      -0.43356208579063543
+     ]
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S16_E24_66_84.dS_ref_ci95_cluster_boot"
+   },
+   "S16_E24_66_84_p_holm": {
+    "value": {
+     "C1": {
+      "joint": 0.09479052094790522,
+      "ref": 0.21877812218778123,
+      "dir": 0.021597840215978402
+     },
+     "C2": {
+      "joint": 0.06359364063593641,
+      "ref": 0.0724927507249275,
+      "dir": 0.017098290170982904
+     },
+     "C3": {
+      "joint": 0.098990100989901,
+      "ref": 0.098990100989901,
+      "dir": 0.021597840215978402
+     }
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S16_E24_66_84.p_holm"
+   },
+   "S16_E24_66_84_decision": {
+    "value": {
+     "C1": "no detectable difference",
+     "C2": "no detectable difference",
+     "C3": "no detectable difference"
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S16_E24_66_84.decision"
+   },
+   "S17_update_E24_66_84_n_datasets": {
+    "value": {
+     "CNS": 16,
+     "PRE": 12,
+     "POST": 9,
+     "RECENT": 63
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S17_update_E24_66_84.n_datasets"
+   },
+   "S17_update_E24_66_84_E24_n_added": {
+    "value": 5,
+    "v1": null,
+    "path": "results/results.json:sensitivities.S17_update_E24_66_84.E24_n_added"
+   },
+   "S17_update_E24_66_84_a_b": {
+    "value": {
+     "CNS": [
+      9.21658586593829,
+      0.2574953036671341
+     ],
+     "PRE": [
+      15.68349044192037,
+      1.5057931046305518e-15
+     ],
+     "POST": [
+      13.918503058789575,
+      0.251242758557623
+     ],
+     "RECENT": [
+      13.14502071006102,
+      0.2673947879707177
+     ]
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S17_update_E24_66_84.a_b"
+   },
+   "S17_update_E24_66_84_dS_ref_deg": {
+    "value": {
+     "C1": -1.9774510501571623,
+     "C2": -3.1393324342973923,
+     "C3": -3.37312062650763
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S17_update_E24_66_84.dS_ref_deg"
+   },
+   "S17_update_E24_66_84_dS_ref_ci95_cluster_boot": {
+    "value": {
+     "C1": [
+      -4.682033497499512,
+      0.28688827968374225
+     ],
+     "C2": [
+      -4.837207410065299,
+      -1.3656350865889835
+     ],
+     "C3": [
+      -5.446832862461718,
+      -1.0667162759069886
+     ]
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S17_update_E24_66_84.dS_ref_ci95_cluster_boot"
+   },
+   "S17_update_E24_66_84_p_holm": {
+    "value": {
+     "C1": {
+      "joint": 0.050555949444050556,
+      "ref": 0.15134084865915134,
+      "dir": 0.016871983128016875
+     },
+     "C2": {
+      "joint": 0.039797960202039795,
+      "ref": 0.039797960202039795,
+      "dir": 0.016871983128016875
+     },
+     "C3": {
+      "joint": 0.050555949444050556,
+      "ref": 0.050555949444050556,
+      "dir": 0.016871983128016875
+     }
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S17_update_E24_66_84.p_holm"
+   },
+   "S17_update_E24_66_84_decision": {
+    "value": {
+     "C1": "no detectable difference",
+     "C2": "distinct S(lambda) (VGP and direction space)",
+     "C3": "no detectable difference"
+    },
+    "v1": null,
+    "path": "results/results.json:sensitivities.S17_update_E24_66_84.decision"
+   }
+  },
+  "revised_in": "revision-1",
+  "new_in_revision_1": true
  }
 ]

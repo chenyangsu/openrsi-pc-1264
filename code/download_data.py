@@ -49,8 +49,10 @@ def main(target):
     for name, h in exp.items():
         got = sha(os.path.join(d, name)); good = got == h; ok &= good
         print(("OK  " if good else "BAD ") + f"doubrovine2019/{name}")
-    # 2. MagIC contributions
-    for cid in ["19621", "20193", "20245"]:
+    # 2. MagIC contributions. 19621 PSV10, 20193 Kupol, 20245 Valunistoye; revision 1 (post hoc, in response
+    # to review): 20507 Engbers et al. 2024 PSVP database; 19145, 18675, 16342, 17586 = original-study
+    # contributions used only as evidence for the site-coordinate checks (code/tests_unit.py, code/revision.py).
+    for cid in ["19621", "20193", "20245", "20507", "19145", "18675", "16342", "17586"]:
         d = os.path.join(target, f"magic_{cid}"); os.makedirs(d, exist_ok=True)
         z = os.path.join(d, f"magic_contribution_{cid}.zip")
         curl(f"https://api.earthref.org/v1/MagIC/download?id={cid}", z)

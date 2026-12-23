@@ -1,0 +1,19 @@
+{
+ "jurassic_155_171": {
+  "n_hyper": 3,
+  "n_other": 9,
+  "clusters": [
+   "NPW17-07",
+   "NPW17-06",
+   "NPW17-49"
+  ],
+  "mean_resid_diff_deg": 3.970958924693428,
+  "p_perm": 0.0537946205379462
+ },
+ "reversal_rate_quoted_D19": {
+  "CNS": "~0.05 /Myr",
+  "PRE": "~4.6 /Myr",
+  "RECENT": "4.4-4.8 /Myr (0-5, 0-10 Ma)"
+ },
+ "note": "exploratory, no inferential claim; reversal rates quoted from Doubrovine et al. 2019 (GTS2012)"
+}

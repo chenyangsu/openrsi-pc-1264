@@ -59,10 +59,16 @@ def fig1():
             if iv in ("CNS", "PRE", "RECENT"):
                 ax.fill_between(L, np.percentile(curves, 2.5, 0), np.percentile(curves, 97.5, 0), color=COL[iv],
                                 alpha=0.13, lw=0, zorder=1)
+    # revision 1 (in response to review): axis limits from the data so that no point or error bar is clipped
+    # (v1 used a fixed 0-36 deg y range, which cut two panel B points/error bars); same limits in both panels.
+    y_hi = float(np.nanmax(np.r_[ct.Sb_hi.values, ct.sb_hi.values, ct.Sb.values, ct.sb.values]))
+    x_hi = float(np.nanmax(np.r_[ct.lam.values, ct.lam_inc.values]))
+    top = max(36.0, 4.0 * np.ceil((y_hi + 0.5) / 4.0)); right = max(80.0, 10.0 * np.ceil((x_hi + 1.0) / 10.0))
+    assert float(np.nanmin(np.r_[ct.Sb_lo.values, ct.sb_lo.values])) >= 0.0 and y_hi < top and x_hi < right
     for k, ax in enumerate(axs):
-        ax.set_xlim(0, 80); ax.set_ylim(0, 36)
+        ax.set_xlim(0, right); ax.set_ylim(0, top)
         ax.axvline(lam_ref, color="k", lw=0.5, ls=(0, (2, 2)), zorder=0)
-        ax.text(lam_ref + 0.8, 35.5, f"$\\lambda_{{ref}}$ = {lam_ref:.1f}°", fontsize=6, va="top")
+        ax.text(lam_ref + 0.8, top - 0.5, f"$\\lambda_{{ref}}$ = {lam_ref:.1f}°", fontsize=6, va="top")
         ax.spines[["top", "right"]].set_visible(False)
     axs[0].set_xlabel("Absolute paleolatitude |λ| from mean VGP (°)")
     axs[0].set_ylabel("VGP dispersion corrected for within-site scatter, $S_b$ (°)")

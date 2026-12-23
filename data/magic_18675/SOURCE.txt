@@ -1,0 +1,8 @@
+Dataset: Petronille, Goguitchaichvili, Henry, Alva-Valdivia, Rosas-Elguera, Urrutia-Fucugauchi et al. (2005), "Paleomagnetism of Ar-Ar dated lava flows from the Ceboruco-San Pedro volcanic field (western Mexico)", J. Geophys. Res. 110, doi:10.1029/2004JB003321 (PSV10 location 35).
+Official source: MagIC database (EarthRef), contribution 18675, version 7 (timestamp 2011-08-15T11:39:49.000Z), https://earthref.org/MagIC/18675
+Use: evidence only (site coordinates and published VGPs of the original study) for the PSV10 site 1777 (CB04) longitude check; not an analysis input. Added in revision 1 (post hoc, in response to review).
+Retrieval: curl -L "https://api.earthref.org/v1/MagIC/download?id=18675" (returns a zip).
+Retrieved: 2026-12-23 (UTC)
+Files (sha256):
+99facf864e569cfa11ebb777049e46f096c4fa60e7be53ea3f7ee5c1e0c6281c  magic_contribution_18675.zip   (zip built per request; hash expected to change)
+bced974d62f3490ab7406e3d91d0c4160feff3e0288f7f2a2bc78e17272abbb3  18675/magic_contribution_18675.txt   (checked file)

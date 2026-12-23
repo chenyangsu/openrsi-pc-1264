@@ -1,0 +1,2924 @@
+{
+ "prespec": {
+  "recorded_in_log_md": "5c242f7f9b347b484f0c56ba2aaf574735203c79af9b844b851386fa5aa670a1",
+  "before_revision": {
+   "checked_utc": "2026-12-23T05:16Z",
+   "when": "before any revision-1 change (at the v1 freeze)",
+   "sha256": "5c242f7f9b347b484f0c56ba2aaf574735203c79af9b844b851386fa5aa670a1",
+   "matches_log": true
+  },
+  "after_revision": {
+   "sha256": "5c242f7f9b347b484f0c56ba2aaf574735203c79af9b844b851386fa5aa670a1",
+   "matches_log": true
+  },
+  "v1_original_copy_sha256": "5c242f7f9b347b484f0c56ba2aaf574735203c79af9b844b851386fa5aa670a1"
+ },
+ "unit_tests": {
+  "test_vgp_vs_d19": {
+   "passed": true,
+   "details": null
+  },
+  "test_vgp_vs_lhuillier": {
+   "passed": true,
+   "details": null
+  },
+  "test_S_fisher": {
+   "passed": true,
+   "details": null
+  },
+  "test_within_site_correction": {
+   "passed": true,
+   "details": null
+  },
+  "test_sc_group": {
+   "passed": true,
+   "details": null
+  },
+  "test_grid_vs_ls": {
+   "passed": true,
+   "details": null
+  },
+  "test_holm": {
+   "passed": true,
+   "details": null
+  },
+  "test_psv10_clusters": {
+   "passed": true,
+   "details": {
+    "n_clusters": 83,
+    "max_citations_per_cluster": 1,
+    "max_site_distance_from_cluster_mean_deg": 4.550900758616314,
+    "worst_cluster": "PSV10-5",
+    "kenya_rows_1506_1526_cluster": [
+     "PSV10-60-2"
+    ],
+    "n_kenya_rows": 21,
+    "jan_mayen_citations": [
+     "10.1002/ggge.20174"
+    ],
+    "flagged_rows": [
+     {
+      "cluster": "PSV10-35",
+      "site": "1777",
+      "lat": 21.071,
+      "lon": 219.354,
+      "flag": "CB04_lon_unverified"
+     }
+    ],
+    "sc_composites": {
+     "n_sc_rows": 74,
+     "n_locations_with_sc": 23,
+     "n_listed_members": 415,
+     "n_dropped": 73,
+     "kept": [
+      {
+       "site": "SC-017",
+       "location": "2",
+       "members": "KG02",
+       "missing": [
+        "KG02"
+       ]
+      }
+     ],
+     "rule": "drop an SC- composite when every listed member flow is a separate row of the same location (flow names compared after undoing spreadsheet date conversion, e.g. '4-Jan' = '1-4'); keep it otherwise",
+     "n_rows_after": 2402,
+     "n_rows_before": 2475,
+     "n_sc_rows_left": 1
+    }
+   }
+  },
+  "test_psv10_lon_evidence": {
+   "passed": true,
+   "details": {
+    "PSV10-46_vs_MagIC19145": {
+     "n_sites": 32,
+     "max_abs_lon_diff_deg": 3.00000237984932e-08,
+     "max_abs_lat_diff_deg": 0.0,
+     "lon_range": [
+      255.207,
+      262.85023333
+     ]
+    },
+    "PSV10-19_vs_MagIC16342": {
+     "n_sites": 12,
+     "max_abs_lon_diff_deg": 3.333354925416643e-09,
+     "max_abs_lat_diff_deg": 3.33333360913457e-09,
+     "lon_range": [
+      331.18094,
+      331.24477
+     ],
+     "note": "PSV10 rows that combine several original sites compared with the mean of those sites"
+    },
+    "PSV10-35_site1777_CB04_vs_MagIC18675": {
+     "published_vgp": [
+      -86.5,
+      66.6
+     ],
+     "lon_in_PSV10_and_MagIC18675": 219.354,
+     "vgp_misfit_deg_with_lon_219_354": 2.1660612491527225,
+     "vgp_misfit_deg_with_lon_140_646": 5.8535003098301654,
+     "vgp_misfit_deg_with_inferred_lon": 0.06670642761029547,
+     "inferred_lon": 255.354,
+     "lon_minimizing_vgp_misfit": 255.74700000002744,
+     "min_vgp_misfit_deg": 0.06233534642633643,
+     "vgp_misfit_deg_other_16_sites": {
+      "median": 0.0947540342093531,
+      "max": 0.30256348881304
+     },
+     "lon_range_other_sites": [
+      255.054,
+      255.642
+     ],
+     "revision_1_treatment": "flagged and excluded (primary); inferred lon in sensitivity S18 only",
+     "flag_in_load": "CB04_lon_unverified"
+    }
+   }
+  },
+  "test_engbers": {
+   "passed": true,
+   "details": {
+    "n_sites": 1667,
+    "age_min": 23.3,
+    "age_max": 82.0,
+    "n_74_84": 110,
+    "n_66_84": 378,
+    "n_location_citation_clusters": 47,
+    "Cordillera_vs_MagIC17586_Carmacks": {
+     "carmacks_lat_lon": [
+      62.0,
+      223.0
+     ],
+     "rev1_lat_range": [
+      62.17,
+      62.46
+     ],
+     "rev1_lon_range": [
+      221.9,
+      223.73
+     ]
+    },
+    "Montana_vs_D19_NPW17-41": {
+     "d19_lon_range": [
+      248.01999999999998,
+      248.26
+     ],
+     "rev1_lon_range": [
+      248.01999999999998,
+      248.24
+     ]
+    }
+   }
+  }
+ },
+ "psv10_clusters": {
+  "rule_v1": "cluster = MagIC 19621 location field; every row used",
+  "rule_revision_1": "code/load_data.py load_psv10: (1) lon of locations 46 and 19 -> 360 - lon (original-study MagIC files); (2) rows whose citation differs from their location's citation moved to the same-citation location holding the nearest correctly labelled site; (3) site 1777 (CB04) flagged and excluded; (4) SC- composite rows dropped when every member flow is a separate row of the same location",
+  "n_rows": 2475,
+  "n_rows_used_revision_1": 2401,
+  "n_clusters_v1": 83,
+  "n_clusters_revision_1": 83,
+  "clusters_with_more_than_one_citation_v1": {
+   "2-Jan": 2
+  },
+  "clusters_with_more_than_one_citation_revision_1": {},
+  "max_site_distance_from_cluster_mean_deg_v1_top5": {
+   "2-Jan": 41.04285356389386,
+   "35": 30.88178047363385,
+   "5": 4.497338499820155,
+   "46": 4.1809841452422365,
+   "45": 3.667162873792471
+  },
+  "max_site_distance_from_cluster_mean_deg_revision_1_top5": {
+   "5": 4.550900758616314,
+   "46": 4.1809841452421495,
+   "45": 3.667162873792471,
+   "37": 2.9392287311236975,
+   "6": 2.65517639492013
+  },
+  "rows_per_cluster_changed": {
+   "10": {
+    "v1": 21,
+    "revision_1": 20
+   },
+   "16": {
+    "v1": 18,
+    "revision_1": 16
+   },
+   "2": {
+    "v1": 56,
+    "revision_1": 46
+   },
+   "2-Jan": {
+    "v1": 44,
+    "revision_1": 23
+   },
+   "20": {
+    "v1": 40,
+    "revision_1": 39
+   },
+   "25": {
+    "v1": 37,
+    "revision_1": 35
+   },
+   "28": {
+    "v1": 40,
+    "revision_1": 39
+   },
+   "3": {
+    "v1": 19,
+    "revision_1": 17
+   },
+   "32": {
+    "v1": 26,
+    "revision_1": 23
+   },
+   "35": {
+    "v1": 12,
+    "revision_1": 11
+   },
+   "42": {
+    "v1": 46,
+    "revision_1": 45
+   },
+   "43": {
+    "v1": 13,
+    "revision_1": 11
+   },
+   "5": {
+    "v1": 89,
+    "revision_1": 84
+   },
+   "50": {
+    "v1": 11,
+    "revision_1": 10
+   },
+   "55": {
+    "v1": 28,
+    "revision_1": 27
+   },
+   "6": {
+    "v1": 61,
+    "revision_1": 51
+   },
+   "60-2": {
+    "v1": 39,
+    "revision_1": 60
+   },
+   "64": {
+    "v1": 40,
+    "revision_1": 38
+   },
+   "65": {
+    "v1": 47,
+    "revision_1": 46
+   },
+   "66": {
+    "v1": 137,
+    "revision_1": 123
+   },
+   "68": {
+    "v1": 24,
+    "revision_1": 23
+   },
+   "74": {
+    "v1": 20,
+    "revision_1": 18
+   },
+   "75": {
+    "v1": 27,
+    "revision_1": 24
+   },
+   "76": {
+    "v1": 39,
+    "revision_1": 37
+   },
+   "77": {
+    "v1": 33,
+    "revision_1": 32
+   },
+   "78": {
+    "v1": 42,
+    "revision_1": 37
+   }
+  },
+  "moves": {
+   "n_rows": 21,
+   "from_to": [
+    "2-Jan -> 60-2"
+   ],
+   "site_ids": [
+    "1506",
+    "1507",
+    "1508",
+    "1509",
+    "1510",
+    "1511",
+    "1512",
+    "1513",
+    "1514",
+    "1515",
+    "1516",
+    "1517",
+    "1518",
+    "1519",
+    "1520",
+    "1521",
+    "1522",
+    "1523",
+    "1524",
+    "1525",
+    "1526"
+   ],
+   "citation": [
+    "10.1029/2009GC002863"
+   ],
+   "nearest_site_distance_deg": {
+    "60-1": {
+     "min": 2.447100711378908,
+     "median": 2.5785149199898854,
+     "max": 3.1548062196940885
+    },
+    "60-2": {
+     "min": 0.004630778299757257,
+     "median": 0.06011954664062681,
+     "max": 0.430050170218365
+    }
+   },
+   "lat_range": [
+    -0.545,
+    0.2945
+   ],
+   "lon_range": [
+    37.00783333,
+    37.98966667
+   ]
+  },
+  "lon_corrections": [
+   {
+    "location": "46",
+    "n_rows": 32,
+    "rule": "lon -> 360 - lon",
+    "lon_before": [
+     97.14976667,
+     104.793
+    ],
+    "lon_after": [
+     255.207,
+     262.85023333
+    ],
+    "evidence": "Michalk et al. 2013 (doi:10.1002/jgrb.50214), trans-Mexican volcanic belt: MagIC 19145 site lons = 360 - PSV10 lon"
+   },
+   {
+    "location": "19",
+    "n_rows": 12,
+    "rule": "lon -> 360 - lon",
+    "lon_before": [
+     28.75523,
+     28.81906
+    ],
+    "lon_after": [
+     331.18094,
+     331.24477
+    ],
+    "evidence": "Di Chiara et al. 2014 (doi:10.1130/B30933.1), Faial, Azores: MagIC 16342 site lons = 360 - PSV10 lon; MagIC 19621 locations table lon 331.22"
+   }
+  ],
+  "flagged_and_excluded": [
+   {
+    "location": "35",
+    "site": "1777",
+    "site_alternatives": "CB04",
+    "lat": 21.071,
+    "lon_stored": 219.354,
+    "inferred_lon": 255.354,
+    "used_in": "S18_CB04_lon_inferred only",
+    "evidence": "CB04, Petronille et al. 2005 (doi:10.1029/2004JB003321), Ceboruco-San Pedro field: lon 219.354 in PSV10 and in the original MagIC 18675; not a sign or 0-360 error (360 - 219.354 = 140.646 is the same point); the authors' VGP in MagIC 18675 (-86.5, 66.6) needs a site lon near 255.4 (other 16 sites 255.05-255.64 E); 255.354 (104.646 W stored as 140.646 W, digit transposition) is inferred, not stated. Flagged and excluded; inferred lon only in sensitivity S18."
+   }
+  ],
+  "sc_composites": {
+   "n_sc_rows": 74,
+   "n_locations_with_sc": 23,
+   "n_listed_members": 415,
+   "n_dropped": 73,
+   "kept": [
+    {
+     "site": "SC-017",
+     "location": "2",
+     "members": "KG02",
+     "missing": [
+      "KG02"
+     ]
+    }
+   ],
+   "rule": "drop an SC- composite when every listed member flow is a separate row of the same location (flow names compared after undoing spreadsheet date conversion, e.g. '4-Jan' = '1-4'); keep it otherwise"
+  },
+  "recent_S_attribution": {
+   "lambda_ref_note": "lambda_ref = median CNS |lambda| (unchanged by PSV10 fixes)",
+   "steps": [
+    {
+     "step": "v1 (no fix)",
+     "fixes": [],
+     "n_datasets": 63,
+     "n_entries": 1627,
+     "N_after_cutoff": 1560,
+     "a_deg": 13.097717366943012,
+     "b": 0.2650610865529856,
+     "S_at_lambda_ref_deg": 16.751016573536262,
+     "dS_ref_C2_deg": -2.8555356933825493
+    },
+    {
+     "step": "+ Kenya move",
+     "fixes": [
+      "move"
+     ],
+     "n_datasets": 63,
+     "n_entries": 1627,
+     "N_after_cutoff": 1560,
+     "a_deg": 13.085981941112468,
+     "b": 0.2640006331127219,
+     "S_at_lambda_ref_deg": 16.715815323354775,
+     "dS_ref_C2_deg": -2.8203344432010624
+    },
+    {
+     "step": "+ longitude corrections (46, 19)",
+     "fixes": [
+      "move",
+      "lon"
+     ],
+     "n_datasets": 63,
+     "n_entries": 1627,
+     "N_after_cutoff": 1560,
+     "a_deg": 13.084783705946396,
+     "b": 0.2639878496045943,
+     "S_at_lambda_ref_deg": 16.71456392598073,
+     "dS_ref_C2_deg": -2.8190830458270177
+    },
+    {
+     "step": "+ CB04 excluded",
+     "fixes": [
+      "move",
+      "lon",
+      "cb04"
+     ],
+     "n_datasets": 63,
+     "n_entries": 1626,
+     "N_after_cutoff": 1559,
+     "a_deg": 13.10638228555534,
+     "b": 0.26382509837096196,
+     "S_at_lambda_ref_deg": 16.72749265586334,
+     "dS_ref_C2_deg": -2.8320117757096277
+    },
+    {
+     "step": "+ SC composites dropped (= revision 1 primary)",
+     "fixes": [
+      "move",
+      "lon",
+      "cb04",
+      "sc"
+     ],
+     "n_datasets": 63,
+     "n_entries": 1572,
+     "N_after_cutoff": 1509,
+     "a_deg": 13.14502071006102,
+     "b": 0.2673947879707177,
+     "S_at_lambda_ref_deg": 16.8453718260606,
+     "dS_ref_C2_deg": -2.949890945906887
+    },
+    {
+     "step": "revision 1 with CB04 at the inferred lon (as S18)",
+     "fixes": [
+      "lon",
+      "move",
+      "cb04",
+      "sc"
+     ],
+     "n_datasets": 63,
+     "n_entries": 1573,
+     "N_after_cutoff": 1510,
+     "a_deg": 13.122726990822018,
+     "b": 0.26755190865435585,
+     "S_at_lambda_ref_deg": 16.831856756520608,
+     "dS_ref_C2_deg": -2.9363758763668955
+    }
+   ]
+  },
+  "site_positions_vs_MagIC_locations_table_gt_2deg_revision_1": [
+   {
+    "location": "31",
+    "site_mean_vs_locations_table_deg": 7.638451660211757,
+    "locations_table_lat_lon": [
+     21.67,
+     254.8
+    ]
+   },
+   {
+    "location": "35",
+    "site_mean_vs_locations_table_deg": 2.799363195326603,
+    "locations_table_lat_lon": [
+     21.12,
+     252.4
+    ]
+   },
+   {
+    "location": "42",
+    "site_mean_vs_locations_table_deg": 7.6320087486446635,
+    "locations_table_lat_lon": [
+     20.16,
+     262.81
+    ]
+   },
+   {
+    "location": "46",
+    "site_mean_vs_locations_table_deg": 134.23434273029216,
+    "locations_table_lat_lon": [
+     19.87,
+     101.58
+    ]
+   }
+  ],
+  "locations_table_fields_used": "Only 'citations' (move rule) and 'location_alternatives' (cluster name; S11 locality grouping by name plus mean site positions). Positions, ages and n of the locations table are not used; site-level lat, lon and age are. Locations 31 and 42 (swapped locations-table position, age and n) both have location_alternatives 'Mexico', so nothing used depends on the swap.",
+  "location_label_note": "Labels '1-Jan' and '2-Jan' are spreadsheet-converted '1-1' and '1-2' (Spitsbergen, Jan Mayen); kept as labels.",
+  "other_sources_checked": "D19 data sets (DSID) are D19's own multi-study compilations (6 DSIDs cite 2-9 references; max site distance from the data-set mean 8.1 deg, Lesotho basalts); kept as defined by D19 (prespec). Kupol and Valunistoye: one study each. Engbers et al. 2024 clusters = (location, citation).",
+  "primary_sample": {
+   "v1": {
+    "CNS": 15,
+    "POST": 3,
+    "PRE": 12,
+    "RECENT": 63
+   },
+   "revision_1": {
+    "CNS": 15,
+    "POST": 3,
+    "PRE": 12,
+    "RECENT": 63
+   },
+   "entered": [],
+   "left": [],
+   "per_cluster_changes": [
+    {
+     "cluster": "PSV10-1-Jan",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 14,
+      "n_entries": 11,
+      "N": 11,
+      "lam": 65.42544930922946,
+      "Sb": 27.90687503504116,
+      "Sb_lo": 17.552385465030877,
+      "Sb_hi": 31.209033664284966,
+      "lam_inc": 62.53047712234237,
+      "sb": 17.69373110846816,
+      "sb_lo": 10.178791337157898,
+      "sb_hi": 19.96747422429147
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 14,
+      "n_entries": 11,
+      "N": 11,
+      "lam": 65.42544930922946,
+      "Sb": 27.90687503504116,
+      "Sb_lo": 17.549020993746925,
+      "Sb_hi": 31.189220945494515,
+      "lam_inc": 62.53047712234237,
+      "sb": 17.69373110846816,
+      "sb_lo": 10.027152219081213,
+      "sb_hi": 19.955840067366793
+     }
+    },
+    {
+     "cluster": "PSV10-10",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 21,
+      "n_entries": 12,
+      "N": 12,
+      "lam": 46.74894496633386,
+      "Sb": 14.463394485366498,
+      "Sb_lo": 10.876355502713457,
+      "Sb_hi": 15.72471688585528,
+      "lam_inc": 45.89345087843951,
+      "sb": 10.350969436087079,
+      "sb_lo": 7.458283928624143,
+      "sb_hi": 11.410494183081173
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 20,
+      "n_entries": 11,
+      "N": 11,
+      "lam": 46.53020084174317,
+      "Sb": 14.697186069629232,
+      "Sb_lo": 11.382490986628895,
+      "Sb_hi": 15.953202034083123,
+      "lam_inc": 45.60465058926063,
+      "sb": 10.589781322718705,
+      "sb_lo": 7.8516269139201,
+      "sb_hi": 11.641497802062137
+     }
+    },
+    {
+     "cluster": "PSV10-11",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 65,
+      "n_entries": 59,
+      "N": 56,
+      "lam": 41.53165678316007,
+      "Sb": 19.236506939948118,
+      "Sb_lo": 15.072035072348747,
+      "Sb_hi": 22.00303864527192,
+      "lam_inc": 39.88489578022154,
+      "sb": 14.602639440626756,
+      "sb_lo": 12.112917265975403,
+      "sb_hi": 16.434384207845838
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 65,
+      "n_entries": 59,
+      "N": 56,
+      "lam": 41.53165678316007,
+      "Sb": 19.236506939948118,
+      "Sb_lo": 15.166761749825852,
+      "Sb_hi": 21.999910552979042,
+      "lam_inc": 39.88489578022154,
+      "sb": 14.602639440626756,
+      "sb_lo": 12.233932134790658,
+      "sb_hi": 16.412237968513967
+     }
+    },
+    {
+     "cluster": "PSV10-14",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 22,
+      "n_entries": 21,
+      "N": 21,
+      "lam": 41.12227956879781,
+      "Sb": 16.899665682011754,
+      "Sb_lo": 13.254339293441197,
+      "Sb_hi": 19.217510657148726,
+      "lam_inc": 39.70335464223751,
+      "sb": 13.698269276978634,
+      "sb_lo": 10.417400743298638,
+      "sb_hi": 16.23671688543123
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 22,
+      "n_entries": 21,
+      "N": 21,
+      "lam": 41.12227956879781,
+      "Sb": 16.899665682011754,
+      "Sb_lo": 13.290137366343409,
+      "Sb_hi": 19.171606173156754,
+      "lam_inc": 39.70335464223751,
+      "sb": 13.698269276978634,
+      "sb_lo": 10.348690492001078,
+      "sb_hi": 16.2753234966841
+     }
+    },
+    {
+     "cluster": "PSV10-15",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 36,
+      "n_entries": 35,
+      "N": 35,
+      "lam": 40.69461930071279,
+      "Sb": 19.456384594647655,
+      "Sb_lo": 16.170995545815526,
+      "Sb_hi": 21.97917504745835,
+      "lam_inc": 39.48746777601905,
+      "sb": 15.157724950778478,
+      "sb_lo": 12.163907918262709,
+      "sb_hi": 17.525007932568695
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 36,
+      "n_entries": 35,
+      "N": 35,
+      "lam": 40.69461930071279,
+      "Sb": 19.456384594647655,
+      "Sb_lo": 16.249288952379583,
+      "Sb_hi": 21.96160958009085,
+      "lam_inc": 39.48746777601905,
+      "sb": 15.157724950778478,
+      "sb_lo": 12.164310874049988,
+      "sb_hi": 17.666043183409407
+     }
+    },
+    {
+     "cluster": "PSV10-18",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 16,
+      "n_entries": 15,
+      "N": 15,
+      "lam": 34.76348563191378,
+      "Sb": 17.377250805156393,
+      "Sb_lo": 13.45091581028051,
+      "Sb_hi": 19.370621959466355,
+      "lam_inc": 33.08000363930576,
+      "sb": 15.7958859833935,
+      "sb_lo": 11.93528973975345,
+      "sb_hi": 18.6240706115513
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 16,
+      "n_entries": 15,
+      "N": 15,
+      "lam": 34.76348563191378,
+      "Sb": 17.377250805156393,
+      "Sb_lo": 13.408237354159315,
+      "Sb_hi": 19.39830305227836,
+      "lam_inc": 33.08000363930576,
+      "sb": 15.7958859833935,
+      "sb_lo": 11.814224617811307,
+      "sb_hi": 18.500203539264735
+     }
+    },
+    {
+     "cluster": "PSV10-2",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 38,
+      "n_entries": 34,
+      "N": 34,
+      "lam": 62.09849590190967,
+      "Sb": 18.180429911471553,
+      "Sb_lo": 15.619347103044843,
+      "Sb_hi": 19.932579671762852,
+      "lam_inc": 60.82090237093156,
+      "sb": 10.950356025277346,
+      "sb_lo": 9.287677803674208,
+      "sb_hi": 12.136273897293293
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 30,
+      "n_entries": 27,
+      "N": 27,
+      "lam": 61.92002741084346,
+      "Sb": 19.33639177942769,
+      "Sb_lo": 16.227465082330326,
+      "Sb_hi": 21.47311371281284,
+      "lam_inc": 60.46378916639151,
+      "sb": 11.70395638026838,
+      "sb_lo": 9.727831992017876,
+      "sb_hi": 13.131927898951398
+     }
+    },
+    {
+     "cluster": "PSV10-2-Jan",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 34,
+      "n_entries": 34,
+      "N": 33,
+      "lam": 47.618059453358,
+      "Sb": 17.644886055583477,
+      "Sb_lo": 13.468358382822636,
+      "Sb_hi": 22.27633183828156,
+      "lam_inc": 34.93499012638952,
+      "sb": 43.66439185321224,
+      "sb_lo": 35.93583745641383,
+      "sb_hi": 50.70162824501842
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 21,
+      "n_entries": 21,
+      "N": 20,
+      "lam": 71.23206391533634,
+      "Sb": 21.76505903329679,
+      "Sb_lo": 17.07894241230395,
+      "Sb_hi": 27.138625568510424,
+      "lam_inc": 70.43812820661493,
+      "sb": 12.296009953455407,
+      "sb_lo": 9.372428060492137,
+      "sb_hi": 15.380208960010489
+     }
+    },
+    {
+     "cluster": "PSV10-20",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 40,
+      "n_entries": 18,
+      "N": 18,
+      "lam": 30.94030444918333,
+      "Sb": 20.129933846390227,
+      "Sb_lo": 14.343276508660521,
+      "Sb_hi": 22.562971924155278,
+      "lam_inc": 30.772783292620904,
+      "sb": 15.629847387894142,
+      "sb_lo": 11.218845130108187,
+      "sb_hi": 17.550452891714816
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 39,
+      "n_entries": 17,
+      "N": 17,
+      "lam": 30.97165630739213,
+      "Sb": 20.552442159688,
+      "Sb_lo": 14.625470649266235,
+      "Sb_hi": 22.86520109702622,
+      "lam_inc": 30.793366536194046,
+      "sb": 15.967451394437624,
+      "sb_lo": 11.48517850281749,
+      "sb_hi": 17.862403142115884
+     }
+    },
+    {
+     "cluster": "PSV10-22",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 28,
+      "n_entries": 27,
+      "N": 27,
+      "lam": 32.2544338474939,
+      "Sb": 14.505246081361479,
+      "Sb_lo": 11.275020553844188,
+      "Sb_hi": 16.972510748571597,
+      "lam_inc": 31.202104058655966,
+      "sb": 12.826519860238907,
+      "sb_lo": 10.247396476843706,
+      "sb_hi": 14.87022188949892
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 28,
+      "n_entries": 27,
+      "N": 27,
+      "lam": 32.2544338474939,
+      "Sb": 14.505246081361479,
+      "Sb_lo": 11.243391522997973,
+      "Sb_hi": 16.935465193307714,
+      "lam_inc": 31.202104058655966,
+      "sb": 12.826519860238907,
+      "sb_lo": 10.078057585955303,
+      "sb_hi": 14.87755457034437
+     }
+    },
+    {
+     "cluster": "PSV10-23",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 10,
+      "n_entries": 10,
+      "N": 9,
+      "lam": 35.93913524666141,
+      "Sb": 30.015926712240407,
+      "Sb_lo": 14.16044932750793,
+      "Sb_hi": 33.801010093583436,
+      "lam_inc": 33.79022267879578,
+      "sb": 25.84913478660491,
+      "sb_lo": 13.00459617626907,
+      "sb_hi": 30.43203727174329
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 10,
+      "n_entries": 10,
+      "N": 9,
+      "lam": 35.93913524666141,
+      "Sb": 30.015926712240407,
+      "Sb_lo": 14.479787573463518,
+      "Sb_hi": 33.80749567226155,
+      "lam_inc": 33.79022267879578,
+      "sb": 25.84913478660491,
+      "sb_lo": 13.033524693398649,
+      "sb_hi": 30.406474078942566
+     }
+    },
+    {
+     "cluster": "PSV10-24",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 18,
+      "n_entries": 17,
+      "N": 17,
+      "lam": 28.721137344680315,
+      "Sb": 13.030664347285368,
+      "Sb_lo": 9.420620058024557,
+      "Sb_hi": 15.428360122751293,
+      "lam_inc": 28.009463512057252,
+      "sb": 12.063232735782574,
+      "sb_lo": 9.073266983520108,
+      "sb_hi": 14.092827050663553
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 18,
+      "n_entries": 17,
+      "N": 17,
+      "lam": 28.721137344680315,
+      "Sb": 13.030664347285368,
+      "Sb_lo": 9.684490152043946,
+      "Sb_hi": 15.328259535347296,
+      "lam_inc": 28.009463512057252,
+      "sb": 12.063232735782574,
+      "sb_lo": 9.262502480813394,
+      "sb_hi": 14.017753630730878
+     }
+    },
+    {
+     "cluster": "PSV10-25",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 37,
+      "n_entries": 33,
+      "N": 31,
+      "lam": 37.78275966776387,
+      "Sb": 14.533205716768345,
+      "Sb_lo": 11.425616480514172,
+      "Sb_hi": 19.307782485449657,
+      "lam_inc": 36.56067893283511,
+      "sb": 12.360083075032035,
+      "sb_lo": 9.741403585428749,
+      "sb_hi": 14.92521783616723
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 35,
+      "n_entries": 31,
+      "N": 29,
+      "lam": 37.389117656133465,
+      "Sb": 14.945783895768457,
+      "Sb_lo": 11.778920482863676,
+      "Sb_hi": 20.160205378330858,
+      "lam_inc": 36.12711972466618,
+      "sb": 12.667754810741412,
+      "sb_lo": 10.02536370669988,
+      "sb_hi": 15.467139199166065
+     }
+    },
+    {
+     "cluster": "PSV10-26",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 27,
+      "n_entries": 24,
+      "N": 22,
+      "lam": 33.435559059687655,
+      "Sb": 14.92398245395357,
+      "Sb_lo": 11.199001631333307,
+      "Sb_hi": 22.963400752122926,
+      "lam_inc": 32.390710309429764,
+      "sb": 13.707325308053534,
+      "sb_lo": 9.634822120400182,
+      "sb_hi": 31.58566045561049
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 27,
+      "n_entries": 24,
+      "N": 22,
+      "lam": 33.435559059687655,
+      "Sb": 14.92398245395357,
+      "Sb_lo": 11.20794623467951,
+      "Sb_hi": 23.095147151048426,
+      "lam_inc": 32.390710309429764,
+      "sb": 13.707325308053534,
+      "sb_lo": 9.631224279181543,
+      "sb_hi": 31.624749795145668
+     }
+    },
+    {
+     "cluster": "PSV10-27",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 22,
+      "n_entries": 22,
+      "N": 22,
+      "lam": 25.210665089862488,
+      "Sb": 15.419662445146173,
+      "Sb_lo": 12.115976763509845,
+      "Sb_hi": 17.844404834884976,
+      "lam_inc": 24.29102591206158,
+      "sb": 15.1632278467863,
+      "sb_lo": 11.941620902159578,
+      "sb_hi": 17.21885078764946
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 22,
+      "n_entries": 22,
+      "N": 22,
+      "lam": 25.210665089862488,
+      "Sb": 15.419662445146173,
+      "Sb_lo": 12.114812679814065,
+      "Sb_hi": 17.673151656308516,
+      "lam_inc": 24.29102591206158,
+      "sb": 15.1632278467863,
+      "sb_lo": 12.027178806616204,
+      "sb_hi": 17.25909146273277
+     }
+    },
+    {
+     "cluster": "PSV10-28",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 35,
+      "n_entries": 28,
+      "N": 28,
+      "lam": 25.48306704951341,
+      "Sb": 9.913921008437688,
+      "Sb_lo": 8.048948012019451,
+      "Sb_hi": 11.197220083652125,
+      "lam_inc": 25.00935491889196,
+      "sb": 10.280331285377693,
+      "sb_lo": 8.179820094137296,
+      "sb_hi": 11.81286866228813
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 34,
+      "n_entries": 27,
+      "N": 27,
+      "lam": 25.254725332210853,
+      "Sb": 9.806020984465222,
+      "Sb_lo": 8.025547721172076,
+      "Sb_hi": 11.164994068506777,
+      "lam_inc": 24.777967421578886,
+      "sb": 10.226012961115456,
+      "sb_lo": 8.239757031670912,
+      "sb_hi": 11.791649733300765
+     }
+    },
+    {
+     "cluster": "PSV10-29",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 26,
+      "n_entries": 22,
+      "N": 20,
+      "lam": 21.653524975828347,
+      "Sb": 15.057163239798962,
+      "Sb_lo": 10.68317407384919,
+      "Sb_hi": 18.06570914723477,
+      "lam_inc": 20.96815861421487,
+      "sb": 14.926264862990651,
+      "sb_lo": 11.21640028294389,
+      "sb_hi": 17.224564585706272
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 26,
+      "n_entries": 22,
+      "N": 20,
+      "lam": 21.653524975828347,
+      "Sb": 15.057163239798962,
+      "Sb_lo": 10.697626830557414,
+      "Sb_hi": 17.936683559597903,
+      "lam_inc": 20.96815861421487,
+      "sb": 14.926264862990651,
+      "sb_lo": 11.251734090066304,
+      "sb_hi": 17.22915952140141
+     }
+    },
+    {
+     "cluster": "PSV10-3",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 19,
+      "n_entries": 16,
+      "N": 15,
+      "lam": 66.44531077525562,
+      "Sb": 22.91726083505828,
+      "Sb_lo": 17.741215395614567,
+      "Sb_hi": 28.892676344737602,
+      "lam_inc": 64.83820692892102,
+      "sb": 13.609654539328021,
+      "sb_lo": 10.44173480159976,
+      "sb_hi": 16.846195042878637
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 17,
+      "n_entries": 15,
+      "N": 14,
+      "lam": 64.8821541098286,
+      "Sb": 22.719608882130146,
+      "Sb_lo": 17.643870283563203,
+      "Sb_hi": 29.167744572598085,
+      "lam_inc": 63.36774416296081,
+      "sb": 13.573569310875081,
+      "sb_lo": 10.501229361004361,
+      "sb_hi": 16.922380010363657
+     }
+    },
+    {
+     "cluster": "PSV10-31",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 14,
+      "n_entries": 13,
+      "N": 11,
+      "lam": 15.341864625069576,
+      "Sb": 11.874724096874768,
+      "Sb_lo": 5.549404396974477,
+      "Sb_hi": 31.57197649430813,
+      "lam_inc": 15.054119797970449,
+      "sb": 13.264030013173928,
+      "sb_lo": 7.980298163749956,
+      "sb_hi": 28.876503290549714
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 14,
+      "n_entries": 13,
+      "N": 11,
+      "lam": 15.341864625069576,
+      "Sb": 11.874724096874768,
+      "Sb_lo": 5.432377867549207,
+      "Sb_hi": 31.17520652659857,
+      "lam_inc": 15.054119797970449,
+      "sb": 13.264030013173928,
+      "sb_lo": 7.855582915777727,
+      "sb_hi": 28.342731093642346
+     }
+    },
+    {
+     "cluster": "PSV10-32",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 23,
+      "n_entries": 19,
+      "N": 19,
+      "lam": 14.91700213748544,
+      "Sb": 11.237787210734561,
+      "Sb_lo": 8.686915466692238,
+      "Sb_hi": 12.781254593224888,
+      "lam_inc": 14.526820350879838,
+      "sb": 12.97341327679097,
+      "sb_lo": 10.291192753069055,
+      "sb_hi": 14.580207244880535
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 20,
+      "n_entries": 16,
+      "N": 16,
+      "lam": 15.452597956364642,
+      "Sb": 11.759881552646474,
+      "Sb_lo": 9.017640046850461,
+      "Sb_hi": 13.39163780897124,
+      "lam_inc": 15.009953362733283,
+      "sb": 13.666195005938672,
+      "sb_lo": 10.812743840216495,
+      "sb_hi": 15.257094860230366
+     }
+    },
+    {
+     "cluster": "PSV10-33",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 14,
+      "n_entries": 12,
+      "N": 12,
+      "lam": 20.430205853663722,
+      "Sb": 12.896806882932546,
+      "Sb_lo": 8.122535611042204,
+      "Sb_hi": 16.574419205999487,
+      "lam_inc": 19.61861281009648,
+      "sb": 14.434488084848722,
+      "sb_lo": 8.17013243640429,
+      "sb_hi": 18.676973779764005
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 14,
+      "n_entries": 12,
+      "N": 12,
+      "lam": 20.430205853663722,
+      "Sb": 12.896806882932546,
+      "Sb_lo": 8.175745965819203,
+      "Sb_hi": 16.5587658679919,
+      "lam_inc": 19.61861281009648,
+      "sb": 14.434488084848722,
+      "sb_lo": 8.263931539247093,
+      "sb_hi": 18.80687401465546
+     }
+    },
+    {
+     "cluster": "PSV10-35",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 12,
+      "n_entries": 12,
+      "N": 11,
+      "lam": 26.103550932163373,
+      "Sb": 18.56719666547061,
+      "Sb_lo": 10.396430361167637,
+      "Sb_hi": 23.78258799637108,
+      "lam_inc": 24.824635930211393,
+      "sb": 18.558945633467996,
+      "sb_lo": 10.424312300395668,
+      "sb_hi": 23.368195610077986
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 11,
+      "n_entries": 11,
+      "N": 10,
+      "lam": 26.17814903752828,
+      "Sb": 19.536804204568934,
+      "Sb_lo": 11.384300336179797,
+      "Sb_hi": 25.021198489352102,
+      "lam_inc": 24.860830291946773,
+      "sb": 19.600119801577577,
+      "sb_lo": 10.916774103989013,
+      "sb_hi": 24.907023642050685
+     }
+    },
+    {
+     "cluster": "PSV10-36",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 16,
+      "n_entries": 14,
+      "N": 14,
+      "lam": 13.967555137166286,
+      "Sb": 18.785036908851538,
+      "Sb_lo": 12.759801667422721,
+      "Sb_hi": 22.064466621751585,
+      "lam_inc": 13.364605326701634,
+      "sb": 22.525742170916768,
+      "sb_lo": 14.25925182434569,
+      "sb_hi": 28.050393389387313
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 16,
+      "n_entries": 14,
+      "N": 14,
+      "lam": 13.967555137166286,
+      "Sb": 18.785036908851538,
+      "Sb_lo": 12.944206633229886,
+      "Sb_hi": 22.240868637921842,
+      "lam_inc": 13.364605326701634,
+      "sb": 22.525742170916768,
+      "sb_lo": 13.97504038754193,
+      "sb_hi": 28.45782091759189
+     }
+    },
+    {
+     "cluster": "PSV10-37",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 36,
+      "n_entries": 36,
+      "N": 33,
+      "lam": 23.682224588501512,
+      "Sb": 16.405813239032977,
+      "Sb_lo": 11.799894190358074,
+      "Sb_hi": 21.550645797793873,
+      "lam_inc": 22.2771314070309,
+      "sb": 16.626291762358257,
+      "sb_lo": 12.782953039963909,
+      "sb_hi": 21.192252534767952
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 36,
+      "n_entries": 36,
+      "N": 33,
+      "lam": 23.682224588501512,
+      "Sb": 16.405813239032977,
+      "Sb_lo": 11.604087106128503,
+      "Sb_hi": 21.54354638133195,
+      "lam_inc": 22.2771314070309,
+      "sb": 16.626291762358257,
+      "sb_lo": 13.035308374038149,
+      "sb_hi": 21.09858541423176
+     }
+    },
+    {
+     "cluster": "PSV10-38",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 98,
+      "n_entries": 48,
+      "N": 48,
+      "lam": 13.413863637104072,
+      "Sb": 13.5498618176907,
+      "Sb_lo": 10.04331245159568,
+      "Sb_hi": 16.552935107724366,
+      "lam_inc": 12.894120360289278,
+      "sb": 17.76938040666533,
+      "sb_lo": 13.265033100993522,
+      "sb_hi": 21.90302128099498
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 98,
+      "n_entries": 48,
+      "N": 48,
+      "lam": 13.413863637104072,
+      "Sb": 13.5498618176907,
+      "Sb_lo": 10.098798032950851,
+      "Sb_hi": 16.65269518707133,
+      "lam_inc": 12.894120360289278,
+      "sb": 17.76938040666533,
+      "sb_lo": 13.439772363598216,
+      "sb_hi": 22.096361518356552
+     }
+    },
+    {
+     "cluster": "PSV10-4",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 55,
+      "n_entries": 38,
+      "N": 35,
+      "lam": 64.58871689934048,
+      "Sb": 22.79517830266733,
+      "Sb_lo": 18.612189572158773,
+      "Sb_hi": 27.040081167242295,
+      "lam_inc": 62.90810508072906,
+      "sb": 13.69015018041353,
+      "sb_lo": 11.295250806541516,
+      "sb_hi": 16.02603452289486
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 55,
+      "n_entries": 38,
+      "N": 35,
+      "lam": 64.58871689934048,
+      "Sb": 22.79517830266733,
+      "Sb_lo": 18.53694115383984,
+      "Sb_hi": 26.844555247482173,
+      "lam_inc": 62.90810508072906,
+      "sb": 13.69015018041353,
+      "sb_lo": 11.380671287806814,
+      "sb_hi": 15.852206527346356
+     }
+    },
+    {
+     "cluster": "PSV10-42",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 46,
+      "n_entries": 19,
+      "N": 19,
+      "lam": 20.65133501927606,
+      "Sb": 3.8696173694004794,
+      "Sb_lo": 2.842509044427426,
+      "Sb_hi": 4.451307514713389,
+      "lam_inc": 20.54766574208785,
+      "sb": 4.744467544377621,
+      "sb_lo": 3.422964842252165,
+      "sb_hi": 5.578932911373147
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 45,
+      "n_entries": 18,
+      "N": 18,
+      "lam": 20.651820724607546,
+      "Sb": 3.9820396657469592,
+      "Sb_lo": 2.9823692577701126,
+      "Sb_hi": 4.513091997240833,
+      "lam_inc": 20.542374623103367,
+      "sb": 4.882382135697553,
+      "sb_lo": 3.524000076842104,
+      "sb_hi": 5.679450250923141
+     }
+    },
+    {
+     "cluster": "PSV10-43",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 13,
+      "n_entries": 12,
+      "N": 12,
+      "lam": 13.172662764159142,
+      "Sb": 11.99938221514135,
+      "Sb_lo": 4.248674090203171,
+      "Sb_hi": 15.677035342656579,
+      "lam_inc": 12.797301315256266,
+      "sb": 16.853822183360037,
+      "sb_lo": 4.736817311607441,
+      "sb_hi": 20.580808212101992
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 11,
+      "n_entries": 10,
+      "N": 10,
+      "lam": 14.450620229335215,
+      "Sb": 11.761267541636194,
+      "Sb_lo": 3.3015801646121905,
+      "Sb_hi": 16.071967103674975,
+      "lam_inc": 14.162799714622434,
+      "sb": 15.242192270196997,
+      "sb_lo": 4.209662991259846,
+      "sb_hi": 20.220769914181332
+     }
+    },
+    {
+     "cluster": "PSV10-46",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 25,
+      "n_entries": 22,
+      "N": 22,
+      "lam": 16.754306631570685,
+      "Sb": 17.112200991479096,
+      "Sb_lo": 12.343835401001991,
+      "Sb_hi": 19.992994224051557,
+      "lam_inc": 15.6911356819207,
+      "sb": 20.487635330621632,
+      "sb_lo": 14.068009151769365,
+      "sb_hi": 25.07016332382841
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 25,
+      "n_entries": 22,
+      "N": 22,
+      "lam": 16.17705743163293,
+      "Sb": 16.983563850637612,
+      "Sb_lo": 11.941574302611947,
+      "Sb_hi": 19.85969320448255,
+      "lam_inc": 15.6911356819207,
+      "sb": 20.487635330621632,
+      "sb_lo": 14.052934763980991,
+      "sb_hi": 25.098485578220036
+     }
+    },
+    {
+     "cluster": "PSV10-47",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 20,
+      "n_entries": 18,
+      "N": 17,
+      "lam": 15.540361860318285,
+      "Sb": 18.189115755703558,
+      "Sb_lo": 11.379634991163224,
+      "Sb_hi": 24.519386255041514,
+      "lam_inc": 14.834316902820852,
+      "sb": 19.871274733785523,
+      "sb_lo": 13.545172836904682,
+      "sb_hi": 24.910981142819406
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 20,
+      "n_entries": 18,
+      "N": 17,
+      "lam": 15.540361860318285,
+      "Sb": 18.189115755703558,
+      "Sb_lo": 11.359255851420432,
+      "Sb_hi": 24.572930086964483,
+      "lam_inc": 14.834316902820852,
+      "sb": 19.871274733785523,
+      "sb_lo": 13.421124415795298,
+      "sb_hi": 25.034394702481865
+     }
+    },
+    {
+     "cluster": "PSV10-49",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 11,
+      "n_entries": 11,
+      "N": 10,
+      "lam": 24.5922099075746,
+      "Sb": 15.68057015264819,
+      "Sb_lo": 9.858927476524459,
+      "Sb_hi": 17.74068612509275,
+      "lam_inc": 22.72483671668149,
+      "sb": 18.410787110234406,
+      "sb_lo": 11.458968418553471,
+      "sb_hi": 21.84384375405411
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 11,
+      "n_entries": 11,
+      "N": 10,
+      "lam": 24.5922099075746,
+      "Sb": 15.68057015264819,
+      "Sb_lo": 10.368857577565539,
+      "Sb_hi": 18.08325738708604,
+      "lam_inc": 22.72483671668149,
+      "sb": 18.410787110234406,
+      "sb_lo": 12.163167877020037,
+      "sb_hi": 22.164397500655774
+     }
+    },
+    {
+     "cluster": "PSV10-5",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 87,
+      "n_entries": 50,
+      "N": 46,
+      "lam": 52.20260803854552,
+      "Sb": 16.35835438891468,
+      "Sb_lo": 13.1280718140991,
+      "Sb_hi": 20.4687333160482,
+      "lam_inc": 51.030078049978655,
+      "sb": 10.761480636102604,
+      "sb_lo": 8.822317280307123,
+      "sb_hi": 12.995703150887774
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 82,
+      "n_entries": 48,
+      "N": 45,
+      "lam": 53.187568288926514,
+      "Sb": 17.82044918070974,
+      "Sb_lo": 13.557202610072228,
+      "Sb_hi": 20.688579197582488,
+      "lam_inc": 51.88455573850179,
+      "sb": 11.530903636631432,
+      "sb_lo": 9.06026802236839,
+      "sb_hi": 13.160622029212877
+     }
+    },
+    {
+     "cluster": "PSV10-51",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 30,
+      "n_entries": 25,
+      "N": 25,
+      "lam": 18.032409166187577,
+      "Sb": 8.152268351874563,
+      "Sb_lo": 5.432790068265832,
+      "Sb_hi": 10.263162570984893,
+      "lam_inc": 17.664505934626757,
+      "sb": 9.915535889213915,
+      "sb_lo": 7.331087425992507,
+      "sb_hi": 11.795063320216595
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 30,
+      "n_entries": 25,
+      "N": 25,
+      "lam": 18.032409166187577,
+      "Sb": 8.152268351874563,
+      "Sb_lo": 5.490239483391511,
+      "Sb_hi": 10.28476767085806,
+      "lam_inc": 17.664505934626757,
+      "sb": 9.915535889213915,
+      "sb_lo": 7.396001300406856,
+      "sb_hi": 11.868054335890386
+     }
+    },
+    {
+     "cluster": "PSV10-55",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 20,
+      "n_entries": 15,
+      "N": 15,
+      "lam": 15.451438032380821,
+      "Sb": 13.8851810114302,
+      "Sb_lo": 8.9170054417078,
+      "Sb_hi": 17.216151900801826,
+      "lam_inc": 14.731116967080307,
+      "sb": 16.30071929197829,
+      "sb_lo": 11.316815161832006,
+      "sb_hi": 19.32403813129462
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 19,
+      "n_entries": 14,
+      "N": 14,
+      "lam": 16.135931319453064,
+      "Sb": 14.117867888671972,
+      "Sb_lo": 9.064637758807638,
+      "Sb_hi": 17.764173035948698,
+      "lam_inc": 15.422697004018946,
+      "sb": 16.275841892314396,
+      "sb_lo": 10.999401716342712,
+      "sb_hi": 19.686577898186467
+     }
+    },
+    {
+     "cluster": "PSV10-56",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 21,
+      "n_entries": 19,
+      "N": 19,
+      "lam": 15.265683376863493,
+      "Sb": 12.03282958146049,
+      "Sb_lo": 7.5775858480145155,
+      "Sb_hi": 15.581539581918431,
+      "lam_inc": 14.815386710019398,
+      "sb": 15.43281956822616,
+      "sb_lo": 9.252405826680866,
+      "sb_hi": 20.91409072510972
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 21,
+      "n_entries": 19,
+      "N": 19,
+      "lam": 15.265683376863493,
+      "Sb": 12.03282958146049,
+      "Sb_lo": 7.540458762593932,
+      "Sb_hi": 15.470274903481956,
+      "lam_inc": 14.815386710019398,
+      "sb": 15.43281956822616,
+      "sb_lo": 9.166981865971012,
+      "sb_hi": 20.875876386912545
+     }
+    },
+    {
+     "cluster": "PSV10-57",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 13,
+      "n_entries": 12,
+      "N": 11,
+      "lam": 6.332175276654411,
+      "Sb": 22.56376474928333,
+      "Sb_lo": 14.253037515112624,
+      "Sb_hi": 31.131343939864944,
+      "lam_inc": 6.513949178741951,
+      "sb": 32.012867523577484,
+      "sb_lo": 18.323369153833067,
+      "sb_hi": 41.777181538418205
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 13,
+      "n_entries": 12,
+      "N": 11,
+      "lam": 6.332175276654411,
+      "Sb": 22.56376474928333,
+      "Sb_lo": 14.069479631766654,
+      "Sb_hi": 30.439408794064477,
+      "lam_inc": 6.513949178741951,
+      "sb": 32.012867523577484,
+      "sb_lo": 18.188022100237102,
+      "sb_hi": 41.571855425239626
+     }
+    },
+    {
+     "cluster": "PSV10-58",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 25,
+      "n_entries": 24,
+      "N": 24,
+      "lam": 6.717195533972017,
+      "Sb": 15.422762500283753,
+      "Sb_lo": 11.945771181601105,
+      "Sb_hi": 17.862438898591726,
+      "lam_inc": 6.35556708266223,
+      "sb": 21.564031090044843,
+      "sb_lo": 17.2309095437509,
+      "sb_hi": 24.2164760600704
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 25,
+      "n_entries": 24,
+      "N": 24,
+      "lam": 6.717195533972017,
+      "Sb": 15.422762500283753,
+      "Sb_lo": 11.971855541648704,
+      "Sb_hi": 17.851695609189317,
+      "lam_inc": 6.35556708266223,
+      "sb": 21.564031090044843,
+      "sb_lo": 17.13328358397138,
+      "sb_hi": 24.31265550909493
+     }
+    },
+    {
+     "cluster": "PSV10-59",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 35,
+      "n_entries": 34,
+      "N": 34,
+      "lam": 0.760621434727355,
+      "Sb": 14.905596356357343,
+      "Sb_lo": 11.27060816454311,
+      "Sb_hi": 17.599166710288713,
+      "lam_inc": 0.8545385320812222,
+      "sb": 20.821112098340592,
+      "sb_lo": 15.83335866353919,
+      "sb_hi": 24.70975504912178
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 35,
+      "n_entries": 34,
+      "N": 34,
+      "lam": 0.760621434727355,
+      "Sb": 14.905596356357343,
+      "Sb_lo": 11.529923230907393,
+      "Sb_hi": 17.697746523037125,
+      "lam_inc": 0.8545385320812222,
+      "sb": 20.821112098340592,
+      "sb_lo": 15.90695805682648,
+      "sb_hi": 24.933495114366867
+     }
+    },
+    {
+     "cluster": "PSV10-6",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 45,
+      "n_entries": 33,
+      "N": 33,
+      "lam": 54.337561479406446,
+      "Sb": 17.22112498462489,
+      "Sb_lo": 13.745744719344403,
+      "Sb_hi": 19.828580689639264,
+      "lam_inc": 53.07580054322209,
+      "sb": 10.994483286659987,
+      "sb_lo": 8.656258500699066,
+      "sb_hi": 12.817567462153297
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 38,
+      "n_entries": 26,
+      "N": 26,
+      "lam": 53.71648485146166,
+      "Sb": 16.75288781320512,
+      "Sb_lo": 12.746290561808284,
+      "Sb_hi": 19.634530056118965,
+      "lam_inc": 52.518061236485124,
+      "sb": 10.763223059857461,
+      "sb_lo": 8.008068470485785,
+      "sb_hi": 12.736974450741336
+     }
+    },
+    {
+     "cluster": "PSV10-60-1",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 17,
+      "n_entries": 16,
+      "N": 16,
+      "lam": 2.9078460276528233,
+      "Sb": 10.064958558554594,
+      "Sb_lo": 7.035363428511388,
+      "Sb_hi": 11.95045315431082,
+      "lam_inc": 2.723548030503033,
+      "sb": 14.925299282707778,
+      "sb_lo": 9.903352545891146,
+      "sb_hi": 18.05138700862161
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 17,
+      "n_entries": 16,
+      "N": 16,
+      "lam": 2.9078460276528233,
+      "Sb": 10.064958558554594,
+      "Sb_lo": 6.945166427203219,
+      "Sb_hi": 11.864317807493958,
+      "lam_inc": 2.723548030503033,
+      "sb": 14.925299282707778,
+      "sb_lo": 9.788142580156224,
+      "sb_hi": 18.018058099940216
+     }
+    },
+    {
+     "cluster": "PSV10-60-2",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 21,
+      "n_entries": 15,
+      "N": 15,
+      "lam": 0.16992763852699966,
+      "Sb": 10.873695932659244,
+      "Sb_lo": 6.918494496546605,
+      "Sb_hi": 13.687007759003093,
+      "lam_inc": 0.12472113089750395,
+      "sb": 13.494398700613491,
+      "sb_lo": 9.1230421052586,
+      "sb_hi": 16.03893055740054
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 34,
+      "n_entries": 28,
+      "N": 28,
+      "lam": 0.30777464073453586,
+      "Sb": 9.727922094321052,
+      "Sb_lo": 7.350608534217554,
+      "Sb_hi": 11.704656998976741,
+      "lam_inc": 0.2668921905537073,
+      "sb": 13.173966466005043,
+      "sb_lo": 10.038019608894032,
+      "sb_hi": 15.35453359127956
+     }
+    },
+    {
+     "cluster": "PSV10-61",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 13,
+      "n_entries": 11,
+      "N": 11,
+      "lam": 3.5879246832467686,
+      "Sb": 10.961152243706833,
+      "Sb_lo": 7.371626998517454,
+      "Sb_hi": 12.723155724966302,
+      "lam_inc": 3.4544674228347643,
+      "sb": 15.060339252451499,
+      "sb_lo": 9.710065917030693,
+      "sb_hi": 18.37401140781342
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 13,
+      "n_entries": 11,
+      "N": 11,
+      "lam": 3.5879246832467686,
+      "Sb": 10.961152243706833,
+      "Sb_lo": 7.366173877431878,
+      "Sb_hi": 12.759480682557493,
+      "lam_inc": 3.4544674228347643,
+      "sb": 15.060339252451499,
+      "sb_lo": 9.67207905064724,
+      "sb_hi": 18.43751776948356
+     }
+    },
+    {
+     "cluster": "PSV10-62",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 30,
+      "n_entries": 29,
+      "N": 28,
+      "lam": 3.378114460445488,
+      "Sb": 16.2504365464194,
+      "Sb_lo": 12.348223378157433,
+      "Sb_hi": 21.963124522518083,
+      "lam_inc": 3.293174949242609,
+      "sb": 18.624074870073628,
+      "sb_lo": 14.445612806990868,
+      "sb_hi": 26.216356444974803
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 30,
+      "n_entries": 29,
+      "N": 28,
+      "lam": 3.378114460445488,
+      "Sb": 16.2504365464194,
+      "Sb_lo": 12.19795447092866,
+      "Sb_hi": 21.804712860513604,
+      "lam_inc": 3.293174949242609,
+      "sb": 18.624074870073628,
+      "sb_lo": 14.439510266595798,
+      "sb_hi": 25.695944533315622
+     }
+    },
+    {
+     "cluster": "PSV10-63",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 53,
+      "n_entries": 39,
+      "N": 39,
+      "lam": 2.2090051565065068,
+      "Sb": 14.21047054252728,
+      "Sb_lo": 10.088516620418456,
+      "Sb_hi": 17.260688246614254,
+      "lam_inc": 1.8447222052630041,
+      "sb": 18.616212588320995,
+      "sb_lo": 13.490154971705316,
+      "sb_hi": 22.034291686533976
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 53,
+      "n_entries": 39,
+      "N": 39,
+      "lam": 2.2090051565065068,
+      "Sb": 14.21047054252728,
+      "Sb_lo": 10.128954402377019,
+      "Sb_hi": 17.26468152619608,
+      "lam_inc": 1.8447222052630041,
+      "sb": 18.616212588320995,
+      "sb_lo": 13.477614407827348,
+      "sb_hi": 22.20215162388352
+     }
+    },
+    {
+     "cluster": "PSV10-64",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 40,
+      "n_entries": 30,
+      "N": 29,
+      "lam": 7.553009910082238,
+      "Sb": 12.12202877958153,
+      "Sb_lo": 9.745758002663608,
+      "Sb_hi": 14.013009774471895,
+      "lam_inc": 7.3746983183757475,
+      "sb": 16.29181738354996,
+      "sb_lo": 12.390245377691036,
+      "sb_hi": 19.36933196019903
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 38,
+      "n_entries": 28,
+      "N": 27,
+      "lam": 7.849247343630893,
+      "Sb": 12.171416849802313,
+      "Sb_lo": 9.605538953454081,
+      "Sb_hi": 14.196976509344646,
+      "lam_inc": 7.673447185646831,
+      "sb": 16.214002978002952,
+      "sb_lo": 12.06709257206429,
+      "sb_hi": 19.618563207933605
+     }
+    },
+    {
+     "cluster": "PSV10-65",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 43,
+      "n_entries": 34,
+      "N": 34,
+      "lam": 9.377168481835142,
+      "Sb": 12.927896153237908,
+      "Sb_lo": 10.504897222270893,
+      "Sb_hi": 14.89065450882163,
+      "lam_inc": 8.969513526697433,
+      "sb": 17.479494159838584,
+      "sb_lo": 14.41070850671554,
+      "sb_hi": 19.816187335426086
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 43,
+      "n_entries": 34,
+      "N": 34,
+      "lam": 9.377168481835142,
+      "Sb": 12.927896153237908,
+      "Sb_lo": 10.593658511848789,
+      "Sb_hi": 14.78597929286597,
+      "lam_inc": 8.969513526697433,
+      "sb": 17.479494159838584,
+      "sb_lo": 14.381953807216295,
+      "sb_hi": 19.834637937493188
+     }
+    },
+    {
+     "cluster": "PSV10-66",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 134,
+      "n_entries": 98,
+      "N": 91,
+      "lam": 19.2931575528375,
+      "Sb": 15.19383709338526,
+      "Sb_lo": 13.171907105430648,
+      "Sb_hi": 17.065354331462032,
+      "lam_inc": 18.38726926829052,
+      "sb": 17.461845478458045,
+      "sb_lo": 14.730112439092844,
+      "sb_hi": 20.37933029598126
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 122,
+      "n_entries": 86,
+      "N": 81,
+      "lam": 19.475911637505135,
+      "Sb": 15.745517513152146,
+      "Sb_lo": 13.616299678380004,
+      "Sb_hi": 17.83434256453905,
+      "lam_inc": 18.475137665649072,
+      "sb": 18.182190359763847,
+      "sb_lo": 15.205832845254905,
+      "sb_hi": 21.295899046862143
+     }
+    },
+    {
+     "cluster": "PSV10-67",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 37,
+      "n_entries": 21,
+      "N": 21,
+      "lam": 21.75688079592976,
+      "Sb": 13.624907426479057,
+      "Sb_lo": 10.885519738174732,
+      "Sb_hi": 15.719114794636528,
+      "lam_inc": 20.90625452524058,
+      "sb": 16.096205788722113,
+      "sb_lo": 11.465768416857042,
+      "sb_hi": 19.10087223835316
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 37,
+      "n_entries": 21,
+      "N": 21,
+      "lam": 21.75688079592976,
+      "Sb": 13.624907426479057,
+      "Sb_lo": 10.929724366134929,
+      "Sb_hi": 15.687712471445883,
+      "lam_inc": 20.90625452524058,
+      "sb": 16.096205788722113,
+      "sb_lo": 11.668065265889567,
+      "sb_hi": 19.313818554810506
+     }
+    },
+    {
+     "cluster": "PSV10-68",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 24,
+      "n_entries": 13,
+      "N": 13,
+      "lam": 27.18524823738734,
+      "Sb": 11.418782452073707,
+      "Sb_lo": 7.5502971135526,
+      "Sb_hi": 12.837979277968918,
+      "lam_inc": 26.76832254250178,
+      "sb": 10.39673264463265,
+      "sb_lo": 7.287049898056002,
+      "sb_hi": 11.601359319784908
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 23,
+      "n_entries": 12,
+      "N": 12,
+      "lam": 27.340717399374583,
+      "Sb": 11.735462722783614,
+      "Sb_lo": 7.791556704319726,
+      "Sb_hi": 13.0690935784777,
+      "lam_inc": 26.89182386617289,
+      "sb": 10.725629133154737,
+      "sb_lo": 7.79583308618392,
+      "sb_hi": 11.826953620502454
+     }
+    },
+    {
+     "cluster": "PSV10-69",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 27,
+      "n_entries": 14,
+      "N": 14,
+      "lam": 27.04223849699777,
+      "Sb": 13.744322582698038,
+      "Sb_lo": 9.10564918659483,
+      "Sb_hi": 16.299243681839748,
+      "lam_inc": 26.488664570636736,
+      "sb": 12.843174594369621,
+      "sb_lo": 8.272763498865723,
+      "sb_hi": 15.960187567510244
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 27,
+      "n_entries": 14,
+      "N": 14,
+      "lam": 27.04223849699777,
+      "Sb": 13.744322582698038,
+      "Sb_lo": 9.314491280300652,
+      "Sb_hi": 16.640076618852675,
+      "lam_inc": 26.488664570636736,
+      "sb": 12.843174594369621,
+      "sb_lo": 8.505230283466847,
+      "sb_hi": 16.271369399869126
+     }
+    },
+    {
+     "cluster": "PSV10-71",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 29,
+      "n_entries": 24,
+      "N": 24,
+      "lam": 35.10749932838095,
+      "Sb": 15.719457018116355,
+      "Sb_lo": 11.493058782357108,
+      "Sb_hi": 18.931827687885885,
+      "lam_inc": 33.60335098698024,
+      "sb": 15.442038403741426,
+      "sb_lo": 10.044035228933309,
+      "sb_hi": 19.58046008079511
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 29,
+      "n_entries": 24,
+      "N": 24,
+      "lam": 35.10749932838095,
+      "Sb": 15.719457018116355,
+      "Sb_lo": 11.19145314617169,
+      "Sb_hi": 18.768199905409578,
+      "lam_inc": 33.60335098698024,
+      "sb": 15.442038403741426,
+      "sb_lo": 9.81124992582771,
+      "sb_hi": 19.40083684312589
+     }
+    },
+    {
+     "cluster": "PSV10-72",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 12,
+      "n_entries": 12,
+      "N": 12,
+      "lam": 36.30184184729926,
+      "Sb": 18.825092016200887,
+      "Sb_lo": 10.616721003401414,
+      "Sb_hi": 24.570307624986626,
+      "lam_inc": 35.395133924415454,
+      "sb": 15.757874261670723,
+      "sb_lo": 8.110687788859028,
+      "sb_hi": 20.51388051639433
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 12,
+      "n_entries": 12,
+      "N": 12,
+      "lam": 36.30184184729926,
+      "Sb": 18.825092016200887,
+      "Sb_lo": 10.708024829828316,
+      "Sb_hi": 24.469942011559034,
+      "lam_inc": 35.395133924415454,
+      "sb": 15.757874261670723,
+      "sb_lo": 8.219443909645996,
+      "sb_hi": 20.748781068061497
+     }
+    },
+    {
+     "cluster": "PSV10-73",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 22,
+      "n_entries": 17,
+      "N": 16,
+      "lam": 36.37612979103814,
+      "Sb": 14.180485934108244,
+      "Sb_lo": 9.72374697101474,
+      "Sb_hi": 23.80417161871865,
+      "lam_inc": 35.35684240265216,
+      "sb": 11.844991425915298,
+      "sb_lo": 8.281217065684698,
+      "sb_hi": 17.663817381727203
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 22,
+      "n_entries": 17,
+      "N": 16,
+      "lam": 36.37612979103814,
+      "Sb": 14.180485934108244,
+      "Sb_lo": 9.698255461115869,
+      "Sb_hi": 23.900849595840143,
+      "lam_inc": 35.35684240265216,
+      "sb": 11.844991425915298,
+      "sb_lo": 8.204009353967914,
+      "sb_hi": 17.617926995232203
+     }
+    },
+    {
+     "cluster": "PSV10-74",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 17,
+      "n_entries": 17,
+      "N": 17,
+      "lam": 35.95547481530662,
+      "Sb": 10.3603950655767,
+      "Sb_lo": 7.584364790813502,
+      "Sb_hi": 12.025056819078145,
+      "lam_inc": 35.23326313435909,
+      "sb": 9.703368225168004,
+      "sb_lo": 6.463975870414719,
+      "sb_hi": 11.889627368126593
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 16,
+      "n_entries": 16,
+      "N": 16,
+      "lam": 35.71483533910004,
+      "Sb": 10.653659346586355,
+      "Sb_lo": 7.7556462556763135,
+      "Sb_hi": 12.305946309979536,
+      "lam_inc": 34.962804783540385,
+      "sb": 9.955877118569218,
+      "sb_lo": 6.516338893482951,
+      "sb_hi": 12.185325299498354
+     }
+    },
+    {
+     "cluster": "PSV10-75",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 27,
+      "n_entries": 15,
+      "N": 15,
+      "lam": 35.69208576552756,
+      "Sb": 9.692846544031655,
+      "Sb_lo": 6.05507867210068,
+      "Sb_hi": 12.214632133999837,
+      "lam_inc": 35.29474015565072,
+      "sb": 7.693627636891217,
+      "sb_lo": 4.977942486007418,
+      "sb_hi": 9.670659767576687
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 24,
+      "n_entries": 13,
+      "N": 13,
+      "lam": 35.86646401267015,
+      "Sb": 10.285049880405856,
+      "Sb_lo": 6.400118192610791,
+      "Sb_hi": 12.958856008115553,
+      "lam_inc": 35.408500453168806,
+      "sb": 8.199595815190737,
+      "sb_lo": 5.212090487968062,
+      "sb_hi": 10.243882982006317
+     }
+    },
+    {
+     "cluster": "PSV10-76",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 38,
+      "n_entries": 28,
+      "N": 26,
+      "lam": 45.849224502544416,
+      "Sb": 18.76460777039458,
+      "Sb_lo": 13.842139400008916,
+      "Sb_hi": 22.736662523547775,
+      "lam_inc": 44.853595920556025,
+      "sb": 13.544719622900455,
+      "sb_lo": 9.988067614501746,
+      "sb_hi": 16.360318212414473
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 36,
+      "n_entries": 26,
+      "N": 24,
+      "lam": 45.53806042188472,
+      "Sb": 19.421004992889134,
+      "Sb_lo": 14.373338510339593,
+      "Sb_hi": 23.107885630315984,
+      "lam_inc": 44.48720093875226,
+      "sb": 14.022878871142032,
+      "sb_lo": 10.41754057959238,
+      "sb_hi": 16.615414175606688
+     }
+    },
+    {
+     "cluster": "PSV10-77",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 26,
+      "n_entries": 25,
+      "N": 21,
+      "lam": 47.3844613585718,
+      "Sb": 21.986865567930455,
+      "Sb_lo": 17.56268811709016,
+      "Sb_hi": 29.159477559765367,
+      "lam_inc": 44.64095533986299,
+      "sb": 16.528702726766788,
+      "sb_lo": 13.485998259932797,
+      "sb_hi": 19.985453713556552
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 25,
+      "n_entries": 24,
+      "N": 21,
+      "lam": 47.37888986356583,
+      "Sb": 21.986865567930455,
+      "Sb_lo": 17.646025795705356,
+      "Sb_hi": 26.471630967536996,
+      "lam_inc": 44.64095533986299,
+      "sb": 16.528702726766788,
+      "sb_lo": 13.384419798226316,
+      "sb_hi": 19.014830184506636
+     }
+    },
+    {
+     "cluster": "PSV10-78",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 34,
+      "n_entries": 28,
+      "N": 28,
+      "lam": 52.35299208114344,
+      "Sb": 19.13583567131615,
+      "Sb_lo": 15.740070097030108,
+      "Sb_hi": 21.355574780007327,
+      "lam_inc": 51.48364609862554,
+      "sb": 12.254356420377274,
+      "sb_lo": 10.162550694300686,
+      "sb_hi": 13.694215490229771
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 30,
+      "n_entries": 24,
+      "N": 24,
+      "lam": 52.72513382888792,
+      "Sb": 19.267527547794963,
+      "Sb_lo": 15.702063568335257,
+      "Sb_hi": 21.880870285362676,
+      "lam_inc": 51.81099719239197,
+      "sb": 12.304540265014401,
+      "sb_lo": 10.020781599540827,
+      "sb_hi": 13.930985278240103
+     }
+    },
+    {
+     "cluster": "PSV10-79",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 17,
+      "n_entries": 13,
+      "N": 13,
+      "lam": 60.57248353065111,
+      "Sb": 13.582745974220378,
+      "Sb_lo": 8.434697628683315,
+      "Sb_hi": 17.19191519170985,
+      "lam_inc": 59.666817594906924,
+      "sb": 8.544405985411508,
+      "sb_lo": 4.893910988981036,
+      "sb_hi": 11.251897200808704
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 17,
+      "n_entries": 13,
+      "N": 13,
+      "lam": 60.57248353065111,
+      "Sb": 13.582745974220378,
+      "Sb_lo": 8.508633124997312,
+      "Sb_hi": 17.197152403256638,
+      "lam_inc": 59.666817594906924,
+      "sb": 8.544405985411508,
+      "sb_lo": 4.946705544900896,
+      "sb_hi": 11.196625590001394
+     }
+    },
+    {
+     "cluster": "PSV10-8",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 18,
+      "n_entries": 16,
+      "N": 16,
+      "lam": 48.31203200026522,
+      "Sb": 13.42587223141056,
+      "Sb_lo": 9.68043015029485,
+      "Sb_hi": 16.02002368909776,
+      "lam_inc": 47.60638425317265,
+      "sb": 9.178815027346937,
+      "sb_lo": 6.592787302159645,
+      "sb_hi": 10.899373688030916
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 18,
+      "n_entries": 16,
+      "N": 16,
+      "lam": 48.31203200026522,
+      "Sb": 13.42587223141056,
+      "Sb_lo": 9.670382906458098,
+      "Sb_hi": 16.056364468315394,
+      "lam_inc": 47.60638425317265,
+      "sb": 9.178815027346937,
+      "sb_lo": 6.6563785401700954,
+      "sb_hi": 10.8660879963682
+     }
+    },
+    {
+     "cluster": "PSV10-81",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 120,
+      "n_entries": 113,
+      "N": 97,
+      "lam": 72.0623846465821,
+      "Sb": 24.369593653196073,
+      "Sb_lo": 22.05307113587947,
+      "Sb_hi": 26.597943211046793,
+      "lam_inc": 70.5363149469593,
+      "sb": 14.398754802207023,
+      "sb_lo": 12.564741947278849,
+      "sb_hi": 16.45854766772574
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 120,
+      "n_entries": 113,
+      "N": 97,
+      "lam": 72.0623846465821,
+      "Sb": 24.369593653196073,
+      "Sb_lo": 22.05636337349573,
+      "Sb_hi": 26.61116767482563,
+      "lam_inc": 70.5363149469593,
+      "sb": 14.398754802207023,
+      "sb_lo": 12.596307968127391,
+      "sb_hi": 16.39513478478742
+     }
+    },
+    {
+     "cluster": "PSV10-9",
+     "v1": {
+      "interval": "RECENT",
+      "n_sites": 67,
+      "n_entries": 61,
+      "N": 55,
+      "lam": 45.87215903427495,
+      "Sb": 23.390129025951005,
+      "Sb_lo": 20.315813303286514,
+      "Sb_hi": 26.94758524902996,
+      "lam_inc": 43.89683962522398,
+      "sb": 16.968375851774674,
+      "sb_lo": 14.794726587927851,
+      "sb_hi": 22.10994409647915
+     },
+     "revision_1": {
+      "interval": "RECENT",
+      "n_sites": 67,
+      "n_entries": 61,
+      "N": 55,
+      "lam": 45.87215903427495,
+      "Sb": 23.390129025951005,
+      "Sb_lo": 20.290637988718053,
+      "Sb_hi": 27.074379449008113,
+      "lam_inc": 43.89683962522398,
+      "sb": 16.968375851774674,
+      "sb_lo": 14.762078164604148,
+      "sb_hi": 22.440688382335292
+     }
+    }
+   ]
+  },
+  "S11_psv10_localities_n_RECENT": {
+   "v1": 42,
+   "revision_1": 41
+  }
+ },
+ "engbers_2024": {
+  "magic_contribution": "20507 v1 (doi:10.7288/v4/magic/20507)",
+  "counts_quoted_by_maintainers": {
+   "n_sites": 1667,
+   "age_range_Ma": [
+    23.3,
+    82.0
+   ],
+   "n_sites_74_84": 110,
+   "n_sites_66_84": 378
+  },
+  "counts_found": {
+   "n_sites": 1667,
+   "age_range_Ma": [
+    23.3,
+    82.0
+   ],
+   "n_sites_74_84_closed": 110,
+   "n_sites_66_84_closed": 378,
+   "n_location_citation_clusters": 47
+  },
+  "selection_rule": "same as primary: n >= 4, k >= 50, within-cluster duplicate rows dropped, F-test serial-correlation grouping in source-table order, N >= 10 after grouping, 45 deg cutoff in the statistics; cluster = (location, citation); interval from the median site age; duplicates of D19 data sets or of Lhuillier et al. flows removed",
+  "lon_corrections": {
+   "Cordillera": "Wynne et al. 1998 (doi:10.1139/e98-014), Carmacks Group, northern Canadian Cordillera (country 'Canada'): MagIC 17586 places it at 62.0 N, 223.0 E; MagIC 20507 site lons 136.27-138.10 E",
+   "Montana": "Gunderson & Sheriff 1991 (doi:10.1029/90JB01963), Adel Mountains, west central Montana (country 'United States of America'): D19 Table S1 sites of the same study (NPW17-41) lie at 248.0-248.3 E; MagIC 20507 site lons 111.76-111.98 E"
+  },
+  "clusters_with_median_age_66_84": [
+   {
+    "cluster": "E24-Patagonia | 10.1029/90JB02698",
+    "location": "Patagonia",
+    "citation": "10.1029/90JB02698 : earthref.org/MagIC/17827",
+    "n_sites": 38,
+    "median_age_Ma": 71.4,
+    "age_range_Ma": [
+     71.4,
+     74.05
+    ],
+    "n_sites_74_84": 17,
+    "n_sites_66_84": 38,
+    "n_pass_site_criteria": 37,
+    "N_after_sc": 19,
+    "passes_primary_criteria": true,
+    "duplicate": true,
+    "in_window_74_84": false,
+    "in_window_66_84": true,
+    "decision": "excluded: same study as D19 NPW17-44 (citation 10.1029/90jb02698; median site positions 0.030295526845819914 deg apart); would pass the primary criteria"
+   },
+   {
+    "cluster": "E24-Deccan Traps | 10.1029/2006JB004635",
+    "location": "Deccan Traps",
+    "citation": "10.1029/2006JB004635",
+    "n_sites": 54,
+    "median_age_Ma": 66.0,
+    "age_range_Ma": [
+     66.0,
+     66.0
+    ],
+    "n_sites_74_84": 0,
+    "n_sites_66_84": 54,
+    "n_pass_site_criteria": 43,
+    "N_after_sc": 37,
+    "passes_primary_criteria": true,
+    "duplicate": false,
+    "in_window_74_84": false,
+    "in_window_66_84": true,
+    "decision": "added (S16, S17)"
+   },
+   {
+    "cluster": "E24-Deccan Traps | 10.1029/2008JB005644",
+    "location": "Deccan Traps",
+    "citation": "10.1029/2008JB005644",
+    "n_sites": 111,
+    "median_age_Ma": 66.0,
+    "age_range_Ma": [
+     66.0,
+     66.0
+    ],
+    "n_sites_74_84": 0,
+    "n_sites_66_84": 111,
+    "n_pass_site_criteria": 105,
+    "N_after_sc": 82,
+    "passes_primary_criteria": true,
+    "duplicate": false,
+    "in_window_74_84": false,
+    "in_window_66_84": true,
+    "decision": "added (S16, S17)"
+   },
+   {
+    "cluster": "E24-Autlan Volcanic Sequence | 10.1007/s11200-016-1027-x",
+    "location": "Autlan Volcanic Sequence",
+    "citation": "10.1007/s11200-016-1027-x",
+    "n_sites": 24,
+    "median_age_Ma": 67.4,
+    "age_range_Ma": [
+     67.4,
+     67.4
+    ],
+    "n_sites_74_84": 0,
+    "n_sites_66_84": 24,
+    "n_pass_site_criteria": 15,
+    "N_after_sc": 11,
+    "passes_primary_criteria": true,
+    "duplicate": false,
+    "in_window_74_84": false,
+    "in_window_66_84": true,
+    "decision": "added (S16, S17)"
+   },
+   {
+    "cluster": "E24-South Eastern Desert | 10.1016/j.palaeo.2011.07.005",
+    "location": "South Eastern Desert",
+    "citation": "10.1016/j.palaeo.2011.07.005",
+    "n_sites": 10,
+    "median_age_Ma": 82.0,
+    "age_range_Ma": [
+     82.0,
+     82.0
+    ],
+    "n_sites_74_84": 10,
+    "n_sites_66_84": 10,
+    "n_pass_site_criteria": 9,
+    "N_after_sc": 8,
+    "passes_primary_criteria": false,
+    "duplicate": false,
+    "in_window_74_84": true,
+    "in_window_66_84": true,
+    "decision": "excluded: N = 8 < 10 after n >= 4, k >= 50 and serial-correlation grouping"
+   },
+   {
+    "cluster": "E24-Lhasa Terrain | 10.1002/2014TC003571",
+    "location": "Lhasa Terrain",
+    "citation": "10.1002/2014TC003571",
+    "n_sites": 13,
+    "median_age_Ma": 80.0,
+    "age_range_Ma": [
+     80.0,
+     80.0
+    ],
+    "n_sites_74_84": 13,
+    "n_sites_66_84": 13,
+    "n_pass_site_criteria": 11,
+    "N_after_sc": 8,
+    "passes_primary_criteria": false,
+    "duplicate": true,
+    "in_window_74_84": true,
+    "in_window_66_84": true,
+    "decision": "excluded: same study as D19 NPW17-63 (citation 10.1002/2014tc003571; median site positions 0.00023592285625987383 deg apart); also fails N >= 10 (N = 8)"
+   },
+   {
+    "cluster": "E24-Shiquanhe | 10.1002/2017JB014743",
+    "location": "Shiquanhe",
+    "citation": "10.1002/2017JB014743",
+    "n_sites": 45,
+    "median_age_Ma": 69.5,
+    "age_range_Ma": [
+     67.4,
+     71.5
+    ],
+    "n_sites_74_84": 0,
+    "n_sites_66_84": 45,
+    "n_pass_site_criteria": 42,
+    "N_after_sc": 21,
+    "passes_primary_criteria": true,
+    "duplicate": false,
+    "in_window_74_84": false,
+    "in_window_66_84": true,
+    "decision": "added (S16, S17)"
+   },
+   {
+    "cluster": "E24-Gongju Basin | 10.1046/j.1365-246X.2002.01726.x",
+    "location": "Gongju Basin",
+    "citation": "10.1046/j.1365-246X.2002.01726.x",
+    "n_sites": 10,
+    "median_age_Ma": 77.75,
+    "age_range_Ma": [
+     77.75,
+     77.75
+    ],
+    "n_sites_74_84": 10,
+    "n_sites_66_84": 10,
+    "n_pass_site_criteria": 9,
+    "N_after_sc": 8,
+    "passes_primary_criteria": false,
+    "duplicate": true,
+    "in_window_74_84": true,
+    "in_window_66_84": true,
+    "decision": "excluded: same study as D19 NPW17-39 (citation 10.1046/j.1365-246x.2002.01726.x; median site positions 0.0008704677671610359 deg apart); also fails N >= 10 (N = 8)"
+   },
+   {
+    "cluster": "E24-Montana | 10.1029/90JB01963",
+    "location": "Montana",
+    "citation": "10.1029/90JB01963 : earthref.org/MagIC/19950",
+    "n_sites": 25,
+    "median_age_Ma": 76.0,
+    "age_range_Ma": [
+     76.0,
+     76.0
+    ],
+    "n_sites_74_84": 25,
+    "n_sites_66_84": 25,
+    "n_pass_site_criteria": 18,
+    "N_after_sc": 16,
+    "passes_primary_criteria": true,
+    "duplicate": true,
+    "in_window_74_84": true,
+    "in_window_66_84": true,
+    "decision": "excluded: same study as D19 NPW17-41 (citation 10.1029/90jb01963; median site positions 0.016830233184979993 deg apart); would pass the primary criteria"
+   },
+   {
+    "cluster": "E24-Minusa Trough | 10.1016/j.rgg.2006.03.001",
+    "location": "Minusa Trough",
+    "citation": "10.1016/j.rgg.2006.03.001",
+    "n_sites": 16,
+    "median_age_Ma": 76.5,
+    "age_range_Ma": [
+     74.0,
+     79.0
+    ],
+    "n_sites_74_84": 16,
+    "n_sites_66_84": 16,
+    "n_pass_site_criteria": 11,
+    "N_after_sc": 7,
+    "passes_primary_criteria": false,
+    "duplicate": true,
+    "in_window_74_84": true,
+    "in_window_66_84": true,
+    "decision": "excluded: same study as D19 NPW17-43 (citation 10.1016/j.rgg.2006.03.001; median site positions 0.02604339934967466 deg apart); also fails N >= 10 (N = 7)"
+   },
+   {
+    "cluster": "E24-Cordillera | 10.1139/e98-014",
+    "location": "Cordillera",
+    "citation": "10.1139/e98-014",
+    "n_sites": 13,
+    "median_age_Ma": 70.0,
+    "age_range_Ma": [
+     70.0,
+     70.0
+    ],
+    "n_sites_74_84": 0,
+    "n_sites_66_84": 13,
+    "n_pass_site_criteria": 13,
+    "N_after_sc": 13,
+    "passes_primary_criteria": true,
+    "duplicate": false,
+    "in_window_74_84": false,
+    "in_window_66_84": true,
+    "decision": "added (S16, S17)"
+   },
+   {
+    "cluster": "E24-Chukotka | 10.1134/S1069351321020014",
+    "location": "Chukotka",
+    "citation": "10.1134/S1069351321020014",
+    "n_sites": 19,
+    "median_age_Ma": 80.6,
+    "age_range_Ma": [
+     80.6,
+     80.6
+    ],
+    "n_sites_74_84": 19,
+    "n_sites_66_84": 19,
+    "n_pass_site_criteria": 11,
+    "N_after_sc": 10,
+    "passes_primary_criteria": true,
+    "duplicate": true,
+    "in_window_74_84": true,
+    "in_window_66_84": true,
+    "decision": "excluded: same sites as Lhuillier et al. flows (MagIC20193, MagIC20245): 19/19 sites within 0.2 deg and 6 deg of a flow; would pass the primary criteria"
+   }
+  ],
+  "n_added_74_84": 0,
+  "n_added_66_84": 5,
+  "internal_duplicates_note": "18 site pairs are exact duplicates between E24 'Tian Shan' (10.1016/j.tecto.2005.08.018) and 'Tien Shan' (10.1360/03wd0515), both 59-62 Ma; outside every window used here. Site LL61 (Ethiopian Plateau, 10.1016/S0012-821X(98)00241-6) is listed twice with different directions; outside every window.",
+  "window_note": "Windows are half-open on the median site age: [74, 84) Ma (pre-specified post-CNS) and [66, 84) Ma (post hoc). Both Deccan studies have median age 66.0 Ma and enter only because 66.0 is inside [66, 84).",
+  "chukotka_note": "E24 'Chukotka' (Lebedev et al. 2021, 80.6 Ma in E24) = Valunistoye sections VP3 and VP4 of Lhuillier et al. 2025 (MagIC 20245, 66-73 Ma); excluded as the same flows, not added with either age.",
+  "independent_check": "A separate read-only check (other agent, own scratch folder) found the same counts, the same duplicates (Montana = NPW17-41, Chukotka = Valunistoye VP3/VP4, Patagonia = NPW17-44, Lhasa = NPW17-63, Gongju = NPW17-39, Minusa = NPW17-43) and the same 5 qualifying 66-84 Ma studies.",
+  "table_file": "results/engbers_selection.csv"
+ },
+ "S10_update_monte_carlo": {
+  "n_permutations_v1": 10000,
+  "n_permutations_revision_1": 1000000,
+  "p_perm": {
+   "C1": {
+    "joint": 0.01554998445001555,
+    "ref": 0.15134084865915134,
+    "dir": 0.007164992835007165
+   },
+   "C2": {
+    "joint": 0.007044992955007045,
+    "ref": 0.006632993367006633,
+    "dir": 0.005623994376005624
+   },
+   "C3": {
+    "joint": 0.29383070616929385,
+    "ref": 0.12303287696712303,
+    "dir": 0.20435479564520437
+   }
+  },
+  "p_holm": {
+   "C1": {
+    "joint": 0.0621999378000622,
+    "ref": 0.3690986309013691,
+    "dir": 0.016871983128016875
+   },
+   "C2": {
+    "joint": 0.039797960202039795,
+    "ref": 0.039797960202039795,
+    "dir": 0.016871983128016875
+   },
+   "C3": {
+    "joint": 0.3690986309013691,
+    "ref": 0.3690986309013691,
+    "dir": 0.20435479564520437
+   }
+  },
+  "mc_se": {
+   "C1": {
+    "joint": 0.00012372623987505572,
+    "ref": 0.00035838079773654056,
+    "dir": 8.434249055299151e-05,
+    "joint_holm": 0.0004949049595002229,
+    "ref_holm": 0.0009854248288788153,
+    "dir_holm": 0.00022434635180759802
+   },
+   "C2": {
+    "joint": 8.363827490611548e-05,
+    "ref": 8.117263557381809e-05,
+    "dir": 7.478211726919935e-05,
+    "ref_holm": 0.00048703581344290855,
+    "joint_holm": 0.00048703581344290855,
+    "dir_holm": 0.00022434635180759802
+   },
+   "C3": {
+    "joint": 0.0004555153370429452,
+    "ref": 0.0003284749429596051,
+    "dir": 0.0004032293555062815,
+    "ref_holm": 0.0009854248288788153,
+    "joint_holm": 0.0009854248288788153,
+    "dir_holm": 0.0004032293555062815
+   }
+  },
+  "decision": {
+   "C1": "no detectable difference",
+   "C2": "distinct S(lambda) (VGP and direction space)",
+   "C3": "no detectable difference"
+  },
+  "v1": {
+   "p_perm": {
+    "C1": {
+     "joint": 0.0147,
+     "ref": 0.145,
+     "dir": 0.007
+    },
+    "C2": {
+     "joint": 0.0098,
+     "ref": 0.0076,
+     "dir": 0.011
+    },
+    "C3": {
+     "joint": 0.295,
+     "ref": 0.118,
+     "dir": 0.202
+    }
+   },
+   "p_holm": {
+    "C1": {
+     "joint": 0.0588,
+     "ref": 0.355,
+     "dir": 0.021
+    },
+    "C2": {
+     "joint": 0.049,
+     "ref": 0.0456,
+     "dir": 0.022
+    },
+    "C3": {
+     "joint": 0.355,
+     "ref": 0.355,
+     "dir": 0.202
+    }
+   },
+   "note": "v1 used the v1 PSV10 clusters and 10,000 permutations"
+  },
+  "mc_se_definition": "binomial sqrt(p(1-p)/P); Holm: multiplier times the SE of the raw p that sets the adjusted value"
+ },
+ "reproducibility": {
+  "first_run": "project folder",
+  "second_run": "fresh copy rerun from scratch (code/run_all.sh)",
+  "n_files": 43,
+  "n_identical_bytes": 38,
+  "n_identical_after_ignoring_runtime_or_pdf_dates": 5,
+  "n_differing": 0,
+  "differing": {},
+  "files": {
+   "notes/claims.json": "identical bytes",
+   "notes/novelty.json": "identical bytes",
+   "notes/sources.json": "identical bytes",
+   "notes/v1_original_claims.json": "identical bytes",
+   "results/clusters_primary.csv": "identical bytes",
+   "results/engbers_selection.csv": "identical bytes",
+   "results/figures/fig1_dispersion_vs_latitude.pdf": "identical after removing PDF dates",
+   "results/figures/fig1_dispersion_vs_latitude.png": "identical bytes",
+   "results/figures/fig2_sensitivity_forest.pdf": "identical after removing PDF dates",
+   "results/figures/fig2_sensitivity_forest.png": "identical bytes",
+   "results/figures/fig3_power.pdf": "identical after removing PDF dates",
+   "results/figures/fig3_power.png": "identical bytes",
+   "results/figures/fig4_validation_D19.pdf": "identical after removing PDF dates",
+   "results/figures/fig4_validation_D19.png": "identical bytes",
+   "results/prespec.json": "identical bytes",
+   "results/raw_controls.json": "identical bytes",
+   "results/raw_explore.json": "identical bytes",
+   "results/raw_main.json": "identical after ignoring runtime_s",
+   "results/raw_power.json": "identical bytes",
+   "results/raw_sens.json": "identical bytes",
+   "results/raw_sens_boot.json": "identical bytes",
+   "results/results.json": "identical bytes",
+   "results/v1_original/clusters_primary.csv": "identical bytes",
+   "results/v1_original/figures/fig1_dispersion_vs_latitude.pdf": "identical bytes",
+   "results/v1_original/figures/fig1_dispersion_vs_latitude.png": "identical bytes",
+   "results/v1_original/figures/fig2_sensitivity_forest.pdf": "identical bytes",
+   "results/v1_original/figures/fig2_sensitivity_forest.png": "identical bytes",
+   "results/v1_original/figures/fig3_power.pdf": "identical bytes",
+   "results/v1_original/figures/fig3_power.png": "identical bytes",
+   "results/v1_original/figures/fig4_validation_D19.pdf": "identical bytes",
+   "results/v1_original/figures/fig4_validation_D19.png": "identical bytes",
+   "results/v1_original/prespec.json": "identical bytes",
+   "results/v1_original/raw_controls.json": "identical bytes",
+   "results/v1_original/raw_explore.json": "identical bytes",
+   "results/v1_original/raw_main.json": "identical bytes",
+   "results/v1_original/raw_power.json": "identical bytes",
+   "results/v1_original/raw_sens.json": "identical bytes",
+   "results/v1_original/raw_sens_boot.json": "identical bytes",
+   "results/v1_original/results.json": "identical bytes",
+   "results/v1_original/validation.json": "identical bytes",
+   "results/validation.json": "identical bytes",
+   "revision/changes.json": "identical bytes",
+   "revision/checks.json": "identical bytes"
+  }
+ }
+}

@@ -10,7 +10,11 @@ import pmag
 from load_data import load_all, W
 
 PRIMARY = dict(n_min=4, k_min=50, sc=True, N_min=10, cutoff=45.0, windows="D19", dc_min=None,
-               exclude_straddle=False, update=False, psv10_merge=False)
+               exclude_straddle=False, update=False, psv10_merge=False, engbers=None)
+# engbers (revision 1, post hoc, in response to review): None, "74_84" or "66_84" = add the qualifying
+# non-duplicate Engbers et al. 2024 (MagIC 20507) clusters with median site age in [74, 84) or [66, 84) Ma to POST.
+E24_WINDOWS = {"74_84": (74.0, 84.0), "66_84": (66.0, 84.0)}
+BUILD_LOG = {}  # cluster -> counts of the last build() (also clusters that fail N_min); revision-1 bookkeeping
 INTERVALS = ["CNS", "PRE", "POST", "RECENT"]
 COMPARISONS = [("C1", "CNS", "PRE"), ("C2", "CNS", "RECENT"), ("C3", "CNS", "POST")]
 
@@ -22,13 +26,17 @@ def all_sites():
     if _ALL is None:
         a = load_all()
         a = a[~(a.source.str.startswith("MagIC") & (a.kind == "DG"))].copy()
+        a["flag"] = a["flag"].fillna("")
         _ALL = a
     return _ALL
 
 
-def assign_interval(source, age, windows, update):
+def assign_interval(source, age, windows, update, engbers=None):
     if source == "PSV10":
         return "RECENT"
+    if source == "MagIC20507":
+        lo, hi = E24_WINDOWS[engbers]
+        return "POST" if lo <= age < hi else None
     if source == "MagIC20193":
         return "CNS" if update else None
     if source == "MagIC20245":
@@ -67,10 +75,56 @@ def psv10_localities(a):
     return lab
 
 
-def build(cfg):
+_E24_DUP = None
+
+
+def engbers_duplicates():
+    """Engbers et al. 2024 (MagIC 20507) clusters that duplicate data already in the analysis (revision 1, post hoc).
+    Same study as a D19 data set: a DOI of the cluster citation equals a D19 Table S1 reference and the median site
+    positions lie within 2 deg. Same sites as Lhuillier et al. 2024/2025 (MagIC 20193/20245 flows): at least half of
+    the cluster's sites lie within 0.2 deg of, and have a direction within 6 deg of, one of those flows.
+    Returns dict cluster -> reason."""
+    global _E24_DUP
+    if _E24_DUP is not None:
+        return _E24_DUP
     a = all_sites()
-    if not cfg["update"]:
-        a = a[~a.source.str.startswith("MagIC")]
+    e = a[a.source == "MagIC20507"]; d = a[a.source == "D19"]
+    lh = a[a.source.isin(["MagIC20193", "MagIC20245"]) & (a.kind == "flow")]
+    dpos = {c: pmag.xyz2ll(pmag.ll2xyz(g.lat.values, g.lon.values).sum(0)) for c, g in d.groupby("cluster")}
+    dref = d.groupby("cluster").ref.agg(lambda x: set(x.astype(str).str.lower()))
+    lx = pmag.ll2xyz(lh.lat.values, lh.lon.values); ld = pmag.dir2xyz(lh.dec.values, lh.inc.values)
+    out = {}
+    for c, g in e.groupby("cluster", sort=False):
+        dois = [x.strip().lower() for x in g.ref.iloc[0].split(" : ") if x.strip().startswith("10.")]
+        ex = pmag.ll2xyz(g.lat.values, g.lon.values); ep = pmag.xyz2ll(ex.sum(0))
+        for ds, refs in dref.items():
+            if set(dois) & refs:
+                sep = float(pmag.angle(pmag.ll2xyz(*ep), pmag.ll2xyz(*dpos[ds])))
+                if sep <= 2.0:
+                    out[c] = f"same study as D19 {ds} (citation {sorted(set(dois) & refs)[0]}; median site positions {sep} deg apart)"
+        if c in out:
+            continue
+        hit = np.array([bool(np.any((pmag.angle(lx, ex[i]) <= 0.2) & (pmag.angle(ld, pmag.dir2xyz(r.dec, r.inc)) <= 6.0)))
+                        for i, r in enumerate(g.itertuples())])
+        if hit.mean() >= 0.5:
+            srcs = sorted(set(lh.source))
+            out[c] = (f"same sites as Lhuillier et al. flows ({', '.join(srcs)}): {int(hit.sum())}/{len(hit)} sites within "
+                      f"0.2 deg and 6 deg of a flow")
+    _E24_DUP = out
+    return out
+
+
+def build(cfg):
+    BUILD_LOG.clear()
+    a = all_sites()
+    if cfg.get("cb04_lon") is None:  # revision 1: flagged PSV10 rows (site 1777, CB04) excluded
+        a = a[a.flag == ""]
+    else:  # revision 1 sensitivity S18: CB04 kept at the inferred longitude
+        a = a.copy(); a.loc[a.flag == "CB04_lon_unverified", "lon"] = float(cfg["cb04_lon"])
+    drop = ([] if cfg["update"] else ["MagIC20193", "MagIC20245"]) + ([] if cfg.get("engbers") else ["MagIC20507"])
+    a = a[~a.source.isin(drop)]
+    if cfg.get("engbers"):
+        a = a[~a.cluster.isin(engbers_duplicates())]
     m = (a.n >= cfg["n_min"]) & (a.k.fillna(-1) >= cfg["k_min"]) & np.isfinite(a.dec) & np.isfinite(a.inc)
     if cfg["dc_min"] is not None:
         m &= ~((a.source == "D19") & (a.dc < cfg["dc_min"]))
@@ -78,7 +132,7 @@ def build(cfg):
     key = a[["lat", "lon", "dec", "inc", "k", "n"]].round(2).astype(str).agg("|".join, axis=1)
     a = a[~pd.Series(key.values, index=a.index).groupby(a.cluster.values).transform(lambda s: s.duplicated()).values]
     if cfg["psv10_merge"]:
-        lab = psv10_localities(all_sites())
+        lab = psv10_localities(all_sites()[all_sites().flag == ""])
         a.loc[a.source == "PSV10", "cluster"] = a.loc[a.source == "PSV10", "cluster"].map(lab)
     if cfg["exclude_straddle"]:
         r = all_sites()[all_sites().source == "D19"].groupby("cluster").agg(lo=("age_low", "min"), hi=("age_high", "max"))
@@ -89,7 +143,7 @@ def build(cfg):
     for c, g in a.groupby("cluster", sort=False):
         g = g.sort_values("order")
         src = g.source.iloc[0]
-        iv = assign_interval(src, float(np.median(g.age)), cfg["windows"], cfg["update"])
+        iv = assign_interval(src, float(np.median(g.age)), cfg["windows"], cfg["update"], cfg.get("engbers"))
         if iv is None:
             continue
         g = g[["lat", "lon", "dec", "inc", "k", "n", "site"]].reset_index(drop=True)
@@ -97,6 +151,7 @@ def build(cfg):
         if cfg["sc"] and len(g) > 1:
             lab = pmag.sc_group(g.dec.values, g.inc.values, g.k.values, g.n.values, 0.05)
             g = pmag.merge_groups(g, lab)
+        BUILD_LOG[c] = dict(interval=iv, n_sites=n_sites, n_entries=len(g), included=len(g) >= cfg["N_min"])
         if len(g) < cfg["N_min"]:
             continue
         entries[c] = g
